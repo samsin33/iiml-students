@@ -1,0 +1,1729 @@
+student_id,student_name,class_name,subject,topic,assessment_name,assessment_date,score,max_score,attendance_percentage,assignment_completion_percentage
+STU1001,"Aarav Sharma","Grade 10-A",Mathematics,Algebra,"Unit Test 1",2026-07-14,18.5,20,97,98
+STU1001,"Aarav Sharma","Grade 10-A",Mathematics,Geometry,"Unit Test 1",2026-07-14,17.5,20,97,98
+STU1001,"Aarav Sharma","Grade 10-A",Mathematics,Statistics,"Unit Test 1",2026-07-14,17.5,20,97,98
+STU1001,"Aarav Sharma","Grade 10-A",Science,Electricity,"Unit Test 1",2026-07-14,16.5,20,97,98
+STU1001,"Aarav Sharma","Grade 10-A",Science,"Chemical Reactions","Unit Test 1",2026-07-14,18,20,97,98
+STU1001,"Aarav Sharma","Grade 10-A",Science,"Life Processes","Unit Test 1",2026-07-14,17,20,97,98
+STU1001,"Aarav Sharma","Grade 10-A",English,Grammar,"Unit Test 1",2026-07-14,19,20,97,98
+STU1001,"Aarav Sharma","Grade 10-A",English,"Reading Comprehension","Unit Test 1",2026-07-14,19.5,20,97,98
+STU1001,"Aarav Sharma","Grade 10-A","Social Studies",History,"Unit Test 1",2026-07-14,18.5,20,97,98
+STU1001,"Aarav Sharma","Grade 10-A","Social Studies",Geography,"Unit Test 1",2026-07-14,17.5,20,97,98
+STU1001,"Aarav Sharma","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,18,20,97,98
+STU1001,"Aarav Sharma","Grade 10-A","Computer Science","Data Handling","Unit Test 1",2026-07-14,19,20,97,98
+STU1001,"Aarav Sharma","Grade 10-A",Mathematics,Algebra,"Unit Test 2",2026-08-18,17.5,20,96,93
+STU1001,"Aarav Sharma","Grade 10-A",Mathematics,Geometry,"Unit Test 2",2026-08-18,19,20,96,93
+STU1001,"Aarav Sharma","Grade 10-A",Mathematics,Statistics,"Unit Test 2",2026-08-18,17,20,96,93
+STU1001,"Aarav Sharma","Grade 10-A",Science,Electricity,"Unit Test 2",2026-08-18,18,20,96,93
+STU1001,"Aarav Sharma","Grade 10-A",Science,"Chemical Reactions","Unit Test 2",2026-08-18,19,20,96,93
+STU1001,"Aarav Sharma","Grade 10-A",Science,"Life Processes","Unit Test 2",2026-08-18,20,20,96,93
+STU1001,"Aarav Sharma","Grade 10-A",English,Grammar,"Unit Test 2",2026-08-18,20,20,96,93
+STU1001,"Aarav Sharma","Grade 10-A",English,"Reading Comprehension","Unit Test 2",2026-08-18,19,20,96,93
+STU1001,"Aarav Sharma","Grade 10-A","Social Studies",History,"Unit Test 2",2026-08-18,18,20,96,93
+STU1001,"Aarav Sharma","Grade 10-A","Social Studies",Geography,"Unit Test 2",2026-08-18,19.5,20,96,93
+STU1001,"Aarav Sharma","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,18,20,96,93
+STU1001,"Aarav Sharma","Grade 10-A","Computer Science","Data Handling","Unit Test 2",2026-08-18,17.5,20,96,93
+STU1001,"Aarav Sharma","Grade 10-A",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,37.5,40,98,95
+STU1001,"Aarav Sharma","Grade 10-A",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,37.5,40,98,95
+STU1001,"Aarav Sharma","Grade 10-A",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,35.5,40,98,95
+STU1001,"Aarav Sharma","Grade 10-A",Science,Electricity,"Mid-Term Examination",2026-09-22,35.5,40,98,95
+STU1001,"Aarav Sharma","Grade 10-A",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,38,40,98,95
+STU1001,"Aarav Sharma","Grade 10-A",Science,"Life Processes","Mid-Term Examination",2026-09-22,35,40,98,95
+STU1001,"Aarav Sharma","Grade 10-A",English,Grammar,"Mid-Term Examination",2026-09-22,39.5,40,98,95
+STU1001,"Aarav Sharma","Grade 10-A",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,38.5,40,98,95
+STU1001,"Aarav Sharma","Grade 10-A","Social Studies",History,"Mid-Term Examination",2026-09-22,37.5,40,98,95
+STU1001,"Aarav Sharma","Grade 10-A","Social Studies",Geography,"Mid-Term Examination",2026-09-22,36.5,40,98,95
+STU1001,"Aarav Sharma","Grade 10-A","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,37,40,98,95
+STU1001,"Aarav Sharma","Grade 10-A","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,36.5,40,98,95
+STU1001,"Aarav Sharma","Grade 10-A",Mathematics,Algebra,"Unit Test 3",2026-10-27,18.5,20,96,94
+STU1001,"Aarav Sharma","Grade 10-A",Mathematics,Geometry,"Unit Test 3",2026-10-27,19,20,96,94
+STU1001,"Aarav Sharma","Grade 10-A",Mathematics,Statistics,"Unit Test 3",2026-10-27,18,20,96,94
+STU1001,"Aarav Sharma","Grade 10-A",Science,Electricity,"Unit Test 3",2026-10-27,17.5,20,96,94
+STU1001,"Aarav Sharma","Grade 10-A",Science,"Chemical Reactions","Unit Test 3",2026-10-27,18.5,20,96,94
+STU1001,"Aarav Sharma","Grade 10-A",Science,"Life Processes","Unit Test 3",2026-10-27,19,20,96,94
+STU1001,"Aarav Sharma","Grade 10-A",English,Grammar,"Unit Test 3",2026-10-27,19,20,96,94
+STU1001,"Aarav Sharma","Grade 10-A",English,"Reading Comprehension","Unit Test 3",2026-10-27,18.5,20,96,94
+STU1001,"Aarav Sharma","Grade 10-A","Social Studies",History,"Unit Test 3",2026-10-27,20,20,96,94
+STU1001,"Aarav Sharma","Grade 10-A","Social Studies",Geography,"Unit Test 3",2026-10-27,19,20,96,94
+STU1001,"Aarav Sharma","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,18.5,20,96,94
+STU1001,"Aarav Sharma","Grade 10-A","Computer Science","Data Handling","Unit Test 3",2026-10-27,19.5,20,96,94
+STU1002,"Ananya Menon","Grade 10-B",Mathematics,Algebra,"Unit Test 1",2026-07-14,16.5,20,97,96
+STU1002,"Ananya Menon","Grade 10-B",Mathematics,Geometry,"Unit Test 1",2026-07-14,17,20,97,96
+STU1002,"Ananya Menon","Grade 10-B",Mathematics,Statistics,"Unit Test 1",2026-07-14,17,20,97,96
+STU1002,"Ananya Menon","Grade 10-B",Science,Electricity,"Unit Test 1",2026-07-14,16,20,97,96
+STU1002,"Ananya Menon","Grade 10-B",Science,"Chemical Reactions","Unit Test 1",2026-07-14,17,20,97,96
+STU1002,"Ananya Menon","Grade 10-B",Science,"Life Processes","Unit Test 1",2026-07-14,17,20,97,96
+STU1002,"Ananya Menon","Grade 10-B",English,Grammar,"Unit Test 1",2026-07-14,17.5,20,97,96
+STU1002,"Ananya Menon","Grade 10-B",English,"Reading Comprehension","Unit Test 1",2026-07-14,17,20,97,96
+STU1002,"Ananya Menon","Grade 10-B","Social Studies",History,"Unit Test 1",2026-07-14,17,20,97,96
+STU1002,"Ananya Menon","Grade 10-B","Social Studies",Geography,"Unit Test 1",2026-07-14,18,20,97,96
+STU1002,"Ananya Menon","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,16.5,20,97,96
+STU1002,"Ananya Menon","Grade 10-B","Computer Science","Data Handling","Unit Test 1",2026-07-14,18,20,97,96
+STU1002,"Ananya Menon","Grade 10-B",Mathematics,Algebra,"Unit Test 2",2026-08-18,18,20,96,100
+STU1002,"Ananya Menon","Grade 10-B",Mathematics,Geometry,"Unit Test 2",2026-08-18,18,20,96,100
+STU1002,"Ananya Menon","Grade 10-B",Mathematics,Statistics,"Unit Test 2",2026-08-18,17,20,96,100
+STU1002,"Ananya Menon","Grade 10-B",Science,Electricity,"Unit Test 2",2026-08-18,17.5,20,96,100
+STU1002,"Ananya Menon","Grade 10-B",Science,"Chemical Reactions","Unit Test 2",2026-08-18,17,20,96,100
+STU1002,"Ananya Menon","Grade 10-B",Science,"Life Processes","Unit Test 2",2026-08-18,18.5,20,96,100
+STU1002,"Ananya Menon","Grade 10-B",English,Grammar,"Unit Test 2",2026-08-18,18.5,20,96,100
+STU1002,"Ananya Menon","Grade 10-B",English,"Reading Comprehension","Unit Test 2",2026-08-18,17,20,96,100
+STU1002,"Ananya Menon","Grade 10-B","Social Studies",History,"Unit Test 2",2026-08-18,18.5,20,96,100
+STU1002,"Ananya Menon","Grade 10-B","Social Studies",Geography,"Unit Test 2",2026-08-18,18.5,20,96,100
+STU1002,"Ananya Menon","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,17,20,96,100
+STU1002,"Ananya Menon","Grade 10-B","Computer Science","Data Handling","Unit Test 2",2026-08-18,17,20,96,100
+STU1002,"Ananya Menon","Grade 10-B",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,36,40,99,99
+STU1002,"Ananya Menon","Grade 10-B",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,33.5,40,99,99
+STU1002,"Ananya Menon","Grade 10-B",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,34.5,40,99,99
+STU1002,"Ananya Menon","Grade 10-B",Science,Electricity,"Mid-Term Examination",2026-09-22,33,40,99,99
+STU1002,"Ananya Menon","Grade 10-B",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,34,40,99,99
+STU1002,"Ananya Menon","Grade 10-B",Science,"Life Processes","Mid-Term Examination",2026-09-22,36,40,99,99
+STU1002,"Ananya Menon","Grade 10-B",English,Grammar,"Mid-Term Examination",2026-09-22,38,40,99,99
+STU1002,"Ananya Menon","Grade 10-B",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,33,40,99,99
+STU1002,"Ananya Menon","Grade 10-B","Social Studies",History,"Mid-Term Examination",2026-09-22,34.5,40,99,99
+STU1002,"Ananya Menon","Grade 10-B","Social Studies",Geography,"Mid-Term Examination",2026-09-22,34,40,99,99
+STU1002,"Ananya Menon","Grade 10-B","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,33,40,99,99
+STU1002,"Ananya Menon","Grade 10-B","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,33.5,40,99,99
+STU1002,"Ananya Menon","Grade 10-B",Mathematics,Algebra,"Unit Test 3",2026-10-27,17,20,97,95
+STU1002,"Ananya Menon","Grade 10-B",Mathematics,Geometry,"Unit Test 3",2026-10-27,17,20,97,95
+STU1002,"Ananya Menon","Grade 10-B",Mathematics,Statistics,"Unit Test 3",2026-10-27,18.5,20,97,95
+STU1002,"Ananya Menon","Grade 10-B",Science,Electricity,"Unit Test 3",2026-10-27,17,20,97,95
+STU1002,"Ananya Menon","Grade 10-B",Science,"Chemical Reactions","Unit Test 3",2026-10-27,18,20,97,95
+STU1002,"Ananya Menon","Grade 10-B",Science,"Life Processes","Unit Test 3",2026-10-27,18.5,20,97,95
+STU1002,"Ananya Menon","Grade 10-B",English,Grammar,"Unit Test 3",2026-10-27,18.5,20,97,95
+STU1002,"Ananya Menon","Grade 10-B",English,"Reading Comprehension","Unit Test 3",2026-10-27,18.5,20,97,95
+STU1002,"Ananya Menon","Grade 10-B","Social Studies",History,"Unit Test 3",2026-10-27,18,20,97,95
+STU1002,"Ananya Menon","Grade 10-B","Social Studies",Geography,"Unit Test 3",2026-10-27,18,20,97,95
+STU1002,"Ananya Menon","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,18.5,20,97,95
+STU1002,"Ananya Menon","Grade 10-B","Computer Science","Data Handling","Unit Test 3",2026-10-27,18.5,20,97,95
+STU1003,"Vihaan Pillai","Grade 10-C",Mathematics,Algebra,"Unit Test 1",2026-07-14,16.5,20,95,92
+STU1003,"Vihaan Pillai","Grade 10-C",Mathematics,Geometry,"Unit Test 1",2026-07-14,17,20,95,92
+STU1003,"Vihaan Pillai","Grade 10-C",Mathematics,Statistics,"Unit Test 1",2026-07-14,16,20,95,92
+STU1003,"Vihaan Pillai","Grade 10-C",Science,Electricity,"Unit Test 1",2026-07-14,16,20,95,92
+STU1003,"Vihaan Pillai","Grade 10-C",Science,"Chemical Reactions","Unit Test 1",2026-07-14,17,20,95,92
+STU1003,"Vihaan Pillai","Grade 10-C",Science,"Life Processes","Unit Test 1",2026-07-14,15.5,20,95,92
+STU1003,"Vihaan Pillai","Grade 10-C",English,Grammar,"Unit Test 1",2026-07-14,18.5,20,95,92
+STU1003,"Vihaan Pillai","Grade 10-C",English,"Reading Comprehension","Unit Test 1",2026-07-14,17,20,95,92
+STU1003,"Vihaan Pillai","Grade 10-C","Social Studies",History,"Unit Test 1",2026-07-14,16.5,20,95,92
+STU1003,"Vihaan Pillai","Grade 10-C","Social Studies",Geography,"Unit Test 1",2026-07-14,16.5,20,95,92
+STU1003,"Vihaan Pillai","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,14.5,20,95,92
+STU1003,"Vihaan Pillai","Grade 10-C","Computer Science","Data Handling","Unit Test 1",2026-07-14,17,20,95,92
+STU1003,"Vihaan Pillai","Grade 10-C",Mathematics,Algebra,"Unit Test 2",2026-08-18,17,20,95,96
+STU1003,"Vihaan Pillai","Grade 10-C",Mathematics,Geometry,"Unit Test 2",2026-08-18,15.5,20,95,96
+STU1003,"Vihaan Pillai","Grade 10-C",Mathematics,Statistics,"Unit Test 2",2026-08-18,17.5,20,95,96
+STU1003,"Vihaan Pillai","Grade 10-C",Science,Electricity,"Unit Test 2",2026-08-18,15.5,20,95,96
+STU1003,"Vihaan Pillai","Grade 10-C",Science,"Chemical Reactions","Unit Test 2",2026-08-18,16.5,20,95,96
+STU1003,"Vihaan Pillai","Grade 10-C",Science,"Life Processes","Unit Test 2",2026-08-18,17,20,95,96
+STU1003,"Vihaan Pillai","Grade 10-C",English,Grammar,"Unit Test 2",2026-08-18,18,20,95,96
+STU1003,"Vihaan Pillai","Grade 10-C",English,"Reading Comprehension","Unit Test 2",2026-08-18,17.5,20,95,96
+STU1003,"Vihaan Pillai","Grade 10-C","Social Studies",History,"Unit Test 2",2026-08-18,17.5,20,95,96
+STU1003,"Vihaan Pillai","Grade 10-C","Social Studies",Geography,"Unit Test 2",2026-08-18,18.5,20,95,96
+STU1003,"Vihaan Pillai","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,16.5,20,95,96
+STU1003,"Vihaan Pillai","Grade 10-C","Computer Science","Data Handling","Unit Test 2",2026-08-18,16.5,20,95,96
+STU1003,"Vihaan Pillai","Grade 10-C",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,33,40,97,93
+STU1003,"Vihaan Pillai","Grade 10-C",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,33.5,40,97,93
+STU1003,"Vihaan Pillai","Grade 10-C",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,33,40,97,93
+STU1003,"Vihaan Pillai","Grade 10-C",Science,Electricity,"Mid-Term Examination",2026-09-22,31.5,40,97,93
+STU1003,"Vihaan Pillai","Grade 10-C",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,33.5,40,97,93
+STU1003,"Vihaan Pillai","Grade 10-C",Science,"Life Processes","Mid-Term Examination",2026-09-22,33,40,97,93
+STU1003,"Vihaan Pillai","Grade 10-C",English,Grammar,"Mid-Term Examination",2026-09-22,33,40,97,93
+STU1003,"Vihaan Pillai","Grade 10-C",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,33,40,97,93
+STU1003,"Vihaan Pillai","Grade 10-C","Social Studies",History,"Mid-Term Examination",2026-09-22,33.5,40,97,93
+STU1003,"Vihaan Pillai","Grade 10-C","Social Studies",Geography,"Mid-Term Examination",2026-09-22,33.5,40,97,93
+STU1003,"Vihaan Pillai","Grade 10-C","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,33.5,40,97,93
+STU1003,"Vihaan Pillai","Grade 10-C","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,37.5,40,97,93
+STU1003,"Vihaan Pillai","Grade 10-C",Mathematics,Algebra,"Unit Test 3",2026-10-27,18,20,99,99
+STU1003,"Vihaan Pillai","Grade 10-C",Mathematics,Geometry,"Unit Test 3",2026-10-27,17.5,20,99,99
+STU1003,"Vihaan Pillai","Grade 10-C",Mathematics,Statistics,"Unit Test 3",2026-10-27,17.5,20,99,99
+STU1003,"Vihaan Pillai","Grade 10-C",Science,Electricity,"Unit Test 3",2026-10-27,16.5,20,99,99
+STU1003,"Vihaan Pillai","Grade 10-C",Science,"Chemical Reactions","Unit Test 3",2026-10-27,17.5,20,99,99
+STU1003,"Vihaan Pillai","Grade 10-C",Science,"Life Processes","Unit Test 3",2026-10-27,18,20,99,99
+STU1003,"Vihaan Pillai","Grade 10-C",English,Grammar,"Unit Test 3",2026-10-27,18,20,99,99
+STU1003,"Vihaan Pillai","Grade 10-C",English,"Reading Comprehension","Unit Test 3",2026-10-27,17.5,20,99,99
+STU1003,"Vihaan Pillai","Grade 10-C","Social Studies",History,"Unit Test 3",2026-10-27,16.5,20,99,99
+STU1003,"Vihaan Pillai","Grade 10-C","Social Studies",Geography,"Unit Test 3",2026-10-27,17.5,20,99,99
+STU1003,"Vihaan Pillai","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,17,20,99,99
+STU1003,"Vihaan Pillai","Grade 10-C","Computer Science","Data Handling","Unit Test 3",2026-10-27,17,20,99,99
+STU1004,"Diya Saxena","Grade 10-A",Mathematics,Algebra,"Unit Test 1",2026-07-14,18,20,93,95
+STU1004,"Diya Saxena","Grade 10-A",Mathematics,Geometry,"Unit Test 1",2026-07-14,18.5,20,93,95
+STU1004,"Diya Saxena","Grade 10-A",Mathematics,Statistics,"Unit Test 1",2026-07-14,17,20,93,95
+STU1004,"Diya Saxena","Grade 10-A",Science,Electricity,"Unit Test 1",2026-07-14,17,20,93,95
+STU1004,"Diya Saxena","Grade 10-A",Science,"Chemical Reactions","Unit Test 1",2026-07-14,18,20,93,95
+STU1004,"Diya Saxena","Grade 10-A",Science,"Life Processes","Unit Test 1",2026-07-14,18.5,20,93,95
+STU1004,"Diya Saxena","Grade 10-A",English,Grammar,"Unit Test 1",2026-07-14,18.5,20,93,95
+STU1004,"Diya Saxena","Grade 10-A",English,"Reading Comprehension","Unit Test 1",2026-07-14,17,20,93,95
+STU1004,"Diya Saxena","Grade 10-A","Social Studies",History,"Unit Test 1",2026-07-14,18,20,93,95
+STU1004,"Diya Saxena","Grade 10-A","Social Studies",Geography,"Unit Test 1",2026-07-14,18,20,93,95
+STU1004,"Diya Saxena","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,16.5,20,93,95
+STU1004,"Diya Saxena","Grade 10-A","Computer Science","Data Handling","Unit Test 1",2026-07-14,19,20,93,95
+STU1004,"Diya Saxena","Grade 10-A",Mathematics,Algebra,"Unit Test 2",2026-08-18,18.5,20,98,99
+STU1004,"Diya Saxena","Grade 10-A",Mathematics,Geometry,"Unit Test 2",2026-08-18,19,20,98,99
+STU1004,"Diya Saxena","Grade 10-A",Mathematics,Statistics,"Unit Test 2",2026-08-18,18.5,20,98,99
+STU1004,"Diya Saxena","Grade 10-A",Science,Electricity,"Unit Test 2",2026-08-18,18.5,20,98,99
+STU1004,"Diya Saxena","Grade 10-A",Science,"Chemical Reactions","Unit Test 2",2026-08-18,18.5,20,98,99
+STU1004,"Diya Saxena","Grade 10-A",Science,"Life Processes","Unit Test 2",2026-08-18,17,20,98,99
+STU1004,"Diya Saxena","Grade 10-A",English,Grammar,"Unit Test 2",2026-08-18,18.5,20,98,99
+STU1004,"Diya Saxena","Grade 10-A",English,"Reading Comprehension","Unit Test 2",2026-08-18,18,20,98,99
+STU1004,"Diya Saxena","Grade 10-A","Social Studies",History,"Unit Test 2",2026-08-18,19.5,20,98,99
+STU1004,"Diya Saxena","Grade 10-A","Social Studies",Geography,"Unit Test 2",2026-08-18,19.5,20,98,99
+STU1004,"Diya Saxena","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,18,20,98,99
+STU1004,"Diya Saxena","Grade 10-A","Computer Science","Data Handling","Unit Test 2",2026-08-18,18.5,20,98,99
+STU1004,"Diya Saxena","Grade 10-A",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,37.5,40,94,97
+STU1004,"Diya Saxena","Grade 10-A",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,37,40,94,97
+STU1004,"Diya Saxena","Grade 10-A",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,34.5,40,94,97
+STU1004,"Diya Saxena","Grade 10-A",Science,Electricity,"Mid-Term Examination",2026-09-22,36,40,94,97
+STU1004,"Diya Saxena","Grade 10-A",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,37,40,94,97
+STU1004,"Diya Saxena","Grade 10-A",Science,"Life Processes","Mid-Term Examination",2026-09-22,36,40,94,97
+STU1004,"Diya Saxena","Grade 10-A",English,Grammar,"Mid-Term Examination",2026-09-22,36,40,94,97
+STU1004,"Diya Saxena","Grade 10-A",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,36.5,40,94,97
+STU1004,"Diya Saxena","Grade 10-A","Social Studies",History,"Mid-Term Examination",2026-09-22,34.5,40,94,97
+STU1004,"Diya Saxena","Grade 10-A","Social Studies",Geography,"Mid-Term Examination",2026-09-22,36.5,40,94,97
+STU1004,"Diya Saxena","Grade 10-A","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,35.5,40,94,97
+STU1004,"Diya Saxena","Grade 10-A","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,35.5,40,94,97
+STU1004,"Diya Saxena","Grade 10-A",Mathematics,Algebra,"Unit Test 3",2026-10-27,18.5,20,93,96
+STU1004,"Diya Saxena","Grade 10-A",Mathematics,Geometry,"Unit Test 3",2026-10-27,18.5,20,93,96
+STU1004,"Diya Saxena","Grade 10-A",Mathematics,Statistics,"Unit Test 3",2026-10-27,17.5,20,93,96
+STU1004,"Diya Saxena","Grade 10-A",Science,Electricity,"Unit Test 3",2026-10-27,17,20,93,96
+STU1004,"Diya Saxena","Grade 10-A",Science,"Chemical Reactions","Unit Test 3",2026-10-27,19.5,20,93,96
+STU1004,"Diya Saxena","Grade 10-A",Science,"Life Processes","Unit Test 3",2026-10-27,19.5,20,93,96
+STU1004,"Diya Saxena","Grade 10-A",English,Grammar,"Unit Test 3",2026-10-27,18.5,20,93,96
+STU1004,"Diya Saxena","Grade 10-A",English,"Reading Comprehension","Unit Test 3",2026-10-27,17.5,20,93,96
+STU1004,"Diya Saxena","Grade 10-A","Social Studies",History,"Unit Test 3",2026-10-27,19,20,93,96
+STU1004,"Diya Saxena","Grade 10-A","Social Studies",Geography,"Unit Test 3",2026-10-27,19,20,93,96
+STU1004,"Diya Saxena","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,17.5,20,93,96
+STU1004,"Diya Saxena","Grade 10-A","Computer Science","Data Handling","Unit Test 3",2026-10-27,19,20,93,96
+STU1005,"Arjun Ghosh","Grade 10-B",Mathematics,Algebra,"Unit Test 1",2026-07-14,17,20,93,95
+STU1005,"Arjun Ghosh","Grade 10-B",Mathematics,Geometry,"Unit Test 1",2026-07-14,16.5,20,93,95
+STU1005,"Arjun Ghosh","Grade 10-B",Mathematics,Statistics,"Unit Test 1",2026-07-14,16.5,20,93,95
+STU1005,"Arjun Ghosh","Grade 10-B",Science,Electricity,"Unit Test 1",2026-07-14,17,20,93,95
+STU1005,"Arjun Ghosh","Grade 10-B",Science,"Chemical Reactions","Unit Test 1",2026-07-14,17.5,20,93,95
+STU1005,"Arjun Ghosh","Grade 10-B",Science,"Life Processes","Unit Test 1",2026-07-14,18,20,93,95
+STU1005,"Arjun Ghosh","Grade 10-B",English,Grammar,"Unit Test 1",2026-07-14,18,20,93,95
+STU1005,"Arjun Ghosh","Grade 10-B",English,"Reading Comprehension","Unit Test 1",2026-07-14,16.5,20,93,95
+STU1005,"Arjun Ghosh","Grade 10-B","Social Studies",History,"Unit Test 1",2026-07-14,17.5,20,93,95
+STU1005,"Arjun Ghosh","Grade 10-B","Social Studies",Geography,"Unit Test 1",2026-07-14,16.5,20,93,95
+STU1005,"Arjun Ghosh","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,16,20,93,95
+STU1005,"Arjun Ghosh","Grade 10-B","Computer Science","Data Handling","Unit Test 1",2026-07-14,16,20,93,95
+STU1005,"Arjun Ghosh","Grade 10-B",Mathematics,Algebra,"Unit Test 2",2026-08-18,17,20,97,95
+STU1005,"Arjun Ghosh","Grade 10-B",Mathematics,Geometry,"Unit Test 2",2026-08-18,18,20,97,95
+STU1005,"Arjun Ghosh","Grade 10-B",Mathematics,Statistics,"Unit Test 2",2026-08-18,17,20,97,95
+STU1005,"Arjun Ghosh","Grade 10-B",Science,Electricity,"Unit Test 2",2026-08-18,16,20,97,95
+STU1005,"Arjun Ghosh","Grade 10-B",Science,"Chemical Reactions","Unit Test 2",2026-08-18,17.5,20,97,95
+STU1005,"Arjun Ghosh","Grade 10-B",Science,"Life Processes","Unit Test 2",2026-08-18,17,20,97,95
+STU1005,"Arjun Ghosh","Grade 10-B",English,Grammar,"Unit Test 2",2026-08-18,18,20,97,95
+STU1005,"Arjun Ghosh","Grade 10-B",English,"Reading Comprehension","Unit Test 2",2026-08-18,17.5,20,97,95
+STU1005,"Arjun Ghosh","Grade 10-B","Social Studies",History,"Unit Test 2",2026-08-18,17,20,97,95
+STU1005,"Arjun Ghosh","Grade 10-B","Social Studies",Geography,"Unit Test 2",2026-08-18,18.5,20,97,95
+STU1005,"Arjun Ghosh","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,17.5,20,97,95
+STU1005,"Arjun Ghosh","Grade 10-B","Computer Science","Data Handling","Unit Test 2",2026-08-18,17,20,97,95
+STU1005,"Arjun Ghosh","Grade 10-B",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,35,40,94,98
+STU1005,"Arjun Ghosh","Grade 10-B",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,36,40,94,98
+STU1005,"Arjun Ghosh","Grade 10-B",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,33,40,94,98
+STU1005,"Arjun Ghosh","Grade 10-B",Science,Electricity,"Mid-Term Examination",2026-09-22,32.5,40,94,98
+STU1005,"Arjun Ghosh","Grade 10-B",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,36,40,94,98
+STU1005,"Arjun Ghosh","Grade 10-B",Science,"Life Processes","Mid-Term Examination",2026-09-22,34,40,94,98
+STU1005,"Arjun Ghosh","Grade 10-B",English,Grammar,"Mid-Term Examination",2026-09-22,36.5,40,94,98
+STU1005,"Arjun Ghosh","Grade 10-B",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,34,40,94,98
+STU1005,"Arjun Ghosh","Grade 10-B","Social Studies",History,"Mid-Term Examination",2026-09-22,35.5,40,94,98
+STU1005,"Arjun Ghosh","Grade 10-B","Social Studies",Geography,"Mid-Term Examination",2026-09-22,35,40,94,98
+STU1005,"Arjun Ghosh","Grade 10-B","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,34,40,94,98
+STU1005,"Arjun Ghosh","Grade 10-B","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,37,40,94,98
+STU1005,"Arjun Ghosh","Grade 10-B",Mathematics,Algebra,"Unit Test 3",2026-10-27,16.5,20,96,93
+STU1005,"Arjun Ghosh","Grade 10-B",Mathematics,Geometry,"Unit Test 3",2026-10-27,18.5,20,96,93
+STU1005,"Arjun Ghosh","Grade 10-B",Mathematics,Statistics,"Unit Test 3",2026-10-27,18.5,20,96,93
+STU1005,"Arjun Ghosh","Grade 10-B",Science,Electricity,"Unit Test 3",2026-10-27,16,20,96,93
+STU1005,"Arjun Ghosh","Grade 10-B",Science,"Chemical Reactions","Unit Test 3",2026-10-27,17,20,96,93
+STU1005,"Arjun Ghosh","Grade 10-B",Science,"Life Processes","Unit Test 3",2026-10-27,18.5,20,96,93
+STU1005,"Arjun Ghosh","Grade 10-B",English,Grammar,"Unit Test 3",2026-10-27,18,20,96,93
+STU1005,"Arjun Ghosh","Grade 10-B",English,"Reading Comprehension","Unit Test 3",2026-10-27,17.5,20,96,93
+STU1005,"Arjun Ghosh","Grade 10-B","Social Studies",History,"Unit Test 3",2026-10-27,18,20,96,93
+STU1005,"Arjun Ghosh","Grade 10-B","Social Studies",Geography,"Unit Test 3",2026-10-27,19.5,20,96,93
+STU1005,"Arjun Ghosh","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,16.5,20,96,93
+STU1005,"Arjun Ghosh","Grade 10-B","Computer Science","Data Handling","Unit Test 3",2026-10-27,18.5,20,96,93
+STU1006,"Isha Qureshi","Grade 10-C",Mathematics,Algebra,"Unit Test 1",2026-07-14,13.5,20,86,87
+STU1006,"Isha Qureshi","Grade 10-C",Mathematics,Geometry,"Unit Test 1",2026-07-14,13.5,20,86,87
+STU1006,"Isha Qureshi","Grade 10-C",Mathematics,Statistics,"Unit Test 1",2026-07-14,10.5,20,86,87
+STU1006,"Isha Qureshi","Grade 10-C",Science,Electricity,"Unit Test 1",2026-07-14,12.5,20,86,87
+STU1006,"Isha Qureshi","Grade 10-C",Science,"Chemical Reactions","Unit Test 1",2026-07-14,14.5,20,86,87
+STU1006,"Isha Qureshi","Grade 10-C",Science,"Life Processes","Unit Test 1",2026-07-14,12,20,86,87
+STU1006,"Isha Qureshi","Grade 10-C",English,Grammar,"Unit Test 1",2026-07-14,15.5,20,86,87
+STU1006,"Isha Qureshi","Grade 10-C",English,"Reading Comprehension","Unit Test 1",2026-07-14,14,20,86,87
+STU1006,"Isha Qureshi","Grade 10-C","Social Studies",History,"Unit Test 1",2026-07-14,13.5,20,86,87
+STU1006,"Isha Qureshi","Grade 10-C","Social Studies",Geography,"Unit Test 1",2026-07-14,15,20,86,87
+STU1006,"Isha Qureshi","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,13,20,86,87
+STU1006,"Isha Qureshi","Grade 10-C","Computer Science","Data Handling","Unit Test 1",2026-07-14,14.5,20,86,87
+STU1006,"Isha Qureshi","Grade 10-C",Mathematics,Algebra,"Unit Test 2",2026-08-18,11,20,92,81
+STU1006,"Isha Qureshi","Grade 10-C",Mathematics,Geometry,"Unit Test 2",2026-08-18,11,20,92,81
+STU1006,"Isha Qureshi","Grade 10-C",Mathematics,Statistics,"Unit Test 2",2026-08-18,12,20,92,81
+STU1006,"Isha Qureshi","Grade 10-C",Science,Electricity,"Unit Test 2",2026-08-18,12,20,92,81
+STU1006,"Isha Qureshi","Grade 10-C",Science,"Chemical Reactions","Unit Test 2",2026-08-18,13,20,92,81
+STU1006,"Isha Qureshi","Grade 10-C",Science,"Life Processes","Unit Test 2",2026-08-18,12.5,20,92,81
+STU1006,"Isha Qureshi","Grade 10-C",English,Grammar,"Unit Test 2",2026-08-18,14.5,20,92,81
+STU1006,"Isha Qureshi","Grade 10-C",English,"Reading Comprehension","Unit Test 2",2026-08-18,14.5,20,92,81
+STU1006,"Isha Qureshi","Grade 10-C","Social Studies",History,"Unit Test 2",2026-08-18,13.5,20,92,81
+STU1006,"Isha Qureshi","Grade 10-C","Social Studies",Geography,"Unit Test 2",2026-08-18,13.5,20,92,81
+STU1006,"Isha Qureshi","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,13.5,20,92,81
+STU1006,"Isha Qureshi","Grade 10-C","Computer Science","Data Handling","Unit Test 2",2026-08-18,12,20,92,81
+STU1006,"Isha Qureshi","Grade 10-C",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,26,40,93,78
+STU1006,"Isha Qureshi","Grade 10-C",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,22.5,40,93,78
+STU1006,"Isha Qureshi","Grade 10-C",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,25.5,40,93,78
+STU1006,"Isha Qureshi","Grade 10-C",Science,Electricity,"Mid-Term Examination",2026-09-22,20.5,40,93,78
+STU1006,"Isha Qureshi","Grade 10-C",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,23.5,40,93,78
+STU1006,"Isha Qureshi","Grade 10-C",Science,"Life Processes","Mid-Term Examination",2026-09-22,23.5,40,93,78
+STU1006,"Isha Qureshi","Grade 10-C",English,Grammar,"Mid-Term Examination",2026-09-22,28,40,93,78
+STU1006,"Isha Qureshi","Grade 10-C",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,25,40,93,78
+STU1006,"Isha Qureshi","Grade 10-C","Social Studies",History,"Mid-Term Examination",2026-09-22,28.5,40,93,78
+STU1006,"Isha Qureshi","Grade 10-C","Social Studies",Geography,"Mid-Term Examination",2026-09-22,31.5,40,93,78
+STU1006,"Isha Qureshi","Grade 10-C","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,27.5,40,93,78
+STU1006,"Isha Qureshi","Grade 10-C","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,27,40,93,78
+STU1006,"Isha Qureshi","Grade 10-C",Mathematics,Algebra,"Unit Test 3",2026-10-27,12,20,83,90
+STU1006,"Isha Qureshi","Grade 10-C",Mathematics,Geometry,"Unit Test 3",2026-10-27,11.5,20,83,90
+STU1006,"Isha Qureshi","Grade 10-C",Mathematics,Statistics,"Unit Test 3",2026-10-27,11.5,20,83,90
+STU1006,"Isha Qureshi","Grade 10-C",Science,Electricity,"Unit Test 3",2026-10-27,11.5,20,83,90
+STU1006,"Isha Qureshi","Grade 10-C",Science,"Chemical Reactions","Unit Test 3",2026-10-27,12.5,20,83,90
+STU1006,"Isha Qureshi","Grade 10-C",Science,"Life Processes","Unit Test 3",2026-10-27,13,20,83,90
+STU1006,"Isha Qureshi","Grade 10-C",English,Grammar,"Unit Test 3",2026-10-27,14.5,20,83,90
+STU1006,"Isha Qureshi","Grade 10-C",English,"Reading Comprehension","Unit Test 3",2026-10-27,14,20,83,90
+STU1006,"Isha Qureshi","Grade 10-C","Social Studies",History,"Unit Test 3",2026-10-27,15.5,20,83,90
+STU1006,"Isha Qureshi","Grade 10-C","Social Studies",Geography,"Unit Test 3",2026-10-27,14.5,20,83,90
+STU1006,"Isha Qureshi","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,12,20,83,90
+STU1006,"Isha Qureshi","Grade 10-C","Computer Science","Data Handling","Unit Test 3",2026-10-27,14.5,20,83,90
+STU1007,"Kabir Khan","Grade 10-A",Mathematics,Algebra,"Unit Test 1",2026-07-14,15,20,92,77
+STU1007,"Kabir Khan","Grade 10-A",Mathematics,Geometry,"Unit Test 1",2026-07-14,15.5,20,92,77
+STU1007,"Kabir Khan","Grade 10-A",Mathematics,Statistics,"Unit Test 1",2026-07-14,15,20,92,77
+STU1007,"Kabir Khan","Grade 10-A",Science,Electricity,"Unit Test 1",2026-07-14,13,20,92,77
+STU1007,"Kabir Khan","Grade 10-A",Science,"Chemical Reactions","Unit Test 1",2026-07-14,14,20,92,77
+STU1007,"Kabir Khan","Grade 10-A",Science,"Life Processes","Unit Test 1",2026-07-14,15,20,92,77
+STU1007,"Kabir Khan","Grade 10-A",English,Grammar,"Unit Test 1",2026-07-14,16,20,92,77
+STU1007,"Kabir Khan","Grade 10-A",English,"Reading Comprehension","Unit Test 1",2026-07-14,13.5,20,92,77
+STU1007,"Kabir Khan","Grade 10-A","Social Studies",History,"Unit Test 1",2026-07-14,15.5,20,92,77
+STU1007,"Kabir Khan","Grade 10-A","Social Studies",Geography,"Unit Test 1",2026-07-14,16.5,20,92,77
+STU1007,"Kabir Khan","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,13.5,20,92,77
+STU1007,"Kabir Khan","Grade 10-A","Computer Science","Data Handling","Unit Test 1",2026-07-14,15,20,92,77
+STU1007,"Kabir Khan","Grade 10-A",Mathematics,Algebra,"Unit Test 2",2026-08-18,14,20,90,90
+STU1007,"Kabir Khan","Grade 10-A",Mathematics,Geometry,"Unit Test 2",2026-08-18,13,20,90,90
+STU1007,"Kabir Khan","Grade 10-A",Mathematics,Statistics,"Unit Test 2",2026-08-18,14,20,90,90
+STU1007,"Kabir Khan","Grade 10-A",Science,Electricity,"Unit Test 2",2026-08-18,12.5,20,90,90
+STU1007,"Kabir Khan","Grade 10-A",Science,"Chemical Reactions","Unit Test 2",2026-08-18,16,20,90,90
+STU1007,"Kabir Khan","Grade 10-A",Science,"Life Processes","Unit Test 2",2026-08-18,15,20,90,90
+STU1007,"Kabir Khan","Grade 10-A",English,Grammar,"Unit Test 2",2026-08-18,15.5,20,90,90
+STU1007,"Kabir Khan","Grade 10-A",English,"Reading Comprehension","Unit Test 2",2026-08-18,15,20,90,90
+STU1007,"Kabir Khan","Grade 10-A","Social Studies",History,"Unit Test 2",2026-08-18,13,20,90,90
+STU1007,"Kabir Khan","Grade 10-A","Social Studies",Geography,"Unit Test 2",2026-08-18,18,20,90,90
+STU1007,"Kabir Khan","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,14,20,90,90
+STU1007,"Kabir Khan","Grade 10-A","Computer Science","Data Handling","Unit Test 2",2026-08-18,16,20,90,90
+STU1007,"Kabir Khan","Grade 10-A",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,29.5,40,89,84
+STU1007,"Kabir Khan","Grade 10-A",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,28.5,40,89,84
+STU1007,"Kabir Khan","Grade 10-A",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,29,40,89,84
+STU1007,"Kabir Khan","Grade 10-A",Science,Electricity,"Mid-Term Examination",2026-09-22,28.5,40,89,84
+STU1007,"Kabir Khan","Grade 10-A",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,29.5,40,89,84
+STU1007,"Kabir Khan","Grade 10-A",Science,"Life Processes","Mid-Term Examination",2026-09-22,26.5,40,89,84
+STU1007,"Kabir Khan","Grade 10-A",English,Grammar,"Mid-Term Examination",2026-09-22,32,40,89,84
+STU1007,"Kabir Khan","Grade 10-A",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,28.5,40,89,84
+STU1007,"Kabir Khan","Grade 10-A","Social Studies",History,"Mid-Term Examination",2026-09-22,29,40,89,84
+STU1007,"Kabir Khan","Grade 10-A","Social Studies",Geography,"Mid-Term Examination",2026-09-22,30,40,89,84
+STU1007,"Kabir Khan","Grade 10-A","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,29,40,89,84
+STU1007,"Kabir Khan","Grade 10-A","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,29,40,89,84
+STU1007,"Kabir Khan","Grade 10-A",Mathematics,Algebra,"Unit Test 3",2026-10-27,14.5,20,85,83
+STU1007,"Kabir Khan","Grade 10-A",Mathematics,Geometry,"Unit Test 3",2026-10-27,13,20,85,83
+STU1007,"Kabir Khan","Grade 10-A",Mathematics,Statistics,"Unit Test 3",2026-10-27,14,20,85,83
+STU1007,"Kabir Khan","Grade 10-A",Science,Electricity,"Unit Test 3",2026-10-27,13,20,85,83
+STU1007,"Kabir Khan","Grade 10-A",Science,"Chemical Reactions","Unit Test 3",2026-10-27,14,20,85,83
+STU1007,"Kabir Khan","Grade 10-A",Science,"Life Processes","Unit Test 3",2026-10-27,12,20,85,83
+STU1007,"Kabir Khan","Grade 10-A",English,Grammar,"Unit Test 3",2026-10-27,15,20,85,83
+STU1007,"Kabir Khan","Grade 10-A",English,"Reading Comprehension","Unit Test 3",2026-10-27,13.5,20,85,83
+STU1007,"Kabir Khan","Grade 10-A","Social Studies",History,"Unit Test 3",2026-10-27,15.5,20,85,83
+STU1007,"Kabir Khan","Grade 10-A","Social Studies",Geography,"Unit Test 3",2026-10-27,16,20,85,83
+STU1007,"Kabir Khan","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,15,20,85,83
+STU1007,"Kabir Khan","Grade 10-A","Computer Science","Data Handling","Unit Test 3",2026-10-27,15.5,20,85,83
+STU1008,"Meera Bose","Grade 10-B",Mathematics,Algebra,"Unit Test 1",2026-07-14,14.5,20,90,90
+STU1008,"Meera Bose","Grade 10-B",Mathematics,Geometry,"Unit Test 1",2026-07-14,12.5,20,90,90
+STU1008,"Meera Bose","Grade 10-B",Mathematics,Statistics,"Unit Test 1",2026-07-14,13,20,90,90
+STU1008,"Meera Bose","Grade 10-B",Science,Electricity,"Unit Test 1",2026-07-14,13,20,90,90
+STU1008,"Meera Bose","Grade 10-B",Science,"Chemical Reactions","Unit Test 1",2026-07-14,14.5,20,90,90
+STU1008,"Meera Bose","Grade 10-B",Science,"Life Processes","Unit Test 1",2026-07-14,16,20,90,90
+STU1008,"Meera Bose","Grade 10-B",English,Grammar,"Unit Test 1",2026-07-14,15,20,90,90
+STU1008,"Meera Bose","Grade 10-B",English,"Reading Comprehension","Unit Test 1",2026-07-14,14.5,20,90,90
+STU1008,"Meera Bose","Grade 10-B","Social Studies",History,"Unit Test 1",2026-07-14,15,20,90,90
+STU1008,"Meera Bose","Grade 10-B","Social Studies",Geography,"Unit Test 1",2026-07-14,17,20,90,90
+STU1008,"Meera Bose","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,15.5,20,90,90
+STU1008,"Meera Bose","Grade 10-B","Computer Science","Data Handling","Unit Test 1",2026-07-14,17,20,90,90
+STU1008,"Meera Bose","Grade 10-B",Mathematics,Algebra,"Unit Test 2",2026-08-18,13.5,20,85,91
+STU1008,"Meera Bose","Grade 10-B",Mathematics,Geometry,"Unit Test 2",2026-08-18,16.5,20,85,91
+STU1008,"Meera Bose","Grade 10-B",Mathematics,Statistics,"Unit Test 2",2026-08-18,13.5,20,85,91
+STU1008,"Meera Bose","Grade 10-B",Science,Electricity,"Unit Test 2",2026-08-18,13,20,85,91
+STU1008,"Meera Bose","Grade 10-B",Science,"Chemical Reactions","Unit Test 2",2026-08-18,12.5,20,85,91
+STU1008,"Meera Bose","Grade 10-B",Science,"Life Processes","Unit Test 2",2026-08-18,14.5,20,85,91
+STU1008,"Meera Bose","Grade 10-B",English,Grammar,"Unit Test 2",2026-08-18,16,20,85,91
+STU1008,"Meera Bose","Grade 10-B",English,"Reading Comprehension","Unit Test 2",2026-08-18,16.5,20,85,91
+STU1008,"Meera Bose","Grade 10-B","Social Studies",History,"Unit Test 2",2026-08-18,17.5,20,85,91
+STU1008,"Meera Bose","Grade 10-B","Social Studies",Geography,"Unit Test 2",2026-08-18,16,20,85,91
+STU1008,"Meera Bose","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,14,20,85,91
+STU1008,"Meera Bose","Grade 10-B","Computer Science","Data Handling","Unit Test 2",2026-08-18,13,20,85,91
+STU1008,"Meera Bose","Grade 10-B",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,27,40,93,90
+STU1008,"Meera Bose","Grade 10-B",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,26.5,40,93,90
+STU1008,"Meera Bose","Grade 10-B",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,25.5,40,93,90
+STU1008,"Meera Bose","Grade 10-B",Science,Electricity,"Mid-Term Examination",2026-09-22,24.5,40,93,90
+STU1008,"Meera Bose","Grade 10-B",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,27,40,93,90
+STU1008,"Meera Bose","Grade 10-B",Science,"Life Processes","Mid-Term Examination",2026-09-22,21.5,40,93,90
+STU1008,"Meera Bose","Grade 10-B",English,Grammar,"Mid-Term Examination",2026-09-22,33,40,93,90
+STU1008,"Meera Bose","Grade 10-B",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,27.5,40,93,90
+STU1008,"Meera Bose","Grade 10-B","Social Studies",History,"Mid-Term Examination",2026-09-22,27.5,40,93,90
+STU1008,"Meera Bose","Grade 10-B","Social Studies",Geography,"Mid-Term Examination",2026-09-22,34,40,93,90
+STU1008,"Meera Bose","Grade 10-B","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,31.5,40,93,90
+STU1008,"Meera Bose","Grade 10-B","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,33.5,40,93,90
+STU1008,"Meera Bose","Grade 10-B",Mathematics,Algebra,"Unit Test 3",2026-10-27,15,20,87,90
+STU1008,"Meera Bose","Grade 10-B",Mathematics,Geometry,"Unit Test 3",2026-10-27,13.5,20,87,90
+STU1008,"Meera Bose","Grade 10-B",Mathematics,Statistics,"Unit Test 3",2026-10-27,14,20,87,90
+STU1008,"Meera Bose","Grade 10-B",Science,Electricity,"Unit Test 3",2026-10-27,13,20,87,90
+STU1008,"Meera Bose","Grade 10-B",Science,"Chemical Reactions","Unit Test 3",2026-10-27,15,20,87,90
+STU1008,"Meera Bose","Grade 10-B",Science,"Life Processes","Unit Test 3",2026-10-27,13,20,87,90
+STU1008,"Meera Bose","Grade 10-B",English,Grammar,"Unit Test 3",2026-10-27,14.5,20,87,90
+STU1008,"Meera Bose","Grade 10-B",English,"Reading Comprehension","Unit Test 3",2026-10-27,16.5,20,87,90
+STU1008,"Meera Bose","Grade 10-B","Social Studies",History,"Unit Test 3",2026-10-27,14.5,20,87,90
+STU1008,"Meera Bose","Grade 10-B","Social Studies",Geography,"Unit Test 3",2026-10-27,17.5,20,87,90
+STU1008,"Meera Bose","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,15.5,20,87,90
+STU1008,"Meera Bose","Grade 10-B","Computer Science","Data Handling","Unit Test 3",2026-10-27,14.5,20,87,90
+STU1009,"Rohan Kulkarni","Grade 10-C",Mathematics,Algebra,"Unit Test 1",2026-07-14,14.5,20,91,83
+STU1009,"Rohan Kulkarni","Grade 10-C",Mathematics,Geometry,"Unit Test 1",2026-07-14,11.5,20,91,83
+STU1009,"Rohan Kulkarni","Grade 10-C",Mathematics,Statistics,"Unit Test 1",2026-07-14,12,20,91,83
+STU1009,"Rohan Kulkarni","Grade 10-C",Science,Electricity,"Unit Test 1",2026-07-14,14.5,20,91,83
+STU1009,"Rohan Kulkarni","Grade 10-C",Science,"Chemical Reactions","Unit Test 1",2026-07-14,13.5,20,91,83
+STU1009,"Rohan Kulkarni","Grade 10-C",Science,"Life Processes","Unit Test 1",2026-07-14,11.5,20,91,83
+STU1009,"Rohan Kulkarni","Grade 10-C",English,Grammar,"Unit Test 1",2026-07-14,12,20,91,83
+STU1009,"Rohan Kulkarni","Grade 10-C",English,"Reading Comprehension","Unit Test 1",2026-07-14,15,20,91,83
+STU1009,"Rohan Kulkarni","Grade 10-C","Social Studies",History,"Unit Test 1",2026-07-14,13,20,91,83
+STU1009,"Rohan Kulkarni","Grade 10-C","Social Studies",Geography,"Unit Test 1",2026-07-14,12.5,20,91,83
+STU1009,"Rohan Kulkarni","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,12,20,91,83
+STU1009,"Rohan Kulkarni","Grade 10-C","Computer Science","Data Handling","Unit Test 1",2026-07-14,15,20,91,83
+STU1009,"Rohan Kulkarni","Grade 10-C",Mathematics,Algebra,"Unit Test 2",2026-08-18,11,20,89,91
+STU1009,"Rohan Kulkarni","Grade 10-C",Mathematics,Geometry,"Unit Test 2",2026-08-18,12,20,89,91
+STU1009,"Rohan Kulkarni","Grade 10-C",Mathematics,Statistics,"Unit Test 2",2026-08-18,11.5,20,89,91
+STU1009,"Rohan Kulkarni","Grade 10-C",Science,Electricity,"Unit Test 2",2026-08-18,10.5,20,89,91
+STU1009,"Rohan Kulkarni","Grade 10-C",Science,"Chemical Reactions","Unit Test 2",2026-08-18,11,20,89,91
+STU1009,"Rohan Kulkarni","Grade 10-C",Science,"Life Processes","Unit Test 2",2026-08-18,15,20,89,91
+STU1009,"Rohan Kulkarni","Grade 10-C",English,Grammar,"Unit Test 2",2026-08-18,13.5,20,89,91
+STU1009,"Rohan Kulkarni","Grade 10-C",English,"Reading Comprehension","Unit Test 2",2026-08-18,15,20,89,91
+STU1009,"Rohan Kulkarni","Grade 10-C","Social Studies",History,"Unit Test 2",2026-08-18,13,20,89,91
+STU1009,"Rohan Kulkarni","Grade 10-C","Social Studies",Geography,"Unit Test 2",2026-08-18,12.5,20,89,91
+STU1009,"Rohan Kulkarni","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,12.5,20,89,91
+STU1009,"Rohan Kulkarni","Grade 10-C","Computer Science","Data Handling","Unit Test 2",2026-08-18,13.5,20,89,91
+STU1009,"Rohan Kulkarni","Grade 10-C",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,24.5,40,84,83
+STU1009,"Rohan Kulkarni","Grade 10-C",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,27,40,84,83
+STU1009,"Rohan Kulkarni","Grade 10-C",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,24,40,84,83
+STU1009,"Rohan Kulkarni","Grade 10-C",Science,Electricity,"Mid-Term Examination",2026-09-22,23,40,84,83
+STU1009,"Rohan Kulkarni","Grade 10-C",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,27,40,84,83
+STU1009,"Rohan Kulkarni","Grade 10-C",Science,"Life Processes","Mid-Term Examination",2026-09-22,26.5,40,84,83
+STU1009,"Rohan Kulkarni","Grade 10-C",English,Grammar,"Mid-Term Examination",2026-09-22,28.5,40,84,83
+STU1009,"Rohan Kulkarni","Grade 10-C",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,30.5,40,84,83
+STU1009,"Rohan Kulkarni","Grade 10-C","Social Studies",History,"Mid-Term Examination",2026-09-22,26,40,84,83
+STU1009,"Rohan Kulkarni","Grade 10-C","Social Studies",Geography,"Mid-Term Examination",2026-09-22,27.5,40,84,83
+STU1009,"Rohan Kulkarni","Grade 10-C","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,23.5,40,84,83
+STU1009,"Rohan Kulkarni","Grade 10-C","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,26.5,40,84,83
+STU1009,"Rohan Kulkarni","Grade 10-C",Mathematics,Algebra,"Unit Test 3",2026-10-27,13,20,89,75
+STU1009,"Rohan Kulkarni","Grade 10-C",Mathematics,Geometry,"Unit Test 3",2026-10-27,14.5,20,89,75
+STU1009,"Rohan Kulkarni","Grade 10-C",Mathematics,Statistics,"Unit Test 3",2026-10-27,11.5,20,89,75
+STU1009,"Rohan Kulkarni","Grade 10-C",Science,Electricity,"Unit Test 3",2026-10-27,11,20,89,75
+STU1009,"Rohan Kulkarni","Grade 10-C",Science,"Chemical Reactions","Unit Test 3",2026-10-27,13,20,89,75
+STU1009,"Rohan Kulkarni","Grade 10-C",Science,"Life Processes","Unit Test 3",2026-10-27,13.5,20,89,75
+STU1009,"Rohan Kulkarni","Grade 10-C",English,Grammar,"Unit Test 3",2026-10-27,15,20,89,75
+STU1009,"Rohan Kulkarni","Grade 10-C",English,"Reading Comprehension","Unit Test 3",2026-10-27,14,20,89,75
+STU1009,"Rohan Kulkarni","Grade 10-C","Social Studies",History,"Unit Test 3",2026-10-27,13.5,20,89,75
+STU1009,"Rohan Kulkarni","Grade 10-C","Social Studies",Geography,"Unit Test 3",2026-10-27,15,20,89,75
+STU1009,"Rohan Kulkarni","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,12.5,20,89,75
+STU1009,"Rohan Kulkarni","Grade 10-C","Computer Science","Data Handling","Unit Test 3",2026-10-27,12.5,20,89,75
+STU1010,"Saanvi Fernandes","Grade 10-A",Mathematics,Algebra,"Unit Test 1",2026-07-14,14,20,90,78
+STU1010,"Saanvi Fernandes","Grade 10-A",Mathematics,Geometry,"Unit Test 1",2026-07-14,13.5,20,90,78
+STU1010,"Saanvi Fernandes","Grade 10-A",Mathematics,Statistics,"Unit Test 1",2026-07-14,14,20,90,78
+STU1010,"Saanvi Fernandes","Grade 10-A",Science,Electricity,"Unit Test 1",2026-07-14,14.5,20,90,78
+STU1010,"Saanvi Fernandes","Grade 10-A",Science,"Chemical Reactions","Unit Test 1",2026-07-14,14,20,90,78
+STU1010,"Saanvi Fernandes","Grade 10-A",Science,"Life Processes","Unit Test 1",2026-07-14,15.5,20,90,78
+STU1010,"Saanvi Fernandes","Grade 10-A",English,Grammar,"Unit Test 1",2026-07-14,15.5,20,90,78
+STU1010,"Saanvi Fernandes","Grade 10-A",English,"Reading Comprehension","Unit Test 1",2026-07-14,16,20,90,78
+STU1010,"Saanvi Fernandes","Grade 10-A","Social Studies",History,"Unit Test 1",2026-07-14,15.5,20,90,78
+STU1010,"Saanvi Fernandes","Grade 10-A","Social Studies",Geography,"Unit Test 1",2026-07-14,14.5,20,90,78
+STU1010,"Saanvi Fernandes","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,13,20,90,78
+STU1010,"Saanvi Fernandes","Grade 10-A","Computer Science","Data Handling","Unit Test 1",2026-07-14,15.5,20,90,78
+STU1010,"Saanvi Fernandes","Grade 10-A",Mathematics,Algebra,"Unit Test 2",2026-08-18,13,20,82,85
+STU1010,"Saanvi Fernandes","Grade 10-A",Mathematics,Geometry,"Unit Test 2",2026-08-18,12,20,82,85
+STU1010,"Saanvi Fernandes","Grade 10-A",Mathematics,Statistics,"Unit Test 2",2026-08-18,14,20,82,85
+STU1010,"Saanvi Fernandes","Grade 10-A",Science,Electricity,"Unit Test 2",2026-08-18,13.5,20,82,85
+STU1010,"Saanvi Fernandes","Grade 10-A",Science,"Chemical Reactions","Unit Test 2",2026-08-18,14,20,82,85
+STU1010,"Saanvi Fernandes","Grade 10-A",Science,"Life Processes","Unit Test 2",2026-08-18,15,20,82,85
+STU1010,"Saanvi Fernandes","Grade 10-A",English,Grammar,"Unit Test 2",2026-08-18,17.5,20,82,85
+STU1010,"Saanvi Fernandes","Grade 10-A",English,"Reading Comprehension","Unit Test 2",2026-08-18,16.5,20,82,85
+STU1010,"Saanvi Fernandes","Grade 10-A","Social Studies",History,"Unit Test 2",2026-08-18,15.5,20,82,85
+STU1010,"Saanvi Fernandes","Grade 10-A","Social Studies",Geography,"Unit Test 2",2026-08-18,15,20,82,85
+STU1010,"Saanvi Fernandes","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,14.5,20,82,85
+STU1010,"Saanvi Fernandes","Grade 10-A","Computer Science","Data Handling","Unit Test 2",2026-08-18,15,20,82,85
+STU1010,"Saanvi Fernandes","Grade 10-A",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,29.5,40,88,89
+STU1010,"Saanvi Fernandes","Grade 10-A",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,26,40,88,89
+STU1010,"Saanvi Fernandes","Grade 10-A",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,26,40,88,89
+STU1010,"Saanvi Fernandes","Grade 10-A",Science,Electricity,"Mid-Term Examination",2026-09-22,29.5,40,86,89
+STU1010,"Saanvi Fernandes","Grade 10-A",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,27,40,86,89
+STU1010,"Saanvi Fernandes","Grade 10-A",Science,"Life Processes","Mid-Term Examination",2026-09-22,29,40,86,89
+STU1010,"Saanvi Fernandes","Grade 10-A",English,Grammar,"Mid-Term Examination",2026-09-22,33,40,88,89
+STU1010,"Saanvi Fernandes","Grade 10-A",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,30,40,88,89
+STU1010,"Saanvi Fernandes","Grade 10-A","Social Studies",History,"Mid-Term Examination",2026-09-22,32.5,40,88,89
+STU1010,"Saanvi Fernandes","Grade 10-A","Social Studies",Geography,"Mid-Term Examination",2026-09-22,30,40,88,89
+STU1010,"Saanvi Fernandes","Grade 10-A","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,28.5,40,88,89
+STU1010,"Saanvi Fernandes","Grade 10-A","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,27.5,40,88,89
+STU1010,"Saanvi Fernandes","Grade 10-A",Mathematics,Algebra,"Unit Test 3",2026-10-27,13.5,20,89,78
+STU1010,"Saanvi Fernandes","Grade 10-A",Mathematics,Geometry,"Unit Test 3",2026-10-27,13.5,20,89,78
+STU1010,"Saanvi Fernandes","Grade 10-A",Mathematics,Statistics,"Unit Test 3",2026-10-27,13,20,89,78
+STU1010,"Saanvi Fernandes","Grade 10-A",Science,Electricity,"Unit Test 3",2026-10-27,13.5,20,89,78
+STU1010,"Saanvi Fernandes","Grade 10-A",Science,"Chemical Reactions","Unit Test 3",2026-10-27,15.5,20,89,78
+STU1010,"Saanvi Fernandes","Grade 10-A",Science,"Life Processes","Unit Test 3",2026-10-27,16,20,89,78
+STU1010,"Saanvi Fernandes","Grade 10-A",English,Grammar,"Unit Test 3",2026-10-27,15.5,20,89,78
+STU1010,"Saanvi Fernandes","Grade 10-A",English,"Reading Comprehension","Unit Test 3",2026-10-27,16.5,20,89,78
+STU1010,"Saanvi Fernandes","Grade 10-A","Social Studies",History,"Unit Test 3",2026-10-27,16,20,89,78
+STU1010,"Saanvi Fernandes","Grade 10-A","Social Studies",Geography,"Unit Test 3",2026-10-27,17.5,20,89,78
+STU1010,"Saanvi Fernandes","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,14,20,89,78
+STU1010,"Saanvi Fernandes","Grade 10-A","Computer Science","Data Handling","Unit Test 3",2026-10-27,14,20,89,78
+STU1011,"Aditya Naidu","Grade 10-B",Mathematics,Algebra,"Unit Test 1",2026-07-14,13.5,20,94,86
+STU1011,"Aditya Naidu","Grade 10-B",Mathematics,Geometry,"Unit Test 1",2026-07-14,14.5,20,94,86
+STU1011,"Aditya Naidu","Grade 10-B",Mathematics,Statistics,"Unit Test 1",2026-07-14,12.5,20,94,86
+STU1011,"Aditya Naidu","Grade 10-B",Science,Electricity,"Unit Test 1",2026-07-14,14.5,20,94,86
+STU1011,"Aditya Naidu","Grade 10-B",Science,"Chemical Reactions","Unit Test 1",2026-07-14,13,20,94,86
+STU1011,"Aditya Naidu","Grade 10-B",Science,"Life Processes","Unit Test 1",2026-07-14,12,20,94,86
+STU1011,"Aditya Naidu","Grade 10-B",English,Grammar,"Unit Test 1",2026-07-14,16.5,20,94,86
+STU1011,"Aditya Naidu","Grade 10-B",English,"Reading Comprehension","Unit Test 1",2026-07-14,15.5,20,94,86
+STU1011,"Aditya Naidu","Grade 10-B","Social Studies",History,"Unit Test 1",2026-07-14,15.5,20,94,86
+STU1011,"Aditya Naidu","Grade 10-B","Social Studies",Geography,"Unit Test 1",2026-07-14,16.5,20,94,86
+STU1011,"Aditya Naidu","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,13,20,94,86
+STU1011,"Aditya Naidu","Grade 10-B","Computer Science","Data Handling","Unit Test 1",2026-07-14,14,20,94,86
+STU1011,"Aditya Naidu","Grade 10-B",Mathematics,Algebra,"Unit Test 2",2026-08-18,12.5,20,91,83
+STU1011,"Aditya Naidu","Grade 10-B",Mathematics,Geometry,"Unit Test 2",2026-08-18,11.5,20,91,83
+STU1011,"Aditya Naidu","Grade 10-B",Mathematics,Statistics,"Unit Test 2",2026-08-18,13,20,91,83
+STU1011,"Aditya Naidu","Grade 10-B",Science,Electricity,"Unit Test 2",2026-08-18,13,20,91,83
+STU1011,"Aditya Naidu","Grade 10-B",Science,"Chemical Reactions","Unit Test 2",2026-08-18,15,20,91,83
+STU1011,"Aditya Naidu","Grade 10-B",Science,"Life Processes","Unit Test 2",2026-08-18,13.5,20,91,83
+STU1011,"Aditya Naidu","Grade 10-B",English,Grammar,"Unit Test 2",2026-08-18,15.5,20,91,83
+STU1011,"Aditya Naidu","Grade 10-B",English,"Reading Comprehension","Unit Test 2",2026-08-18,14,20,91,83
+STU1011,"Aditya Naidu","Grade 10-B","Social Studies",History,"Unit Test 2",2026-08-18,13.5,20,91,83
+STU1011,"Aditya Naidu","Grade 10-B","Social Studies",Geography,"Unit Test 2",2026-08-18,15,20,91,83
+STU1011,"Aditya Naidu","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,12.5,20,91,83
+STU1011,"Aditya Naidu","Grade 10-B","Computer Science","Data Handling","Unit Test 2",2026-08-18,13.5,20,91,83
+STU1011,"Aditya Naidu","Grade 10-B",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,25.5,40,83,74
+STU1011,"Aditya Naidu","Grade 10-B",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,26.5,40,83,74
+STU1011,"Aditya Naidu","Grade 10-B",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,26,40,83,74
+STU1011,"Aditya Naidu","Grade 10-B",Science,Electricity,"Mid-Term Examination",2026-09-22,26.5,40,83,74
+STU1011,"Aditya Naidu","Grade 10-B",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,28.5,40,83,74
+STU1011,"Aditya Naidu","Grade 10-B",Science,"Life Processes","Mid-Term Examination",2026-09-22,29,40,83,74
+STU1011,"Aditya Naidu","Grade 10-B",English,Grammar,"Mid-Term Examination",2026-09-22,32.5,40,83,74
+STU1011,"Aditya Naidu","Grade 10-B",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,30.5,40,83,74
+STU1011,"Aditya Naidu","Grade 10-B","Social Studies",History,"Mid-Term Examination",2026-09-22,28.5,40,83,74
+STU1011,"Aditya Naidu","Grade 10-B","Social Studies",Geography,"Mid-Term Examination",2026-09-22,30,40,83,74
+STU1011,"Aditya Naidu","Grade 10-B","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,29.5,40,83,74
+STU1011,"Aditya Naidu","Grade 10-B","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,30,40,83,74
+STU1011,"Aditya Naidu","Grade 10-B",Mathematics,Algebra,"Unit Test 3",2026-10-27,12.5,20,88,84
+STU1011,"Aditya Naidu","Grade 10-B",Mathematics,Geometry,"Unit Test 3",2026-10-27,13.5,20,88,84
+STU1011,"Aditya Naidu","Grade 10-B",Mathematics,Statistics,"Unit Test 3",2026-10-27,12.5,20,88,84
+STU1011,"Aditya Naidu","Grade 10-B",Science,Electricity,"Unit Test 3",2026-10-27,11,20,88,84
+STU1011,"Aditya Naidu","Grade 10-B",Science,"Chemical Reactions","Unit Test 3",2026-10-27,15,20,88,84
+STU1011,"Aditya Naidu","Grade 10-B",Science,"Life Processes","Unit Test 3",2026-10-27,12.5,20,88,84
+STU1011,"Aditya Naidu","Grade 10-B",English,Grammar,"Unit Test 3",2026-10-27,15.5,20,88,84
+STU1011,"Aditya Naidu","Grade 10-B",English,"Reading Comprehension","Unit Test 3",2026-10-27,14.5,20,88,84
+STU1011,"Aditya Naidu","Grade 10-B","Social Studies",History,"Unit Test 3",2026-10-27,16.5,20,88,84
+STU1011,"Aditya Naidu","Grade 10-B","Social Studies",Geography,"Unit Test 3",2026-10-27,14,20,88,84
+STU1011,"Aditya Naidu","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,12.5,20,88,84
+STU1011,"Aditya Naidu","Grade 10-B","Computer Science","Data Handling","Unit Test 3",2026-10-27,14.5,20,88,84
+STU1012,"Kavya Gupta","Grade 10-C",Mathematics,Algebra,"Unit Test 1",2026-07-14,5,20,62,46
+STU1012,"Kavya Gupta","Grade 10-C",Mathematics,Geometry,"Unit Test 1",2026-07-14,4.5,20,62,46
+STU1012,"Kavya Gupta","Grade 10-C",Mathematics,Statistics,"Unit Test 1",2026-07-14,6,20,62,46
+STU1012,"Kavya Gupta","Grade 10-C",Science,Electricity,"Unit Test 1",2026-07-14,5,20,62,46
+STU1012,"Kavya Gupta","Grade 10-C",Science,"Chemical Reactions","Unit Test 1",2026-07-14,5,20,62,46
+STU1012,"Kavya Gupta","Grade 10-C",Science,"Life Processes","Unit Test 1",2026-07-14,5.5,20,62,46
+STU1012,"Kavya Gupta","Grade 10-C",English,Grammar,"Unit Test 1",2026-07-14,7,20,62,46
+STU1012,"Kavya Gupta","Grade 10-C",English,"Reading Comprehension","Unit Test 1",2026-07-14,6,20,62,46
+STU1012,"Kavya Gupta","Grade 10-C","Social Studies",History,"Unit Test 1",2026-07-14,6.5,20,62,46
+STU1012,"Kavya Gupta","Grade 10-C","Social Studies",Geography,"Unit Test 1",2026-07-14,8,20,62,46
+STU1012,"Kavya Gupta","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,6,20,62,46
+STU1012,"Kavya Gupta","Grade 10-C","Computer Science","Data Handling","Unit Test 1",2026-07-14,7,20,62,46
+STU1012,"Kavya Gupta","Grade 10-C",Mathematics,Algebra,"Unit Test 2",2026-08-18,6,20,64,46
+STU1012,"Kavya Gupta","Grade 10-C",Mathematics,Geometry,"Unit Test 2",2026-08-18,4.5,20,64,46
+STU1012,"Kavya Gupta","Grade 10-C",Mathematics,Statistics,"Unit Test 2",2026-08-18,6,20,64,46
+STU1012,"Kavya Gupta","Grade 10-C",Science,Electricity,"Unit Test 2",2026-08-18,3.5,20,64,46
+STU1012,"Kavya Gupta","Grade 10-C",Science,"Chemical Reactions","Unit Test 2",2026-08-18,7,20,64,46
+STU1012,"Kavya Gupta","Grade 10-C",Science,"Life Processes","Unit Test 2",2026-08-18,5.5,20,64,46
+STU1012,"Kavya Gupta","Grade 10-C",English,Grammar,"Unit Test 2",2026-08-18,5.5,20,64,46
+STU1012,"Kavya Gupta","Grade 10-C",English,"Reading Comprehension","Unit Test 2",2026-08-18,5,20,64,46
+STU1012,"Kavya Gupta","Grade 10-C","Social Studies",History,"Unit Test 2",2026-08-18,5,20,64,46
+STU1012,"Kavya Gupta","Grade 10-C","Social Studies",Geography,"Unit Test 2",2026-08-18,6,20,64,46
+STU1012,"Kavya Gupta","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,5.5,20,64,46
+STU1012,"Kavya Gupta","Grade 10-C","Computer Science","Data Handling","Unit Test 2",2026-08-18,3.5,20,64,46
+STU1012,"Kavya Gupta","Grade 10-C",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,10.5,40,62,47
+STU1012,"Kavya Gupta","Grade 10-C",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,10,40,62,47
+STU1012,"Kavya Gupta","Grade 10-C",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,6,40,62,47
+STU1012,"Kavya Gupta","Grade 10-C",Science,Electricity,"Mid-Term Examination",2026-09-22,10.5,40,62,47
+STU1012,"Kavya Gupta","Grade 10-C",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,11,40,62,47
+STU1012,"Kavya Gupta","Grade 10-C",Science,"Life Processes","Mid-Term Examination",2026-09-22,11.5,40,62,47
+STU1012,"Kavya Gupta","Grade 10-C",English,Grammar,"Mid-Term Examination",2026-09-22,13,40,62,47
+STU1012,"Kavya Gupta","Grade 10-C",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,16.5,40,62,47
+STU1012,"Kavya Gupta","Grade 10-C","Social Studies",History,"Mid-Term Examination",2026-09-22,10.5,40,62,47
+STU1012,"Kavya Gupta","Grade 10-C","Social Studies",Geography,"Mid-Term Examination",2026-09-22,11,40,62,47
+STU1012,"Kavya Gupta","Grade 10-C","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,10,40,62,47
+STU1012,"Kavya Gupta","Grade 10-C","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,13.5,40,62,47
+STU1012,"Kavya Gupta","Grade 10-C",Mathematics,Algebra,"Unit Test 3",2026-10-27,6.5,20,63,46
+STU1012,"Kavya Gupta","Grade 10-C",Mathematics,Geometry,"Unit Test 3",2026-10-27,4.5,20,63,46
+STU1012,"Kavya Gupta","Grade 10-C",Mathematics,Statistics,"Unit Test 3",2026-10-27,4.5,20,63,46
+STU1012,"Kavya Gupta","Grade 10-C",Science,Electricity,"Unit Test 3",2026-10-27,4.5,20,63,46
+STU1012,"Kavya Gupta","Grade 10-C",Science,"Chemical Reactions","Unit Test 3",2026-10-27,6,20,63,46
+STU1012,"Kavya Gupta","Grade 10-C",Science,"Life Processes","Unit Test 3",2026-10-27,4.5,20,63,46
+STU1012,"Kavya Gupta","Grade 10-C",English,Grammar,"Unit Test 3",2026-10-27,8,20,63,46
+STU1012,"Kavya Gupta","Grade 10-C",English,"Reading Comprehension","Unit Test 3",2026-10-27,5.5,20,63,46
+STU1012,"Kavya Gupta","Grade 10-C","Social Studies",History,"Unit Test 3",2026-10-27,7.5,20,63,46
+STU1012,"Kavya Gupta","Grade 10-C","Social Studies",Geography,"Unit Test 3",2026-10-27,9,20,63,46
+STU1012,"Kavya Gupta","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,5,20,63,46
+STU1012,"Kavya Gupta","Grade 10-C","Computer Science","Data Handling","Unit Test 3",2026-10-27,6.5,20,63,46
+STU1013,"Reyansh Singh","Grade 10-A",Mathematics,Algebra,"Unit Test 1",2026-07-14,5.5,20,62,46
+STU1013,"Reyansh Singh","Grade 10-A",Mathematics,Geometry,"Unit Test 1",2026-07-14,9,20,62,46
+STU1013,"Reyansh Singh","Grade 10-A",Mathematics,Statistics,"Unit Test 1",2026-07-14,5.5,20,62,46
+STU1013,"Reyansh Singh","Grade 10-A",Science,Electricity,"Unit Test 1",2026-07-14,7.5,20,62,46
+STU1013,"Reyansh Singh","Grade 10-A",Science,"Chemical Reactions","Unit Test 1",2026-07-14,6,20,62,46
+STU1013,"Reyansh Singh","Grade 10-A",Science,"Life Processes","Unit Test 1",2026-07-14,5.5,20,62,46
+STU1013,"Reyansh Singh","Grade 10-A",English,Grammar,"Unit Test 1",2026-07-14,5.5,20,62,46
+STU1013,"Reyansh Singh","Grade 10-A",English,"Reading Comprehension","Unit Test 1",2026-07-14,8,20,62,46
+STU1013,"Reyansh Singh","Grade 10-A","Social Studies",History,"Unit Test 1",2026-07-14,7.5,20,62,46
+STU1013,"Reyansh Singh","Grade 10-A","Social Studies",Geography,"Unit Test 1",2026-07-14,7,20,62,46
+STU1013,"Reyansh Singh","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,6.5,20,62,46
+STU1013,"Reyansh Singh","Grade 10-A","Computer Science","Data Handling","Unit Test 1",2026-07-14,6.5,20,62,46
+STU1013,"Reyansh Singh","Grade 10-A",Mathematics,Algebra,"Unit Test 2",2026-08-18,8.5,20,62,37
+STU1013,"Reyansh Singh","Grade 10-A",Mathematics,Geometry,"Unit Test 2",2026-08-18,6.5,20,62,37
+STU1013,"Reyansh Singh","Grade 10-A",Mathematics,Statistics,"Unit Test 2",2026-08-18,8,20,62,37
+STU1013,"Reyansh Singh","Grade 10-A",Science,Electricity,"Unit Test 2",2026-08-18,6,20,62,37
+STU1013,"Reyansh Singh","Grade 10-A",Science,"Chemical Reactions","Unit Test 2",2026-08-18,7,20,62,37
+STU1013,"Reyansh Singh","Grade 10-A",Science,"Life Processes","Unit Test 2",2026-08-18,7,20,62,37
+STU1013,"Reyansh Singh","Grade 10-A",English,Grammar,"Unit Test 2",2026-08-18,8.5,20,62,37
+STU1013,"Reyansh Singh","Grade 10-A",English,"Reading Comprehension","Unit Test 2",2026-08-18,10,20,62,37
+STU1013,"Reyansh Singh","Grade 10-A","Social Studies",History,"Unit Test 2",2026-08-18,8,20,62,37
+STU1013,"Reyansh Singh","Grade 10-A","Social Studies",Geography,"Unit Test 2",2026-08-18,10.5,20,62,37
+STU1013,"Reyansh Singh","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,6,20,62,37
+STU1013,"Reyansh Singh","Grade 10-A","Computer Science","Data Handling","Unit Test 2",2026-08-18,7,20,62,37
+STU1013,"Reyansh Singh","Grade 10-A",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,15,40,57,44
+STU1013,"Reyansh Singh","Grade 10-A",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,13,40,57,44
+STU1013,"Reyansh Singh","Grade 10-A",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,12.5,40,57,44
+STU1013,"Reyansh Singh","Grade 10-A",Science,Electricity,"Mid-Term Examination",2026-09-22,11.5,40,57,44
+STU1013,"Reyansh Singh","Grade 10-A",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,16.5,40,57,44
+STU1013,"Reyansh Singh","Grade 10-A",Science,"Life Processes","Mid-Term Examination",2026-09-22,16,40,57,44
+STU1013,"Reyansh Singh","Grade 10-A",English,Grammar,"Mid-Term Examination",2026-09-22,19,40,57,44
+STU1013,"Reyansh Singh","Grade 10-A",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,18,40,57,44
+STU1013,"Reyansh Singh","Grade 10-A","Social Studies",History,"Mid-Term Examination",2026-09-22,17.5,40,57,44
+STU1013,"Reyansh Singh","Grade 10-A","Social Studies",Geography,"Mid-Term Examination",2026-09-22,17.5,40,57,44
+STU1013,"Reyansh Singh","Grade 10-A","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,19,40,57,44
+STU1013,"Reyansh Singh","Grade 10-A","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,17,40,57,44
+STU1013,"Reyansh Singh","Grade 10-A",Mathematics,Algebra,"Unit Test 3",2026-10-27,9,20,60,38
+STU1013,"Reyansh Singh","Grade 10-A",Mathematics,Geometry,"Unit Test 3",2026-10-27,7.5,20,60,38
+STU1013,"Reyansh Singh","Grade 10-A",Mathematics,Statistics,"Unit Test 3",2026-10-27,6,20,60,38
+STU1013,"Reyansh Singh","Grade 10-A",Science,Electricity,"Unit Test 3",2026-10-27,7.5,20,60,38
+STU1013,"Reyansh Singh","Grade 10-A",Science,"Chemical Reactions","Unit Test 3",2026-10-27,8.5,20,60,38
+STU1013,"Reyansh Singh","Grade 10-A",Science,"Life Processes","Unit Test 3",2026-10-27,5.5,20,60,38
+STU1013,"Reyansh Singh","Grade 10-A",English,Grammar,"Unit Test 3",2026-10-27,9.5,20,60,38
+STU1013,"Reyansh Singh","Grade 10-A",English,"Reading Comprehension","Unit Test 3",2026-10-27,10,20,60,38
+STU1013,"Reyansh Singh","Grade 10-A","Social Studies",History,"Unit Test 3",2026-10-27,8,20,60,38
+STU1013,"Reyansh Singh","Grade 10-A","Social Studies",Geography,"Unit Test 3",2026-10-27,8.5,20,60,38
+STU1013,"Reyansh Singh","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,7,20,60,38
+STU1013,"Reyansh Singh","Grade 10-A","Computer Science","Data Handling","Unit Test 3",2026-10-27,7.5,20,60,38
+STU1014,"Tara Desai","Grade 10-B",Mathematics,Algebra,"Unit Test 1",2026-07-14,4,20,44,22
+STU1014,"Tara Desai","Grade 10-B",Mathematics,Geometry,"Unit Test 1",2026-07-14,4.5,20,44,22
+STU1014,"Tara Desai","Grade 10-B",Mathematics,Statistics,"Unit Test 1",2026-07-14,2.5,20,44,22
+STU1014,"Tara Desai","Grade 10-B",Science,Electricity,"Unit Test 1",2026-07-14,3,20,44,22
+STU1014,"Tara Desai","Grade 10-B",Science,"Chemical Reactions","Unit Test 1",2026-07-14,4.5,20,44,22
+STU1014,"Tara Desai","Grade 10-B",Science,"Life Processes","Unit Test 1",2026-07-14,5.5,20,44,22
+STU1014,"Tara Desai","Grade 10-B",English,Grammar,"Unit Test 1",2026-07-14,4.5,20,44,22
+STU1014,"Tara Desai","Grade 10-B",English,"Reading Comprehension","Unit Test 1",2026-07-14,4.5,20,44,22
+STU1014,"Tara Desai","Grade 10-B","Social Studies",History,"Unit Test 1",2026-07-14,4,20,44,22
+STU1014,"Tara Desai","Grade 10-B","Social Studies",Geography,"Unit Test 1",2026-07-14,4.5,20,44,22
+STU1014,"Tara Desai","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,3.5,20,44,22
+STU1014,"Tara Desai","Grade 10-B","Computer Science","Data Handling","Unit Test 1",2026-07-14,4,20,44,22
+STU1014,"Tara Desai","Grade 10-B",Mathematics,Algebra,"Unit Test 2",2026-08-18,4,20,38,20
+STU1014,"Tara Desai","Grade 10-B",Mathematics,Geometry,"Unit Test 2",2026-08-18,4.5,20,38,20
+STU1014,"Tara Desai","Grade 10-B",Mathematics,Statistics,"Unit Test 2",2026-08-18,3,20,38,20
+STU1014,"Tara Desai","Grade 10-B",Science,Electricity,"Unit Test 2",2026-08-18,3.5,20,38,20
+STU1014,"Tara Desai","Grade 10-B",Science,"Chemical Reactions","Unit Test 2",2026-08-18,4.5,20,38,20
+STU1014,"Tara Desai","Grade 10-B",Science,"Life Processes","Unit Test 2",2026-08-18,4.5,20,38,20
+STU1014,"Tara Desai","Grade 10-B",English,Grammar,"Unit Test 2",2026-08-18,5.5,20,38,20
+STU1014,"Tara Desai","Grade 10-B",English,"Reading Comprehension","Unit Test 2",2026-08-18,4,20,38,20
+STU1014,"Tara Desai","Grade 10-B","Social Studies",History,"Unit Test 2",2026-08-18,5,20,38,20
+STU1014,"Tara Desai","Grade 10-B","Social Studies",Geography,"Unit Test 2",2026-08-18,4,20,38,20
+STU1014,"Tara Desai","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,3.5,20,38,20
+STU1014,"Tara Desai","Grade 10-B","Computer Science","Data Handling","Unit Test 2",2026-08-18,5,20,38,20
+STU1014,"Tara Desai","Grade 10-B",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,10.5,40,37,15
+STU1014,"Tara Desai","Grade 10-B",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,9,40,37,15
+STU1014,"Tara Desai","Grade 10-B",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,6,40,37,15
+STU1014,"Tara Desai","Grade 10-B",Science,Electricity,"Mid-Term Examination",2026-09-22,6.5,40,37,15
+STU1014,"Tara Desai","Grade 10-B",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,9,40,37,15
+STU1014,"Tara Desai","Grade 10-B",Science,"Life Processes","Mid-Term Examination",2026-09-22,11,40,37,15
+STU1014,"Tara Desai","Grade 10-B",English,Grammar,"Mid-Term Examination",2026-09-22,8.5,40,37,15
+STU1014,"Tara Desai","Grade 10-B",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,6.5,40,37,15
+STU1014,"Tara Desai","Grade 10-B","Social Studies",History,"Mid-Term Examination",2026-09-22,10.5,40,37,15
+STU1014,"Tara Desai","Grade 10-B","Social Studies",Geography,"Mid-Term Examination",2026-09-22,9.5,40,37,15
+STU1014,"Tara Desai","Grade 10-B","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,7.5,40,37,15
+STU1014,"Tara Desai","Grade 10-B","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,8.5,40,37,15
+STU1014,"Tara Desai","Grade 10-B",Mathematics,Algebra,"Unit Test 3",2026-10-27,4,20,41,19
+STU1014,"Tara Desai","Grade 10-B",Mathematics,Geometry,"Unit Test 3",2026-10-27,3.5,20,41,19
+STU1014,"Tara Desai","Grade 10-B",Mathematics,Statistics,"Unit Test 3",2026-10-27,2.5,20,41,19
+STU1014,"Tara Desai","Grade 10-B",Science,Electricity,"Unit Test 3",2026-10-27,3.5,20,41,19
+STU1014,"Tara Desai","Grade 10-B",Science,"Chemical Reactions","Unit Test 3",2026-10-27,3.5,20,41,19
+STU1014,"Tara Desai","Grade 10-B",Science,"Life Processes","Unit Test 3",2026-10-27,3,20,41,19
+STU1014,"Tara Desai","Grade 10-B",English,Grammar,"Unit Test 3",2026-10-27,4.5,20,41,19
+STU1014,"Tara Desai","Grade 10-B",English,"Reading Comprehension","Unit Test 3",2026-10-27,4,20,41,19
+STU1014,"Tara Desai","Grade 10-B","Social Studies",History,"Unit Test 3",2026-10-27,4.5,20,41,19
+STU1014,"Tara Desai","Grade 10-B","Social Studies",Geography,"Unit Test 3",2026-10-27,5,20,41,19
+STU1014,"Tara Desai","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,3.5,20,41,19
+STU1014,"Tara Desai","Grade 10-B","Computer Science","Data Handling","Unit Test 3",2026-10-27,5,20,41,19
+STU1015,"Ishaan Thomas","Grade 10-C",Mathematics,Algebra,"Unit Test 1",2026-07-14,4.5,20,44,16
+STU1015,"Ishaan Thomas","Grade 10-C",Mathematics,Geometry,"Unit Test 1",2026-07-14,5,20,44,16
+STU1015,"Ishaan Thomas","Grade 10-C",Mathematics,Statistics,"Unit Test 1",2026-07-14,3.5,20,44,16
+STU1015,"Ishaan Thomas","Grade 10-C",Science,Electricity,"Unit Test 1",2026-07-14,3.5,20,44,16
+STU1015,"Ishaan Thomas","Grade 10-C",Science,"Chemical Reactions","Unit Test 1",2026-07-14,4.5,20,44,16
+STU1015,"Ishaan Thomas","Grade 10-C",Science,"Life Processes","Unit Test 1",2026-07-14,5.5,20,44,16
+STU1015,"Ishaan Thomas","Grade 10-C",English,Grammar,"Unit Test 1",2026-07-14,4,20,44,16
+STU1015,"Ishaan Thomas","Grade 10-C",English,"Reading Comprehension","Unit Test 1",2026-07-14,5,20,44,16
+STU1015,"Ishaan Thomas","Grade 10-C","Social Studies",History,"Unit Test 1",2026-07-14,4.5,20,44,16
+STU1015,"Ishaan Thomas","Grade 10-C","Social Studies",Geography,"Unit Test 1",2026-07-14,5,20,44,16
+STU1015,"Ishaan Thomas","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,3.5,20,44,16
+STU1015,"Ishaan Thomas","Grade 10-C","Computer Science","Data Handling","Unit Test 1",2026-07-14,4,20,44,16
+STU1015,"Ishaan Thomas","Grade 10-C",Mathematics,Algebra,"Unit Test 2",2026-08-18,5,20,40,15
+STU1015,"Ishaan Thomas","Grade 10-C",Mathematics,Geometry,"Unit Test 2",2026-08-18,4,20,40,15
+STU1015,"Ishaan Thomas","Grade 10-C",Mathematics,Statistics,"Unit Test 2",2026-08-18,3,20,40,15
+STU1015,"Ishaan Thomas","Grade 10-C",Science,Electricity,"Unit Test 2",2026-08-18,1.5,20,40,15
+STU1015,"Ishaan Thomas","Grade 10-C",Science,"Chemical Reactions","Unit Test 2",2026-08-18,3.5,20,40,15
+STU1015,"Ishaan Thomas","Grade 10-C",Science,"Life Processes","Unit Test 2",2026-08-18,4.5,20,40,15
+STU1015,"Ishaan Thomas","Grade 10-C",English,Grammar,"Unit Test 2",2026-08-18,5,20,40,15
+STU1015,"Ishaan Thomas","Grade 10-C",English,"Reading Comprehension","Unit Test 2",2026-08-18,4,20,40,15
+STU1015,"Ishaan Thomas","Grade 10-C","Social Studies",History,"Unit Test 2",2026-08-18,4.5,20,40,15
+STU1015,"Ishaan Thomas","Grade 10-C","Social Studies",Geography,"Unit Test 2",2026-08-18,5,20,40,15
+STU1015,"Ishaan Thomas","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,3.5,20,40,15
+STU1015,"Ishaan Thomas","Grade 10-C","Computer Science","Data Handling","Unit Test 2",2026-08-18,4.5,20,40,15
+STU1015,"Ishaan Thomas","Grade 10-C",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,8,40,40,22
+STU1015,"Ishaan Thomas","Grade 10-C",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,8,40,40,22
+STU1015,"Ishaan Thomas","Grade 10-C",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,9,40,40,22
+STU1015,"Ishaan Thomas","Grade 10-C",Science,Electricity,"Mid-Term Examination",2026-09-22,7.5,40,40,22
+STU1015,"Ishaan Thomas","Grade 10-C",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,7.5,40,40,22
+STU1015,"Ishaan Thomas","Grade 10-C",Science,"Life Processes","Mid-Term Examination",2026-09-22,6.5,40,40,22
+STU1015,"Ishaan Thomas","Grade 10-C",English,Grammar,"Mid-Term Examination",2026-09-22,12.5,40,40,22
+STU1015,"Ishaan Thomas","Grade 10-C",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,7,40,40,22
+STU1015,"Ishaan Thomas","Grade 10-C","Social Studies",History,"Mid-Term Examination",2026-09-22,8,40,40,22
+STU1015,"Ishaan Thomas","Grade 10-C","Social Studies",Geography,"Mid-Term Examination",2026-09-22,8,40,40,22
+STU1015,"Ishaan Thomas","Grade 10-C","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,5.5,40,40,22
+STU1015,"Ishaan Thomas","Grade 10-C","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,7.5,40,40,22
+STU1015,"Ishaan Thomas","Grade 10-C",Mathematics,Algebra,"Unit Test 3",2026-10-27,3,20,39,17
+STU1015,"Ishaan Thomas","Grade 10-C",Mathematics,Geometry,"Unit Test 3",2026-10-27,4.5,20,39,17
+STU1015,"Ishaan Thomas","Grade 10-C",Mathematics,Statistics,"Unit Test 3",2026-10-27,3.5,20,39,17
+STU1015,"Ishaan Thomas","Grade 10-C",Science,Electricity,"Unit Test 3",2026-10-27,3,20,39,17
+STU1015,"Ishaan Thomas","Grade 10-C",Science,"Chemical Reactions","Unit Test 3",2026-10-27,2.5,20,39,17
+STU1015,"Ishaan Thomas","Grade 10-C",Science,"Life Processes","Unit Test 3",2026-10-27,3.5,20,39,17
+STU1015,"Ishaan Thomas","Grade 10-C",English,Grammar,"Unit Test 3",2026-10-27,5,20,39,17
+STU1015,"Ishaan Thomas","Grade 10-C",English,"Reading Comprehension","Unit Test 3",2026-10-27,4.5,20,39,17
+STU1015,"Ishaan Thomas","Grade 10-C","Social Studies",History,"Unit Test 3",2026-10-27,3.5,20,39,17
+STU1015,"Ishaan Thomas","Grade 10-C","Social Studies",Geography,"Unit Test 3",2026-10-27,5.5,20,39,17
+STU1015,"Ishaan Thomas","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,3.5,20,39,17
+STU1015,"Ishaan Thomas","Grade 10-C","Computer Science","Data Handling","Unit Test 3",2026-10-27,3.5,20,39,17
+STU1016,"Nisha Kaur","Grade 10-A",Mathematics,Algebra,"Unit Test 1",2026-07-14,10.5,20,93,68
+STU1016,"Nisha Kaur","Grade 10-A",Mathematics,Geometry,"Unit Test 1",2026-07-14,10.5,20,93,68
+STU1016,"Nisha Kaur","Grade 10-A",Mathematics,Statistics,"Unit Test 1",2026-07-14,9.5,20,93,68
+STU1016,"Nisha Kaur","Grade 10-A",Science,Electricity,"Unit Test 1",2026-07-14,10,20,93,68
+STU1016,"Nisha Kaur","Grade 10-A",Science,"Chemical Reactions","Unit Test 1",2026-07-14,10,20,93,68
+STU1016,"Nisha Kaur","Grade 10-A",Science,"Life Processes","Unit Test 1",2026-07-14,10,20,93,68
+STU1016,"Nisha Kaur","Grade 10-A",English,Grammar,"Unit Test 1",2026-07-14,11.5,20,93,68
+STU1016,"Nisha Kaur","Grade 10-A",English,"Reading Comprehension","Unit Test 1",2026-07-14,10.5,20,93,68
+STU1016,"Nisha Kaur","Grade 10-A","Social Studies",History,"Unit Test 1",2026-07-14,12,20,93,68
+STU1016,"Nisha Kaur","Grade 10-A","Social Studies",Geography,"Unit Test 1",2026-07-14,12,20,93,68
+STU1016,"Nisha Kaur","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,10.5,20,93,68
+STU1016,"Nisha Kaur","Grade 10-A","Computer Science","Data Handling","Unit Test 1",2026-07-14,11.5,20,93,68
+STU1016,"Nisha Kaur","Grade 10-A",Mathematics,Algebra,"Unit Test 2",2026-08-18,12,20,87,80
+STU1016,"Nisha Kaur","Grade 10-A",Mathematics,Geometry,"Unit Test 2",2026-08-18,12.5,20,87,80
+STU1016,"Nisha Kaur","Grade 10-A",Mathematics,Statistics,"Unit Test 2",2026-08-18,11,20,87,80
+STU1016,"Nisha Kaur","Grade 10-A",Science,Electricity,"Unit Test 2",2026-08-18,11.5,20,87,80
+STU1016,"Nisha Kaur","Grade 10-A",Science,"Chemical Reactions","Unit Test 2",2026-08-18,12.5,20,87,80
+STU1016,"Nisha Kaur","Grade 10-A",Science,"Life Processes","Unit Test 2",2026-08-18,12,20,87,80
+STU1016,"Nisha Kaur","Grade 10-A",English,Grammar,"Unit Test 2",2026-08-18,13.5,20,87,80
+STU1016,"Nisha Kaur","Grade 10-A",English,"Reading Comprehension","Unit Test 2",2026-08-18,13,20,87,80
+STU1016,"Nisha Kaur","Grade 10-A","Social Studies",History,"Unit Test 2",2026-08-18,14,20,87,80
+STU1016,"Nisha Kaur","Grade 10-A","Social Studies",Geography,"Unit Test 2",2026-08-18,13,20,87,80
+STU1016,"Nisha Kaur","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,13,20,87,80
+STU1016,"Nisha Kaur","Grade 10-A","Computer Science","Data Handling","Unit Test 2",2026-08-18,13.5,20,87,80
+STU1016,"Nisha Kaur","Grade 10-A",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,29.5,40,83,84
+STU1016,"Nisha Kaur","Grade 10-A",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,27,40,83,84
+STU1016,"Nisha Kaur","Grade 10-A",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,27,40,83,84
+STU1016,"Nisha Kaur","Grade 10-A",Science,Electricity,"Mid-Term Examination",2026-09-22,26,40,83,84
+STU1016,"Nisha Kaur","Grade 10-A",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,28.5,40,83,84
+STU1016,"Nisha Kaur","Grade 10-A",Science,"Life Processes","Mid-Term Examination",2026-09-22,29,40,83,84
+STU1016,"Nisha Kaur","Grade 10-A",English,Grammar,"Mid-Term Examination",2026-09-22,33,40,83,84
+STU1016,"Nisha Kaur","Grade 10-A",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,31,40,83,84
+STU1016,"Nisha Kaur","Grade 10-A","Social Studies",History,"Mid-Term Examination",2026-09-22,30.5,40,83,84
+STU1016,"Nisha Kaur","Grade 10-A","Social Studies",Geography,"Mid-Term Examination",2026-09-22,32,40,83,84
+STU1016,"Nisha Kaur","Grade 10-A","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,29,40,83,84
+STU1016,"Nisha Kaur","Grade 10-A","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,29.5,40,83,84
+STU1016,"Nisha Kaur","Grade 10-A",Mathematics,Algebra,"Unit Test 3",2026-10-27,16,20,87,90
+STU1016,"Nisha Kaur","Grade 10-A",Mathematics,Geometry,"Unit Test 3",2026-10-27,16,20,87,90
+STU1016,"Nisha Kaur","Grade 10-A",Mathematics,Statistics,"Unit Test 3",2026-10-27,15.5,20,87,90
+STU1016,"Nisha Kaur","Grade 10-A",Science,Electricity,"Unit Test 3",2026-10-27,15.5,20,87,90
+STU1016,"Nisha Kaur","Grade 10-A",Science,"Chemical Reactions","Unit Test 3",2026-10-27,16.5,20,87,90
+STU1016,"Nisha Kaur","Grade 10-A",Science,"Life Processes","Unit Test 3",2026-10-27,17,20,87,90
+STU1016,"Nisha Kaur","Grade 10-A",English,Grammar,"Unit Test 3",2026-10-27,17.5,20,87,90
+STU1016,"Nisha Kaur","Grade 10-A",English,"Reading Comprehension","Unit Test 3",2026-10-27,18,20,87,90
+STU1016,"Nisha Kaur","Grade 10-A","Social Studies",History,"Unit Test 3",2026-10-27,17.5,20,87,90
+STU1016,"Nisha Kaur","Grade 10-A","Social Studies",Geography,"Unit Test 3",2026-10-27,18,20,87,90
+STU1016,"Nisha Kaur","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,16.5,20,87,90
+STU1016,"Nisha Kaur","Grade 10-A","Computer Science","Data Handling","Unit Test 3",2026-10-27,16.5,20,87,90
+STU1017,"Krishna Nair","Grade 10-B",Mathematics,Algebra,"Unit Test 1",2026-07-14,9.5,20,91,69
+STU1017,"Krishna Nair","Grade 10-B",Mathematics,Geometry,"Unit Test 1",2026-07-14,9.5,20,91,69
+STU1017,"Krishna Nair","Grade 10-B",Mathematics,Statistics,"Unit Test 1",2026-07-14,9.5,20,91,69
+STU1017,"Krishna Nair","Grade 10-B",Science,Electricity,"Unit Test 1",2026-07-14,8.5,20,91,69
+STU1017,"Krishna Nair","Grade 10-B",Science,"Chemical Reactions","Unit Test 1",2026-07-14,11.5,20,91,69
+STU1017,"Krishna Nair","Grade 10-B",Science,"Life Processes","Unit Test 1",2026-07-14,9.5,20,91,69
+STU1017,"Krishna Nair","Grade 10-B",English,Grammar,"Unit Test 1",2026-07-14,12,20,91,69
+STU1017,"Krishna Nair","Grade 10-B",English,"Reading Comprehension","Unit Test 1",2026-07-14,11,20,91,69
+STU1017,"Krishna Nair","Grade 10-B","Social Studies",History,"Unit Test 1",2026-07-14,11,20,91,69
+STU1017,"Krishna Nair","Grade 10-B","Social Studies",Geography,"Unit Test 1",2026-07-14,10.5,20,91,69
+STU1017,"Krishna Nair","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,10.5,20,91,69
+STU1017,"Krishna Nair","Grade 10-B","Computer Science","Data Handling","Unit Test 1",2026-07-14,11,20,91,69
+STU1017,"Krishna Nair","Grade 10-B",Mathematics,Algebra,"Unit Test 2",2026-08-18,12,20,88,76
+STU1017,"Krishna Nair","Grade 10-B",Mathematics,Geometry,"Unit Test 2",2026-08-18,12,20,88,76
+STU1017,"Krishna Nair","Grade 10-B",Mathematics,Statistics,"Unit Test 2",2026-08-18,11,20,88,76
+STU1017,"Krishna Nair","Grade 10-B",Science,Electricity,"Unit Test 2",2026-08-18,10,20,88,76
+STU1017,"Krishna Nair","Grade 10-B",Science,"Chemical Reactions","Unit Test 2",2026-08-18,12,20,88,76
+STU1017,"Krishna Nair","Grade 10-B",Science,"Life Processes","Unit Test 2",2026-08-18,12.5,20,88,76
+STU1017,"Krishna Nair","Grade 10-B",English,Grammar,"Unit Test 2",2026-08-18,12.5,20,88,76
+STU1017,"Krishna Nair","Grade 10-B",English,"Reading Comprehension","Unit Test 2",2026-08-18,13,20,88,76
+STU1017,"Krishna Nair","Grade 10-B","Social Studies",History,"Unit Test 2",2026-08-18,11.5,20,88,76
+STU1017,"Krishna Nair","Grade 10-B","Social Studies",Geography,"Unit Test 2",2026-08-18,12.5,20,88,76
+STU1017,"Krishna Nair","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,11.5,20,88,76
+STU1017,"Krishna Nair","Grade 10-B","Computer Science","Data Handling","Unit Test 2",2026-08-18,12,20,88,76
+STU1017,"Krishna Nair","Grade 10-B",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,28.5,40,83,86
+STU1017,"Krishna Nair","Grade 10-B",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,28,40,83,86
+STU1017,"Krishna Nair","Grade 10-B",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,26.5,40,83,86
+STU1017,"Krishna Nair","Grade 10-B",Science,Electricity,"Mid-Term Examination",2026-09-22,27,40,83,86
+STU1017,"Krishna Nair","Grade 10-B",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,31,40,83,86
+STU1017,"Krishna Nair","Grade 10-B",Science,"Life Processes","Mid-Term Examination",2026-09-22,27,40,83,86
+STU1017,"Krishna Nair","Grade 10-B",English,Grammar,"Mid-Term Examination",2026-09-22,31,40,83,86
+STU1017,"Krishna Nair","Grade 10-B",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,30,40,83,86
+STU1017,"Krishna Nair","Grade 10-B","Social Studies",History,"Mid-Term Examination",2026-09-22,28.5,40,83,86
+STU1017,"Krishna Nair","Grade 10-B","Social Studies",Geography,"Mid-Term Examination",2026-09-22,30,40,83,86
+STU1017,"Krishna Nair","Grade 10-B","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,31,40,83,86
+STU1017,"Krishna Nair","Grade 10-B","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,29,40,83,86
+STU1017,"Krishna Nair","Grade 10-B",Mathematics,Algebra,"Unit Test 3",2026-10-27,16,20,93,91
+STU1017,"Krishna Nair","Grade 10-B",Mathematics,Geometry,"Unit Test 3",2026-10-27,15.5,20,93,91
+STU1017,"Krishna Nair","Grade 10-B",Mathematics,Statistics,"Unit Test 3",2026-10-27,14.5,20,93,91
+STU1017,"Krishna Nair","Grade 10-B",Science,Electricity,"Unit Test 3",2026-10-27,15.5,20,93,91
+STU1017,"Krishna Nair","Grade 10-B",Science,"Chemical Reactions","Unit Test 3",2026-10-27,15.5,20,93,91
+STU1017,"Krishna Nair","Grade 10-B",Science,"Life Processes","Unit Test 3",2026-10-27,16,20,93,91
+STU1017,"Krishna Nair","Grade 10-B",English,Grammar,"Unit Test 3",2026-10-27,17.5,20,93,91
+STU1017,"Krishna Nair","Grade 10-B",English,"Reading Comprehension","Unit Test 3",2026-10-27,17,20,93,91
+STU1017,"Krishna Nair","Grade 10-B","Social Studies",History,"Unit Test 3",2026-10-27,16,20,93,91
+STU1017,"Krishna Nair","Grade 10-B","Social Studies",Geography,"Unit Test 3",2026-10-27,17.5,20,93,91
+STU1017,"Krishna Nair","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,17.5,20,93,91
+STU1017,"Krishna Nair","Grade 10-B","Computer Science","Data Handling","Unit Test 3",2026-10-27,15.5,20,93,91
+STU1018,"Pooja Rao","Grade 10-C",Mathematics,Algebra,"Unit Test 1",2026-07-14,9,20,89,72
+STU1018,"Pooja Rao","Grade 10-C",Mathematics,Geometry,"Unit Test 1",2026-07-14,8.5,20,89,72
+STU1018,"Pooja Rao","Grade 10-C",Mathematics,Statistics,"Unit Test 1",2026-07-14,8,20,89,72
+STU1018,"Pooja Rao","Grade 10-C",Science,Electricity,"Unit Test 1",2026-07-14,9,20,89,72
+STU1018,"Pooja Rao","Grade 10-C",Science,"Chemical Reactions","Unit Test 1",2026-07-14,8.5,20,89,72
+STU1018,"Pooja Rao","Grade 10-C",Science,"Life Processes","Unit Test 1",2026-07-14,8,20,89,72
+STU1018,"Pooja Rao","Grade 10-C",English,Grammar,"Unit Test 1",2026-07-14,10.5,20,89,72
+STU1018,"Pooja Rao","Grade 10-C",English,"Reading Comprehension","Unit Test 1",2026-07-14,9.5,20,89,72
+STU1018,"Pooja Rao","Grade 10-C","Social Studies",History,"Unit Test 1",2026-07-14,9.5,20,89,72
+STU1018,"Pooja Rao","Grade 10-C","Social Studies",Geography,"Unit Test 1",2026-07-14,10.5,20,89,72
+STU1018,"Pooja Rao","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,9,20,89,72
+STU1018,"Pooja Rao","Grade 10-C","Computer Science","Data Handling","Unit Test 1",2026-07-14,10.5,20,89,72
+STU1018,"Pooja Rao","Grade 10-C",Mathematics,Algebra,"Unit Test 2",2026-08-18,10,20,88,79
+STU1018,"Pooja Rao","Grade 10-C",Mathematics,Geometry,"Unit Test 2",2026-08-18,10.5,20,88,79
+STU1018,"Pooja Rao","Grade 10-C",Mathematics,Statistics,"Unit Test 2",2026-08-18,10.5,20,88,79
+STU1018,"Pooja Rao","Grade 10-C",Science,Electricity,"Unit Test 2",2026-08-18,9,20,88,79
+STU1018,"Pooja Rao","Grade 10-C",Science,"Chemical Reactions","Unit Test 2",2026-08-18,11,20,88,79
+STU1018,"Pooja Rao","Grade 10-C",Science,"Life Processes","Unit Test 2",2026-08-18,11,20,88,79
+STU1018,"Pooja Rao","Grade 10-C",English,Grammar,"Unit Test 2",2026-08-18,12,20,88,79
+STU1018,"Pooja Rao","Grade 10-C",English,"Reading Comprehension","Unit Test 2",2026-08-18,12.5,20,88,79
+STU1018,"Pooja Rao","Grade 10-C","Social Studies",History,"Unit Test 2",2026-08-18,11.5,20,88,79
+STU1018,"Pooja Rao","Grade 10-C","Social Studies",Geography,"Unit Test 2",2026-08-18,12,20,88,79
+STU1018,"Pooja Rao","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,11.5,20,88,79
+STU1018,"Pooja Rao","Grade 10-C","Computer Science","Data Handling","Unit Test 2",2026-08-18,11.5,20,88,79
+STU1018,"Pooja Rao","Grade 10-C",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,25.5,40,87,83
+STU1018,"Pooja Rao","Grade 10-C",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,25,40,87,83
+STU1018,"Pooja Rao","Grade 10-C",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,23,40,87,83
+STU1018,"Pooja Rao","Grade 10-C",Science,Electricity,"Mid-Term Examination",2026-09-22,24,40,87,83
+STU1018,"Pooja Rao","Grade 10-C",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,26,40,87,83
+STU1018,"Pooja Rao","Grade 10-C",Science,"Life Processes","Mid-Term Examination",2026-09-22,25.5,40,87,83
+STU1018,"Pooja Rao","Grade 10-C",English,Grammar,"Mid-Term Examination",2026-09-22,30,40,87,83
+STU1018,"Pooja Rao","Grade 10-C",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,27.5,40,87,83
+STU1018,"Pooja Rao","Grade 10-C","Social Studies",History,"Mid-Term Examination",2026-09-22,27.5,40,87,83
+STU1018,"Pooja Rao","Grade 10-C","Social Studies",Geography,"Mid-Term Examination",2026-09-22,25.5,40,87,83
+STU1018,"Pooja Rao","Grade 10-C","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,24.5,40,87,83
+STU1018,"Pooja Rao","Grade 10-C","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,26,40,87,83
+STU1018,"Pooja Rao","Grade 10-C",Mathematics,Algebra,"Unit Test 3",2026-10-27,14,20,87,90
+STU1018,"Pooja Rao","Grade 10-C",Mathematics,Geometry,"Unit Test 3",2026-10-27,14,20,87,90
+STU1018,"Pooja Rao","Grade 10-C",Mathematics,Statistics,"Unit Test 3",2026-10-27,13.5,20,87,90
+STU1018,"Pooja Rao","Grade 10-C",Science,Electricity,"Unit Test 3",2026-10-27,13.5,20,87,90
+STU1018,"Pooja Rao","Grade 10-C",Science,"Chemical Reactions","Unit Test 3",2026-10-27,15.5,20,87,90
+STU1018,"Pooja Rao","Grade 10-C",Science,"Life Processes","Unit Test 3",2026-10-27,15,20,87,90
+STU1018,"Pooja Rao","Grade 10-C",English,Grammar,"Unit Test 3",2026-10-27,16,20,87,90
+STU1018,"Pooja Rao","Grade 10-C",English,"Reading Comprehension","Unit Test 3",2026-10-27,16,20,87,90
+STU1018,"Pooja Rao","Grade 10-C","Social Studies",History,"Unit Test 3",2026-10-27,15.5,20,87,90
+STU1018,"Pooja Rao","Grade 10-C","Social Studies",Geography,"Unit Test 3",2026-10-27,16.5,20,87,90
+STU1018,"Pooja Rao","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,14.5,20,87,90
+STU1018,"Pooja Rao","Grade 10-C","Computer Science","Data Handling","Unit Test 3",2026-10-27,16.5,20,87,90
+STU1019,"Dev Banerjee","Grade 10-A",Mathematics,Algebra,"Unit Test 1",2026-07-14,8.5,20,85,70
+STU1019,"Dev Banerjee","Grade 10-A",Mathematics,Geometry,"Unit Test 1",2026-07-14,10,20,85,70
+STU1019,"Dev Banerjee","Grade 10-A",Mathematics,Statistics,"Unit Test 1",2026-07-14,8.5,20,85,70
+STU1019,"Dev Banerjee","Grade 10-A",Science,Electricity,"Unit Test 1",2026-07-14,8.5,20,85,70
+STU1019,"Dev Banerjee","Grade 10-A",Science,"Chemical Reactions","Unit Test 1",2026-07-14,9.5,20,85,70
+STU1019,"Dev Banerjee","Grade 10-A",Science,"Life Processes","Unit Test 1",2026-07-14,9.5,20,85,70
+STU1019,"Dev Banerjee","Grade 10-A",English,Grammar,"Unit Test 1",2026-07-14,11,20,85,70
+STU1019,"Dev Banerjee","Grade 10-A",English,"Reading Comprehension","Unit Test 1",2026-07-14,10.5,20,85,70
+STU1019,"Dev Banerjee","Grade 10-A","Social Studies",History,"Unit Test 1",2026-07-14,11,20,85,70
+STU1019,"Dev Banerjee","Grade 10-A","Social Studies",Geography,"Unit Test 1",2026-07-14,10.5,20,85,70
+STU1019,"Dev Banerjee","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,10.5,20,85,70
+STU1019,"Dev Banerjee","Grade 10-A","Computer Science","Data Handling","Unit Test 1",2026-07-14,10.5,20,85,70
+STU1019,"Dev Banerjee","Grade 10-A",Mathematics,Algebra,"Unit Test 2",2026-08-18,12,20,87,80
+STU1019,"Dev Banerjee","Grade 10-A",Mathematics,Geometry,"Unit Test 2",2026-08-18,11.5,20,87,80
+STU1019,"Dev Banerjee","Grade 10-A",Mathematics,Statistics,"Unit Test 2",2026-08-18,10.5,20,87,80
+STU1019,"Dev Banerjee","Grade 10-A",Science,Electricity,"Unit Test 2",2026-08-18,11,20,87,80
+STU1019,"Dev Banerjee","Grade 10-A",Science,"Chemical Reactions","Unit Test 2",2026-08-18,12,20,87,80
+STU1019,"Dev Banerjee","Grade 10-A",Science,"Life Processes","Unit Test 2",2026-08-18,11,20,87,80
+STU1019,"Dev Banerjee","Grade 10-A",English,Grammar,"Unit Test 2",2026-08-18,13,20,87,80
+STU1019,"Dev Banerjee","Grade 10-A",English,"Reading Comprehension","Unit Test 2",2026-08-18,13.5,20,87,80
+STU1019,"Dev Banerjee","Grade 10-A","Social Studies",History,"Unit Test 2",2026-08-18,13,20,87,80
+STU1019,"Dev Banerjee","Grade 10-A","Social Studies",Geography,"Unit Test 2",2026-08-18,13,20,87,80
+STU1019,"Dev Banerjee","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,10.5,20,87,80
+STU1019,"Dev Banerjee","Grade 10-A","Computer Science","Data Handling","Unit Test 2",2026-08-18,12.5,20,87,80
+STU1019,"Dev Banerjee","Grade 10-A",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,26.5,40,88,84
+STU1019,"Dev Banerjee","Grade 10-A",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,27,40,88,84
+STU1019,"Dev Banerjee","Grade 10-A",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,25.5,40,88,84
+STU1019,"Dev Banerjee","Grade 10-A",Science,Electricity,"Mid-Term Examination",2026-09-22,25,40,88,84
+STU1019,"Dev Banerjee","Grade 10-A",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,27.5,40,88,84
+STU1019,"Dev Banerjee","Grade 10-A",Science,"Life Processes","Mid-Term Examination",2026-09-22,27.5,40,88,84
+STU1019,"Dev Banerjee","Grade 10-A",English,Grammar,"Mid-Term Examination",2026-09-22,31,40,88,84
+STU1019,"Dev Banerjee","Grade 10-A",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,30.5,40,88,84
+STU1019,"Dev Banerjee","Grade 10-A","Social Studies",History,"Mid-Term Examination",2026-09-22,30,40,88,84
+STU1019,"Dev Banerjee","Grade 10-A","Social Studies",Geography,"Mid-Term Examination",2026-09-22,29.5,40,88,84
+STU1019,"Dev Banerjee","Grade 10-A","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,30,40,88,84
+STU1019,"Dev Banerjee","Grade 10-A","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,27.5,40,88,84
+STU1019,"Dev Banerjee","Grade 10-A",Mathematics,Algebra,"Unit Test 3",2026-10-27,15.5,20,91,89
+STU1019,"Dev Banerjee","Grade 10-A",Mathematics,Geometry,"Unit Test 3",2026-10-27,14.5,20,91,89
+STU1019,"Dev Banerjee","Grade 10-A",Mathematics,Statistics,"Unit Test 3",2026-10-27,14.5,20,91,89
+STU1019,"Dev Banerjee","Grade 10-A",Science,Electricity,"Unit Test 3",2026-10-27,14.5,20,91,89
+STU1019,"Dev Banerjee","Grade 10-A",Science,"Chemical Reactions","Unit Test 3",2026-10-27,16,20,91,89
+STU1019,"Dev Banerjee","Grade 10-A",Science,"Life Processes","Unit Test 3",2026-10-27,15.5,20,91,89
+STU1019,"Dev Banerjee","Grade 10-A",English,Grammar,"Unit Test 3",2026-10-27,17,20,91,89
+STU1019,"Dev Banerjee","Grade 10-A",English,"Reading Comprehension","Unit Test 3",2026-10-27,17,20,91,89
+STU1019,"Dev Banerjee","Grade 10-A","Social Studies",History,"Unit Test 3",2026-10-27,17,20,91,89
+STU1019,"Dev Banerjee","Grade 10-A","Social Studies",Geography,"Unit Test 3",2026-10-27,16.5,20,91,89
+STU1019,"Dev Banerjee","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,15,20,91,89
+STU1019,"Dev Banerjee","Grade 10-A","Computer Science","Data Handling","Unit Test 3",2026-10-27,16,20,91,89
+STU1020,"Riya Mishra","Grade 10-B",Mathematics,Algebra,"Unit Test 1",2026-07-14,15,20,94,92
+STU1020,"Riya Mishra","Grade 10-B",Mathematics,Geometry,"Unit Test 1",2026-07-14,15,20,94,92
+STU1020,"Riya Mishra","Grade 10-B",Mathematics,Statistics,"Unit Test 1",2026-07-14,15,20,94,92
+STU1020,"Riya Mishra","Grade 10-B",Science,Electricity,"Unit Test 1",2026-07-14,14,20,94,92
+STU1020,"Riya Mishra","Grade 10-B",Science,"Chemical Reactions","Unit Test 1",2026-07-14,15,20,94,92
+STU1020,"Riya Mishra","Grade 10-B",Science,"Life Processes","Unit Test 1",2026-07-14,16,20,94,92
+STU1020,"Riya Mishra","Grade 10-B",English,Grammar,"Unit Test 1",2026-07-14,17,20,94,92
+STU1020,"Riya Mishra","Grade 10-B",English,"Reading Comprehension","Unit Test 1",2026-07-14,17,20,94,92
+STU1020,"Riya Mishra","Grade 10-B","Social Studies",History,"Unit Test 1",2026-07-14,16,20,94,92
+STU1020,"Riya Mishra","Grade 10-B","Social Studies",Geography,"Unit Test 1",2026-07-14,17,20,94,92
+STU1020,"Riya Mishra","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,16,20,94,92
+STU1020,"Riya Mishra","Grade 10-B","Computer Science","Data Handling","Unit Test 1",2026-07-14,15.5,20,94,92
+STU1020,"Riya Mishra","Grade 10-B",Mathematics,Algebra,"Unit Test 2",2026-08-18,13.5,20,85,82
+STU1020,"Riya Mishra","Grade 10-B",Mathematics,Geometry,"Unit Test 2",2026-08-18,14,20,85,82
+STU1020,"Riya Mishra","Grade 10-B",Mathematics,Statistics,"Unit Test 2",2026-08-18,13,20,85,82
+STU1020,"Riya Mishra","Grade 10-B",Science,Electricity,"Unit Test 2",2026-08-18,12,20,85,82
+STU1020,"Riya Mishra","Grade 10-B",Science,"Chemical Reactions","Unit Test 2",2026-08-18,14,20,85,82
+STU1020,"Riya Mishra","Grade 10-B",Science,"Life Processes","Unit Test 2",2026-08-18,14,20,85,82
+STU1020,"Riya Mishra","Grade 10-B",English,Grammar,"Unit Test 2",2026-08-18,15,20,85,82
+STU1020,"Riya Mishra","Grade 10-B",English,"Reading Comprehension","Unit Test 2",2026-08-18,15.5,20,85,82
+STU1020,"Riya Mishra","Grade 10-B","Social Studies",History,"Unit Test 2",2026-08-18,15.5,20,85,82
+STU1020,"Riya Mishra","Grade 10-B","Social Studies",Geography,"Unit Test 2",2026-08-18,15.5,20,85,82
+STU1020,"Riya Mishra","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,15,20,85,82
+STU1020,"Riya Mishra","Grade 10-B","Computer Science","Data Handling","Unit Test 2",2026-08-18,14,20,85,82
+STU1020,"Riya Mishra","Grade 10-B",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,25,40,80,71
+STU1020,"Riya Mishra","Grade 10-B",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,23,40,80,71
+STU1020,"Riya Mishra","Grade 10-B",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,22.5,40,80,71
+STU1020,"Riya Mishra","Grade 10-B",Science,Electricity,"Mid-Term Examination",2026-09-22,22.5,40,80,71
+STU1020,"Riya Mishra","Grade 10-B",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,23,40,80,71
+STU1020,"Riya Mishra","Grade 10-B",Science,"Life Processes","Mid-Term Examination",2026-09-22,24,40,80,71
+STU1020,"Riya Mishra","Grade 10-B",English,Grammar,"Mid-Term Examination",2026-09-22,27.5,40,80,71
+STU1020,"Riya Mishra","Grade 10-B",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,25,40,80,71
+STU1020,"Riya Mishra","Grade 10-B","Social Studies",History,"Mid-Term Examination",2026-09-22,24.5,40,80,71
+STU1020,"Riya Mishra","Grade 10-B","Social Studies",Geography,"Mid-Term Examination",2026-09-22,28,40,80,71
+STU1020,"Riya Mishra","Grade 10-B","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,24.5,40,80,71
+STU1020,"Riya Mishra","Grade 10-B","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,25,40,80,71
+STU1020,"Riya Mishra","Grade 10-B",Mathematics,Algebra,"Unit Test 3",2026-10-27,9,20,73,60
+STU1020,"Riya Mishra","Grade 10-B",Mathematics,Geometry,"Unit Test 3",2026-10-27,10,20,73,60
+STU1020,"Riya Mishra","Grade 10-B",Mathematics,Statistics,"Unit Test 3",2026-10-27,9.5,20,73,60
+STU1020,"Riya Mishra","Grade 10-B",Science,Electricity,"Unit Test 3",2026-10-27,8.5,20,73,60
+STU1020,"Riya Mishra","Grade 10-B",Science,"Chemical Reactions","Unit Test 3",2026-10-27,11,20,73,60
+STU1020,"Riya Mishra","Grade 10-B",Science,"Life Processes","Unit Test 3",2026-10-27,10,20,73,60
+STU1020,"Riya Mishra","Grade 10-B",English,Grammar,"Unit Test 3",2026-10-27,13,20,73,60
+STU1020,"Riya Mishra","Grade 10-B",English,"Reading Comprehension","Unit Test 3",2026-10-27,12.5,20,73,60
+STU1020,"Riya Mishra","Grade 10-B","Social Studies",History,"Unit Test 3",2026-10-27,10.5,20,73,60
+STU1020,"Riya Mishra","Grade 10-B","Social Studies",Geography,"Unit Test 3",2026-10-27,12,20,73,60
+STU1020,"Riya Mishra","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,10.5,20,73,60
+STU1020,"Riya Mishra","Grade 10-B","Computer Science","Data Handling","Unit Test 3",2026-10-27,11,20,73,60
+STU1021,"Aryan Dutta","Grade 10-C",Mathematics,Algebra,"Unit Test 1",2026-07-14,15,20,94,91
+STU1021,"Aryan Dutta","Grade 10-C",Mathematics,Geometry,"Unit Test 1",2026-07-14,15,20,94,91
+STU1021,"Aryan Dutta","Grade 10-C",Mathematics,Statistics,"Unit Test 1",2026-07-14,15,20,94,91
+STU1021,"Aryan Dutta","Grade 10-C",Science,Electricity,"Unit Test 1",2026-07-14,14,20,94,91
+STU1021,"Aryan Dutta","Grade 10-C",Science,"Chemical Reactions","Unit Test 1",2026-07-14,16,20,94,91
+STU1021,"Aryan Dutta","Grade 10-C",Science,"Life Processes","Unit Test 1",2026-07-14,15.5,20,94,91
+STU1021,"Aryan Dutta","Grade 10-C",English,Grammar,"Unit Test 1",2026-07-14,17.5,20,94,91
+STU1021,"Aryan Dutta","Grade 10-C",English,"Reading Comprehension","Unit Test 1",2026-07-14,15.5,20,94,91
+STU1021,"Aryan Dutta","Grade 10-C","Social Studies",History,"Unit Test 1",2026-07-14,17,20,94,91
+STU1021,"Aryan Dutta","Grade 10-C","Social Studies",Geography,"Unit Test 1",2026-07-14,17,20,94,91
+STU1021,"Aryan Dutta","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,15.5,20,94,91
+STU1021,"Aryan Dutta","Grade 10-C","Computer Science","Data Handling","Unit Test 1",2026-07-14,16.5,20,94,91
+STU1021,"Aryan Dutta","Grade 10-C",Mathematics,Algebra,"Unit Test 2",2026-08-18,14,20,86,81
+STU1021,"Aryan Dutta","Grade 10-C",Mathematics,Geometry,"Unit Test 2",2026-08-18,13.5,20,86,81
+STU1021,"Aryan Dutta","Grade 10-C",Mathematics,Statistics,"Unit Test 2",2026-08-18,13,20,86,81
+STU1021,"Aryan Dutta","Grade 10-C",Science,Electricity,"Unit Test 2",2026-08-18,13.5,20,86,81
+STU1021,"Aryan Dutta","Grade 10-C",Science,"Chemical Reactions","Unit Test 2",2026-08-18,14.5,20,86,81
+STU1021,"Aryan Dutta","Grade 10-C",Science,"Life Processes","Unit Test 2",2026-08-18,14,20,86,81
+STU1021,"Aryan Dutta","Grade 10-C",English,Grammar,"Unit Test 2",2026-08-18,15,20,86,81
+STU1021,"Aryan Dutta","Grade 10-C",English,"Reading Comprehension","Unit Test 2",2026-08-18,15,20,86,81
+STU1021,"Aryan Dutta","Grade 10-C","Social Studies",History,"Unit Test 2",2026-08-18,14.5,20,86,81
+STU1021,"Aryan Dutta","Grade 10-C","Social Studies",Geography,"Unit Test 2",2026-08-18,15.5,20,86,81
+STU1021,"Aryan Dutta","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,13.5,20,86,81
+STU1021,"Aryan Dutta","Grade 10-C","Computer Science","Data Handling","Unit Test 2",2026-08-18,15,20,86,81
+STU1021,"Aryan Dutta","Grade 10-C",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,24,40,80,70
+STU1021,"Aryan Dutta","Grade 10-C",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,23.5,40,80,70
+STU1021,"Aryan Dutta","Grade 10-C",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,22,40,80,70
+STU1021,"Aryan Dutta","Grade 10-C",Science,Electricity,"Mid-Term Examination",2026-09-22,21,40,80,70
+STU1021,"Aryan Dutta","Grade 10-C",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,26,40,80,70
+STU1021,"Aryan Dutta","Grade 10-C",Science,"Life Processes","Mid-Term Examination",2026-09-22,23.5,40,80,70
+STU1021,"Aryan Dutta","Grade 10-C",English,Grammar,"Mid-Term Examination",2026-09-22,27,40,80,70
+STU1021,"Aryan Dutta","Grade 10-C",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,26,40,80,70
+STU1021,"Aryan Dutta","Grade 10-C","Social Studies",History,"Mid-Term Examination",2026-09-22,25,40,80,70
+STU1021,"Aryan Dutta","Grade 10-C","Social Studies",Geography,"Mid-Term Examination",2026-09-22,26.5,40,80,70
+STU1021,"Aryan Dutta","Grade 10-C","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,25,40,80,70
+STU1021,"Aryan Dutta","Grade 10-C","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,25.5,40,80,70
+STU1021,"Aryan Dutta","Grade 10-C",Mathematics,Algebra,"Unit Test 3",2026-10-27,10,20,73,61
+STU1021,"Aryan Dutta","Grade 10-C",Mathematics,Geometry,"Unit Test 3",2026-10-27,9.5,20,73,61
+STU1021,"Aryan Dutta","Grade 10-C",Mathematics,Statistics,"Unit Test 3",2026-10-27,10,20,73,61
+STU1021,"Aryan Dutta","Grade 10-C",Science,Electricity,"Unit Test 3",2026-10-27,9.5,20,73,61
+STU1021,"Aryan Dutta","Grade 10-C",Science,"Chemical Reactions","Unit Test 3",2026-10-27,10.5,20,73,61
+STU1021,"Aryan Dutta","Grade 10-C",Science,"Life Processes","Unit Test 3",2026-10-27,10.5,20,73,61
+STU1021,"Aryan Dutta","Grade 10-C",English,Grammar,"Unit Test 3",2026-10-27,11.5,20,73,61
+STU1021,"Aryan Dutta","Grade 10-C",English,"Reading Comprehension","Unit Test 3",2026-10-27,11,20,73,61
+STU1021,"Aryan Dutta","Grade 10-C","Social Studies",History,"Unit Test 3",2026-10-27,10.5,20,73,61
+STU1021,"Aryan Dutta","Grade 10-C","Social Studies",Geography,"Unit Test 3",2026-10-27,11.5,20,73,61
+STU1021,"Aryan Dutta","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,11.5,20,73,61
+STU1021,"Aryan Dutta","Grade 10-C","Computer Science","Data Handling","Unit Test 3",2026-10-27,9.5,20,73,61
+STU1022,"Sneha Reddy","Grade 10-A",Mathematics,Algebra,"Unit Test 1",2026-07-14,16,20,94,91
+STU1022,"Sneha Reddy","Grade 10-A",Mathematics,Geometry,"Unit Test 1",2026-07-14,16.5,20,94,91
+STU1022,"Sneha Reddy","Grade 10-A",Mathematics,Statistics,"Unit Test 1",2026-07-14,15.5,20,94,91
+STU1022,"Sneha Reddy","Grade 10-A",Science,Electricity,"Unit Test 1",2026-07-14,16,20,94,91
+STU1022,"Sneha Reddy","Grade 10-A",Science,"Chemical Reactions","Unit Test 1",2026-07-14,17,20,94,91
+STU1022,"Sneha Reddy","Grade 10-A",Science,"Life Processes","Unit Test 1",2026-07-14,16.5,20,94,91
+STU1022,"Sneha Reddy","Grade 10-A",English,Grammar,"Unit Test 1",2026-07-14,18,20,94,91
+STU1022,"Sneha Reddy","Grade 10-A",English,"Reading Comprehension","Unit Test 1",2026-07-14,17.5,20,94,91
+STU1022,"Sneha Reddy","Grade 10-A","Social Studies",History,"Unit Test 1",2026-07-14,17,20,94,91
+STU1022,"Sneha Reddy","Grade 10-A","Social Studies",Geography,"Unit Test 1",2026-07-14,17,20,94,91
+STU1022,"Sneha Reddy","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,16.5,20,94,91
+STU1022,"Sneha Reddy","Grade 10-A","Computer Science","Data Handling","Unit Test 1",2026-07-14,17.5,20,94,91
+STU1022,"Sneha Reddy","Grade 10-A",Mathematics,Algebra,"Unit Test 2",2026-08-18,14.5,20,85,80
+STU1022,"Sneha Reddy","Grade 10-A",Mathematics,Geometry,"Unit Test 2",2026-08-18,15.5,20,85,80
+STU1022,"Sneha Reddy","Grade 10-A",Mathematics,Statistics,"Unit Test 2",2026-08-18,14,20,85,80
+STU1022,"Sneha Reddy","Grade 10-A",Science,Electricity,"Unit Test 2",2026-08-18,13.5,20,85,80
+STU1022,"Sneha Reddy","Grade 10-A",Science,"Chemical Reactions","Unit Test 2",2026-08-18,15,20,85,80
+STU1022,"Sneha Reddy","Grade 10-A",Science,"Life Processes","Unit Test 2",2026-08-18,14.5,20,85,80
+STU1022,"Sneha Reddy","Grade 10-A",English,Grammar,"Unit Test 2",2026-08-18,16,20,85,80
+STU1022,"Sneha Reddy","Grade 10-A",English,"Reading Comprehension","Unit Test 2",2026-08-18,16,20,85,80
+STU1022,"Sneha Reddy","Grade 10-A","Social Studies",History,"Unit Test 2",2026-08-18,15,20,85,80
+STU1022,"Sneha Reddy","Grade 10-A","Social Studies",Geography,"Unit Test 2",2026-08-18,16.5,20,85,80
+STU1022,"Sneha Reddy","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,15,20,85,80
+STU1022,"Sneha Reddy","Grade 10-A","Computer Science","Data Handling","Unit Test 2",2026-08-18,16,20,85,80
+STU1022,"Sneha Reddy","Grade 10-A",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,24.5,40,79,68
+STU1022,"Sneha Reddy","Grade 10-A",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,24,40,79,68
+STU1022,"Sneha Reddy","Grade 10-A",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,25.5,40,79,68
+STU1022,"Sneha Reddy","Grade 10-A",Science,Electricity,"Mid-Term Examination",2026-09-22,24.5,40,79,68
+STU1022,"Sneha Reddy","Grade 10-A",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,27.5,40,79,68
+STU1022,"Sneha Reddy","Grade 10-A",Science,"Life Processes","Mid-Term Examination",2026-09-22,26,40,79,68
+STU1022,"Sneha Reddy","Grade 10-A",English,Grammar,"Mid-Term Examination",2026-09-22,28.5,40,79,68
+STU1022,"Sneha Reddy","Grade 10-A",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,27,40,79,68
+STU1022,"Sneha Reddy","Grade 10-A","Social Studies",History,"Mid-Term Examination",2026-09-22,27,40,79,68
+STU1022,"Sneha Reddy","Grade 10-A","Social Studies",Geography,"Mid-Term Examination",2026-09-22,26,40,79,68
+STU1022,"Sneha Reddy","Grade 10-A","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,25.5,40,79,68
+STU1022,"Sneha Reddy","Grade 10-A","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,28,40,79,68
+STU1022,"Sneha Reddy","Grade 10-A",Mathematics,Algebra,"Unit Test 3",2026-10-27,11,20,73,60
+STU1022,"Sneha Reddy","Grade 10-A",Mathematics,Geometry,"Unit Test 3",2026-10-27,11.5,20,73,60
+STU1022,"Sneha Reddy","Grade 10-A",Mathematics,Statistics,"Unit Test 3",2026-10-27,9.5,20,73,60
+STU1022,"Sneha Reddy","Grade 10-A",Science,Electricity,"Unit Test 3",2026-10-27,10.5,20,73,60
+STU1022,"Sneha Reddy","Grade 10-A",Science,"Chemical Reactions","Unit Test 3",2026-10-27,10.5,20,73,60
+STU1022,"Sneha Reddy","Grade 10-A",Science,"Life Processes","Unit Test 3",2026-10-27,11,20,73,60
+STU1022,"Sneha Reddy","Grade 10-A",English,Grammar,"Unit Test 3",2026-10-27,12.5,20,73,60
+STU1022,"Sneha Reddy","Grade 10-A",English,"Reading Comprehension","Unit Test 3",2026-10-27,13,20,73,60
+STU1022,"Sneha Reddy","Grade 10-A","Social Studies",History,"Unit Test 3",2026-10-27,11.5,20,73,60
+STU1022,"Sneha Reddy","Grade 10-A","Social Studies",Geography,"Unit Test 3",2026-10-27,12,20,73,60
+STU1022,"Sneha Reddy","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,11,20,73,60
+STU1022,"Sneha Reddy","Grade 10-A","Computer Science","Data Handling","Unit Test 3",2026-10-27,11.5,20,73,60
+STU1023,"Kunal Joshi","Grade 10-B",Mathematics,Algebra,"Unit Test 1",2026-07-14,15.5,20,92,89
+STU1023,"Kunal Joshi","Grade 10-B",Mathematics,Geometry,"Unit Test 1",2026-07-14,15.5,20,92,89
+STU1023,"Kunal Joshi","Grade 10-B",Mathematics,Statistics,"Unit Test 1",2026-07-14,15.5,20,92,89
+STU1023,"Kunal Joshi","Grade 10-B",Science,Electricity,"Unit Test 1",2026-07-14,15.5,20,92,89
+STU1023,"Kunal Joshi","Grade 10-B",Science,"Chemical Reactions","Unit Test 1",2026-07-14,17.5,20,92,89
+STU1023,"Kunal Joshi","Grade 10-B",Science,"Life Processes","Unit Test 1",2026-07-14,16,20,92,89
+STU1023,"Kunal Joshi","Grade 10-B",English,Grammar,"Unit Test 1",2026-07-14,18,20,92,89
+STU1023,"Kunal Joshi","Grade 10-B",English,"Reading Comprehension","Unit Test 1",2026-07-14,17.5,20,92,89
+STU1023,"Kunal Joshi","Grade 10-B","Social Studies",History,"Unit Test 1",2026-07-14,16.5,20,92,89
+STU1023,"Kunal Joshi","Grade 10-B","Social Studies",Geography,"Unit Test 1",2026-07-14,17.5,20,92,89
+STU1023,"Kunal Joshi","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,16,20,92,89
+STU1023,"Kunal Joshi","Grade 10-B","Computer Science","Data Handling","Unit Test 1",2026-07-14,16,20,92,89
+STU1023,"Kunal Joshi","Grade 10-B",Mathematics,Algebra,"Unit Test 2",2026-08-18,14,20,85,81
+STU1023,"Kunal Joshi","Grade 10-B",Mathematics,Geometry,"Unit Test 2",2026-08-18,14,20,85,81
+STU1023,"Kunal Joshi","Grade 10-B",Mathematics,Statistics,"Unit Test 2",2026-08-18,13,20,85,81
+STU1023,"Kunal Joshi","Grade 10-B",Science,Electricity,"Unit Test 2",2026-08-18,14,20,85,81
+STU1023,"Kunal Joshi","Grade 10-B",Science,"Chemical Reactions","Unit Test 2",2026-08-18,14,20,85,81
+STU1023,"Kunal Joshi","Grade 10-B",Science,"Life Processes","Unit Test 2",2026-08-18,14,20,85,81
+STU1023,"Kunal Joshi","Grade 10-B",English,Grammar,"Unit Test 2",2026-08-18,16,20,85,81
+STU1023,"Kunal Joshi","Grade 10-B",English,"Reading Comprehension","Unit Test 2",2026-08-18,14.5,20,85,81
+STU1023,"Kunal Joshi","Grade 10-B","Social Studies",History,"Unit Test 2",2026-08-18,14.5,20,85,81
+STU1023,"Kunal Joshi","Grade 10-B","Social Studies",Geography,"Unit Test 2",2026-08-18,16,20,85,81
+STU1023,"Kunal Joshi","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,15,20,85,81
+STU1023,"Kunal Joshi","Grade 10-B","Computer Science","Data Handling","Unit Test 2",2026-08-18,16,20,85,81
+STU1023,"Kunal Joshi","Grade 10-B",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,25.5,40,80,70
+STU1023,"Kunal Joshi","Grade 10-B",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,26,40,80,70
+STU1023,"Kunal Joshi","Grade 10-B",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,21.5,40,80,70
+STU1023,"Kunal Joshi","Grade 10-B",Science,Electricity,"Mid-Term Examination",2026-09-22,23.5,40,80,70
+STU1023,"Kunal Joshi","Grade 10-B",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,25,40,80,70
+STU1023,"Kunal Joshi","Grade 10-B",Science,"Life Processes","Mid-Term Examination",2026-09-22,26,40,80,70
+STU1023,"Kunal Joshi","Grade 10-B",English,Grammar,"Mid-Term Examination",2026-09-22,28.5,40,80,70
+STU1023,"Kunal Joshi","Grade 10-B",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,28.5,40,80,70
+STU1023,"Kunal Joshi","Grade 10-B","Social Studies",History,"Mid-Term Examination",2026-09-22,25,40,80,70
+STU1023,"Kunal Joshi","Grade 10-B","Social Studies",Geography,"Mid-Term Examination",2026-09-22,26,40,80,70
+STU1023,"Kunal Joshi","Grade 10-B","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,25.5,40,80,70
+STU1023,"Kunal Joshi","Grade 10-B","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,25.5,40,80,70
+STU1023,"Kunal Joshi","Grade 10-B",Mathematics,Algebra,"Unit Test 3",2026-10-27,10.5,20,73,61
+STU1023,"Kunal Joshi","Grade 10-B",Mathematics,Geometry,"Unit Test 3",2026-10-27,11,20,73,61
+STU1023,"Kunal Joshi","Grade 10-B",Mathematics,Statistics,"Unit Test 3",2026-10-27,9,20,73,61
+STU1023,"Kunal Joshi","Grade 10-B",Science,Electricity,"Unit Test 3",2026-10-27,10,20,73,61
+STU1023,"Kunal Joshi","Grade 10-B",Science,"Chemical Reactions","Unit Test 3",2026-10-27,10.5,20,73,61
+STU1023,"Kunal Joshi","Grade 10-B",Science,"Life Processes","Unit Test 3",2026-10-27,11,20,73,61
+STU1023,"Kunal Joshi","Grade 10-B",English,Grammar,"Unit Test 3",2026-10-27,13,20,73,61
+STU1023,"Kunal Joshi","Grade 10-B",English,"Reading Comprehension","Unit Test 3",2026-10-27,12.5,20,73,61
+STU1023,"Kunal Joshi","Grade 10-B","Social Studies",History,"Unit Test 3",2026-10-27,12,20,73,61
+STU1023,"Kunal Joshi","Grade 10-B","Social Studies",Geography,"Unit Test 3",2026-10-27,12,20,73,61
+STU1023,"Kunal Joshi","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,11,20,73,61
+STU1023,"Kunal Joshi","Grade 10-B","Computer Science","Data Handling","Unit Test 3",2026-10-27,10.5,20,73,61
+STU1024,"Zoya Verma","Grade 10-C",Mathematics,Algebra,"Unit Test 1",2026-07-14,7,20,87,82
+STU1024,"Zoya Verma","Grade 10-C",Mathematics,Geometry,"Unit Test 1",2026-07-14,6.5,20,87,82
+STU1024,"Zoya Verma","Grade 10-C",Mathematics,Statistics,"Unit Test 1",2026-07-14,7,20,87,82
+STU1024,"Zoya Verma","Grade 10-C",Science,Electricity,"Unit Test 1",2026-07-14,13.5,20,87,82
+STU1024,"Zoya Verma","Grade 10-C",Science,"Chemical Reactions","Unit Test 1",2026-07-14,14.5,20,87,82
+STU1024,"Zoya Verma","Grade 10-C",Science,"Life Processes","Unit Test 1",2026-07-14,13,20,87,82
+STU1024,"Zoya Verma","Grade 10-C",English,Grammar,"Unit Test 1",2026-07-14,14,20,87,82
+STU1024,"Zoya Verma","Grade 10-C",English,"Reading Comprehension","Unit Test 1",2026-07-14,16,20,87,82
+STU1024,"Zoya Verma","Grade 10-C","Social Studies",History,"Unit Test 1",2026-07-14,15.5,20,87,82
+STU1024,"Zoya Verma","Grade 10-C","Social Studies",Geography,"Unit Test 1",2026-07-14,15,20,87,82
+STU1024,"Zoya Verma","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,16,20,87,82
+STU1024,"Zoya Verma","Grade 10-C","Computer Science","Data Handling","Unit Test 1",2026-07-14,14,20,87,82
+STU1024,"Zoya Verma","Grade 10-C",Mathematics,Algebra,"Unit Test 2",2026-08-18,9,20,93,76
+STU1024,"Zoya Verma","Grade 10-C",Mathematics,Geometry,"Unit Test 2",2026-08-18,6.5,20,93,76
+STU1024,"Zoya Verma","Grade 10-C",Mathematics,Statistics,"Unit Test 2",2026-08-18,8.5,20,93,76
+STU1024,"Zoya Verma","Grade 10-C",Science,Electricity,"Unit Test 2",2026-08-18,14.5,20,93,76
+STU1024,"Zoya Verma","Grade 10-C",Science,"Chemical Reactions","Unit Test 2",2026-08-18,16,20,93,76
+STU1024,"Zoya Verma","Grade 10-C",Science,"Life Processes","Unit Test 2",2026-08-18,13,20,93,76
+STU1024,"Zoya Verma","Grade 10-C",English,Grammar,"Unit Test 2",2026-08-18,16.5,20,93,76
+STU1024,"Zoya Verma","Grade 10-C",English,"Reading Comprehension","Unit Test 2",2026-08-18,15.5,20,93,76
+STU1024,"Zoya Verma","Grade 10-C","Social Studies",History,"Unit Test 2",2026-08-18,16,20,93,76
+STU1024,"Zoya Verma","Grade 10-C","Social Studies",Geography,"Unit Test 2",2026-08-18,15,20,93,76
+STU1024,"Zoya Verma","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,14,20,93,76
+STU1024,"Zoya Verma","Grade 10-C","Computer Science","Data Handling","Unit Test 2",2026-08-18,16,20,93,76
+STU1024,"Zoya Verma","Grade 10-C",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,17,40,90,89
+STU1024,"Zoya Verma","Grade 10-C",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,14,40,90,89
+STU1024,"Zoya Verma","Grade 10-C",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,11.5,40,90,89
+STU1024,"Zoya Verma","Grade 10-C",Science,Electricity,"Mid-Term Examination",2026-09-22,26.5,40,90,89
+STU1024,"Zoya Verma","Grade 10-C",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,30,40,90,89
+STU1024,"Zoya Verma","Grade 10-C",Science,"Life Processes","Mid-Term Examination",2026-09-22,25.5,40,90,89
+STU1024,"Zoya Verma","Grade 10-C",English,Grammar,"Mid-Term Examination",2026-09-22,30.5,40,90,89
+STU1024,"Zoya Verma","Grade 10-C",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,35.5,40,90,89
+STU1024,"Zoya Verma","Grade 10-C","Social Studies",History,"Mid-Term Examination",2026-09-22,30.5,40,90,89
+STU1024,"Zoya Verma","Grade 10-C","Social Studies",Geography,"Mid-Term Examination",2026-09-22,31.5,40,90,89
+STU1024,"Zoya Verma","Grade 10-C","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,29.5,40,90,89
+STU1024,"Zoya Verma","Grade 10-C","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,31,40,90,89
+STU1024,"Zoya Verma","Grade 10-C",Mathematics,Algebra,"Unit Test 3",2026-10-27,8,20,89,81
+STU1024,"Zoya Verma","Grade 10-C",Mathematics,Geometry,"Unit Test 3",2026-10-27,7.5,20,89,81
+STU1024,"Zoya Verma","Grade 10-C",Mathematics,Statistics,"Unit Test 3",2026-10-27,7,20,89,81
+STU1024,"Zoya Verma","Grade 10-C",Science,Electricity,"Unit Test 3",2026-10-27,13,20,89,81
+STU1024,"Zoya Verma","Grade 10-C",Science,"Chemical Reactions","Unit Test 3",2026-10-27,15,20,89,81
+STU1024,"Zoya Verma","Grade 10-C",Science,"Life Processes","Unit Test 3",2026-10-27,13,20,89,81
+STU1024,"Zoya Verma","Grade 10-C",English,Grammar,"Unit Test 3",2026-10-27,14,20,89,81
+STU1024,"Zoya Verma","Grade 10-C",English,"Reading Comprehension","Unit Test 3",2026-10-27,16,20,89,81
+STU1024,"Zoya Verma","Grade 10-C","Social Studies",History,"Unit Test 3",2026-10-27,14.5,20,89,81
+STU1024,"Zoya Verma","Grade 10-C","Social Studies",Geography,"Unit Test 3",2026-10-27,15.5,20,89,81
+STU1024,"Zoya Verma","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,15,20,89,81
+STU1024,"Zoya Verma","Grade 10-C","Computer Science","Data Handling","Unit Test 3",2026-10-27,16,20,89,81
+STU1025,"Neel Agarwal","Grade 10-A",Mathematics,Algebra,"Unit Test 1",2026-07-14,7,20,82,87
+STU1025,"Neel Agarwal","Grade 10-A",Mathematics,Geometry,"Unit Test 1",2026-07-14,6.5,20,82,87
+STU1025,"Neel Agarwal","Grade 10-A",Mathematics,Statistics,"Unit Test 1",2026-07-14,7.5,20,82,87
+STU1025,"Neel Agarwal","Grade 10-A",Science,Electricity,"Unit Test 1",2026-07-14,16,20,82,87
+STU1025,"Neel Agarwal","Grade 10-A",Science,"Chemical Reactions","Unit Test 1",2026-07-14,16,20,82,87
+STU1025,"Neel Agarwal","Grade 10-A",Science,"Life Processes","Unit Test 1",2026-07-14,16.5,20,82,87
+STU1025,"Neel Agarwal","Grade 10-A",English,Grammar,"Unit Test 1",2026-07-14,17,20,82,87
+STU1025,"Neel Agarwal","Grade 10-A",English,"Reading Comprehension","Unit Test 1",2026-07-14,18,20,82,87
+STU1025,"Neel Agarwal","Grade 10-A","Social Studies",History,"Unit Test 1",2026-07-14,18,20,82,87
+STU1025,"Neel Agarwal","Grade 10-A","Social Studies",Geography,"Unit Test 1",2026-07-14,16.5,20,82,87
+STU1025,"Neel Agarwal","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,15.5,20,82,87
+STU1025,"Neel Agarwal","Grade 10-A","Computer Science","Data Handling","Unit Test 1",2026-07-14,15,20,82,87
+STU1025,"Neel Agarwal","Grade 10-A",Mathematics,Algebra,"Unit Test 2",2026-08-18,7,20,85,86
+STU1025,"Neel Agarwal","Grade 10-A",Mathematics,Geometry,"Unit Test 2",2026-08-18,7.5,20,85,86
+STU1025,"Neel Agarwal","Grade 10-A",Mathematics,Statistics,"Unit Test 2",2026-08-18,8.5,20,85,86
+STU1025,"Neel Agarwal","Grade 10-A",Science,Electricity,"Unit Test 2",2026-08-18,14,20,85,86
+STU1025,"Neel Agarwal","Grade 10-A",Science,"Chemical Reactions","Unit Test 2",2026-08-18,15,20,85,86
+STU1025,"Neel Agarwal","Grade 10-A",Science,"Life Processes","Unit Test 2",2026-08-18,16,20,85,86
+STU1025,"Neel Agarwal","Grade 10-A",English,Grammar,"Unit Test 2",2026-08-18,19,20,85,86
+STU1025,"Neel Agarwal","Grade 10-A",English,"Reading Comprehension","Unit Test 2",2026-08-18,17,20,85,86
+STU1025,"Neel Agarwal","Grade 10-A","Social Studies",History,"Unit Test 2",2026-08-18,18,20,85,86
+STU1025,"Neel Agarwal","Grade 10-A","Social Studies",Geography,"Unit Test 2",2026-08-18,16.5,20,85,86
+STU1025,"Neel Agarwal","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,15,20,85,86
+STU1025,"Neel Agarwal","Grade 10-A","Computer Science","Data Handling","Unit Test 2",2026-08-18,15,20,85,86
+STU1025,"Neel Agarwal","Grade 10-A",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,12.5,40,90,80
+STU1025,"Neel Agarwal","Grade 10-A",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,15,40,90,80
+STU1025,"Neel Agarwal","Grade 10-A",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,16.5,40,90,80
+STU1025,"Neel Agarwal","Grade 10-A",Science,Electricity,"Mid-Term Examination",2026-09-22,29,40,90,80
+STU1025,"Neel Agarwal","Grade 10-A",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,27,40,90,80
+STU1025,"Neel Agarwal","Grade 10-A",Science,"Life Processes","Mid-Term Examination",2026-09-22,28,40,90,80
+STU1025,"Neel Agarwal","Grade 10-A",English,Grammar,"Mid-Term Examination",2026-09-22,36,40,90,80
+STU1025,"Neel Agarwal","Grade 10-A",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,33.5,40,90,80
+STU1025,"Neel Agarwal","Grade 10-A","Social Studies",History,"Mid-Term Examination",2026-09-22,35.5,40,90,80
+STU1025,"Neel Agarwal","Grade 10-A","Social Studies",Geography,"Mid-Term Examination",2026-09-22,30,40,90,80
+STU1025,"Neel Agarwal","Grade 10-A","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,32,40,90,80
+STU1025,"Neel Agarwal","Grade 10-A","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,32.5,40,90,80
+STU1025,"Neel Agarwal","Grade 10-A",Mathematics,Algebra,"Unit Test 3",2026-10-27,7,20,83,78
+STU1025,"Neel Agarwal","Grade 10-A",Mathematics,Geometry,"Unit Test 3",2026-10-27,7.5,20,83,78
+STU1025,"Neel Agarwal","Grade 10-A",Mathematics,Statistics,"Unit Test 3",2026-10-27,6,20,83,78
+STU1025,"Neel Agarwal","Grade 10-A",Science,Electricity,"Unit Test 3",2026-10-27,15,20,83,78
+STU1025,"Neel Agarwal","Grade 10-A",Science,"Chemical Reactions","Unit Test 3",2026-10-27,16.5,20,83,78
+STU1025,"Neel Agarwal","Grade 10-A",Science,"Life Processes","Unit Test 3",2026-10-27,14.5,20,83,78
+STU1025,"Neel Agarwal","Grade 10-A",English,Grammar,"Unit Test 3",2026-10-27,17.5,20,83,78
+STU1025,"Neel Agarwal","Grade 10-A",English,"Reading Comprehension","Unit Test 3",2026-10-27,17.5,20,83,78
+STU1025,"Neel Agarwal","Grade 10-A","Social Studies",History,"Unit Test 3",2026-10-27,17,20,83,78
+STU1025,"Neel Agarwal","Grade 10-A","Social Studies",Geography,"Unit Test 3",2026-10-27,16,20,83,78
+STU1025,"Neel Agarwal","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,16,20,83,78
+STU1025,"Neel Agarwal","Grade 10-A","Computer Science","Data Handling","Unit Test 3",2026-10-27,15.5,20,83,78
+STU1026,"Aisha Hegde","Grade 10-B",Mathematics,Algebra,"Unit Test 1",2026-07-14,15.5,20,86,86
+STU1026,"Aisha Hegde","Grade 10-B",Mathematics,Geometry,"Unit Test 1",2026-07-14,14,20,86,86
+STU1026,"Aisha Hegde","Grade 10-B",Mathematics,Statistics,"Unit Test 1",2026-07-14,14.5,20,86,86
+STU1026,"Aisha Hegde","Grade 10-B",Science,Electricity,"Unit Test 1",2026-07-14,7.5,20,86,86
+STU1026,"Aisha Hegde","Grade 10-B",Science,"Chemical Reactions","Unit Test 1",2026-07-14,8,20,86,86
+STU1026,"Aisha Hegde","Grade 10-B",Science,"Life Processes","Unit Test 1",2026-07-14,7.5,20,86,86
+STU1026,"Aisha Hegde","Grade 10-B",English,Grammar,"Unit Test 1",2026-07-14,17.5,20,86,86
+STU1026,"Aisha Hegde","Grade 10-B",English,"Reading Comprehension","Unit Test 1",2026-07-14,17,20,86,86
+STU1026,"Aisha Hegde","Grade 10-B","Social Studies",History,"Unit Test 1",2026-07-14,17.5,20,86,86
+STU1026,"Aisha Hegde","Grade 10-B","Social Studies",Geography,"Unit Test 1",2026-07-14,16.5,20,86,86
+STU1026,"Aisha Hegde","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,16.5,20,86,86
+STU1026,"Aisha Hegde","Grade 10-B","Computer Science","Data Handling","Unit Test 1",2026-07-14,17,20,86,86
+STU1026,"Aisha Hegde","Grade 10-B",Mathematics,Algebra,"Unit Test 2",2026-08-18,14.5,20,83,91
+STU1026,"Aisha Hegde","Grade 10-B",Mathematics,Geometry,"Unit Test 2",2026-08-18,15.5,20,83,91
+STU1026,"Aisha Hegde","Grade 10-B",Mathematics,Statistics,"Unit Test 2",2026-08-18,14.5,20,83,91
+STU1026,"Aisha Hegde","Grade 10-B",Science,Electricity,"Unit Test 2",2026-08-18,6.5,20,83,91
+STU1026,"Aisha Hegde","Grade 10-B",Science,"Chemical Reactions","Unit Test 2",2026-08-18,7,20,83,91
+STU1026,"Aisha Hegde","Grade 10-B",Science,"Life Processes","Unit Test 2",2026-08-18,6.5,20,83,91
+STU1026,"Aisha Hegde","Grade 10-B",English,Grammar,"Unit Test 2",2026-08-18,17,20,83,91
+STU1026,"Aisha Hegde","Grade 10-B",English,"Reading Comprehension","Unit Test 2",2026-08-18,15,20,83,91
+STU1026,"Aisha Hegde","Grade 10-B","Social Studies",History,"Unit Test 2",2026-08-18,16.5,20,83,91
+STU1026,"Aisha Hegde","Grade 10-B","Social Studies",Geography,"Unit Test 2",2026-08-18,17.5,20,83,91
+STU1026,"Aisha Hegde","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,16.5,20,83,91
+STU1026,"Aisha Hegde","Grade 10-B","Computer Science","Data Handling","Unit Test 2",2026-08-18,16.5,20,83,91
+STU1026,"Aisha Hegde","Grade 10-B",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,30.5,40,90,89
+STU1026,"Aisha Hegde","Grade 10-B",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,28,40,90,89
+STU1026,"Aisha Hegde","Grade 10-B",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,29.5,40,90,89
+STU1026,"Aisha Hegde","Grade 10-B",Science,Electricity,"Mid-Term Examination",2026-09-22,15,40,90,89
+STU1026,"Aisha Hegde","Grade 10-B",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,14,40,90,89
+STU1026,"Aisha Hegde","Grade 10-B",Science,"Life Processes","Mid-Term Examination",2026-09-22,14.5,40,90,89
+STU1026,"Aisha Hegde","Grade 10-B",English,Grammar,"Mid-Term Examination",2026-09-22,33.5,40,90,89
+STU1026,"Aisha Hegde","Grade 10-B",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,30.5,40,90,89
+STU1026,"Aisha Hegde","Grade 10-B","Social Studies",History,"Mid-Term Examination",2026-09-22,33.5,40,90,89
+STU1026,"Aisha Hegde","Grade 10-B","Social Studies",Geography,"Mid-Term Examination",2026-09-22,33.5,40,90,89
+STU1026,"Aisha Hegde","Grade 10-B","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,30.5,40,90,89
+STU1026,"Aisha Hegde","Grade 10-B","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,31,40,90,89
+STU1026,"Aisha Hegde","Grade 10-B",Mathematics,Algebra,"Unit Test 3",2026-10-27,14.5,20,90,75
+STU1026,"Aisha Hegde","Grade 10-B",Mathematics,Geometry,"Unit Test 3",2026-10-27,16.5,20,90,75
+STU1026,"Aisha Hegde","Grade 10-B",Mathematics,Statistics,"Unit Test 3",2026-10-27,14,20,90,75
+STU1026,"Aisha Hegde","Grade 10-B",Science,Electricity,"Unit Test 3",2026-10-27,6.5,20,90,75
+STU1026,"Aisha Hegde","Grade 10-B",Science,"Chemical Reactions","Unit Test 3",2026-10-27,8,20,90,75
+STU1026,"Aisha Hegde","Grade 10-B",Science,"Life Processes","Unit Test 3",2026-10-27,7,20,90,75
+STU1026,"Aisha Hegde","Grade 10-B",English,Grammar,"Unit Test 3",2026-10-27,16,20,90,75
+STU1026,"Aisha Hegde","Grade 10-B",English,"Reading Comprehension","Unit Test 3",2026-10-27,17.5,20,90,75
+STU1026,"Aisha Hegde","Grade 10-B","Social Studies",History,"Unit Test 3",2026-10-27,15,20,90,75
+STU1026,"Aisha Hegde","Grade 10-B","Social Studies",Geography,"Unit Test 3",2026-10-27,17.5,20,90,75
+STU1026,"Aisha Hegde","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,15,20,90,75
+STU1026,"Aisha Hegde","Grade 10-B","Computer Science","Data Handling","Unit Test 3",2026-10-27,16.5,20,90,75
+STU1027,"Siddharth Patel","Grade 10-C",Mathematics,Algebra,"Unit Test 1",2026-07-14,15,20,90,79
+STU1027,"Siddharth Patel","Grade 10-C",Mathematics,Geometry,"Unit Test 1",2026-07-14,15.5,20,90,79
+STU1027,"Siddharth Patel","Grade 10-C",Mathematics,Statistics,"Unit Test 1",2026-07-14,15,20,90,79
+STU1027,"Siddharth Patel","Grade 10-C",Science,Electricity,"Unit Test 1",2026-07-14,6.5,20,90,79
+STU1027,"Siddharth Patel","Grade 10-C",Science,"Chemical Reactions","Unit Test 1",2026-07-14,7,20,90,79
+STU1027,"Siddharth Patel","Grade 10-C",Science,"Life Processes","Unit Test 1",2026-07-14,8.5,20,90,79
+STU1027,"Siddharth Patel","Grade 10-C",English,Grammar,"Unit Test 1",2026-07-14,18.5,20,90,79
+STU1027,"Siddharth Patel","Grade 10-C",English,"Reading Comprehension","Unit Test 1",2026-07-14,18.5,20,90,79
+STU1027,"Siddharth Patel","Grade 10-C","Social Studies",History,"Unit Test 1",2026-07-14,15,20,90,79
+STU1027,"Siddharth Patel","Grade 10-C","Social Studies",Geography,"Unit Test 1",2026-07-14,15,20,90,79
+STU1027,"Siddharth Patel","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,16.5,20,90,79
+STU1027,"Siddharth Patel","Grade 10-C","Computer Science","Data Handling","Unit Test 1",2026-07-14,15,20,90,79
+STU1027,"Siddharth Patel","Grade 10-C",Mathematics,Algebra,"Unit Test 2",2026-08-18,15,20,87,92
+STU1027,"Siddharth Patel","Grade 10-C",Mathematics,Geometry,"Unit Test 2",2026-08-18,14,20,87,92
+STU1027,"Siddharth Patel","Grade 10-C",Mathematics,Statistics,"Unit Test 2",2026-08-18,14.5,20,87,92
+STU1027,"Siddharth Patel","Grade 10-C",Science,Electricity,"Unit Test 2",2026-08-18,6.5,20,87,92
+STU1027,"Siddharth Patel","Grade 10-C",Science,"Chemical Reactions","Unit Test 2",2026-08-18,7.5,20,87,92
+STU1027,"Siddharth Patel","Grade 10-C",Science,"Life Processes","Unit Test 2",2026-08-18,6.5,20,87,92
+STU1027,"Siddharth Patel","Grade 10-C",English,Grammar,"Unit Test 2",2026-08-18,16,20,87,92
+STU1027,"Siddharth Patel","Grade 10-C",English,"Reading Comprehension","Unit Test 2",2026-08-18,18.5,20,87,92
+STU1027,"Siddharth Patel","Grade 10-C","Social Studies",History,"Unit Test 2",2026-08-18,17.5,20,87,92
+STU1027,"Siddharth Patel","Grade 10-C","Social Studies",Geography,"Unit Test 2",2026-08-18,15.5,20,87,92
+STU1027,"Siddharth Patel","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,14.5,20,87,92
+STU1027,"Siddharth Patel","Grade 10-C","Computer Science","Data Handling","Unit Test 2",2026-08-18,15.5,20,87,92
+STU1027,"Siddharth Patel","Grade 10-C",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,31,40,92,74
+STU1027,"Siddharth Patel","Grade 10-C",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,32,40,92,74
+STU1027,"Siddharth Patel","Grade 10-C",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,30.5,40,92,74
+STU1027,"Siddharth Patel","Grade 10-C",Science,Electricity,"Mid-Term Examination",2026-09-22,14,40,92,74
+STU1027,"Siddharth Patel","Grade 10-C",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,13.5,40,92,74
+STU1027,"Siddharth Patel","Grade 10-C",Science,"Life Processes","Mid-Term Examination",2026-09-22,17,40,92,74
+STU1027,"Siddharth Patel","Grade 10-C",English,Grammar,"Mid-Term Examination",2026-09-22,35,40,92,74
+STU1027,"Siddharth Patel","Grade 10-C",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,31,40,92,74
+STU1027,"Siddharth Patel","Grade 10-C","Social Studies",History,"Mid-Term Examination",2026-09-22,32,40,92,74
+STU1027,"Siddharth Patel","Grade 10-C","Social Studies",Geography,"Mid-Term Examination",2026-09-22,33.5,40,92,74
+STU1027,"Siddharth Patel","Grade 10-C","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,28,40,92,74
+STU1027,"Siddharth Patel","Grade 10-C","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,29.5,40,92,74
+STU1027,"Siddharth Patel","Grade 10-C",Mathematics,Algebra,"Unit Test 3",2026-10-27,13.5,20,93,86
+STU1027,"Siddharth Patel","Grade 10-C",Mathematics,Geometry,"Unit Test 3",2026-10-27,14,20,93,86
+STU1027,"Siddharth Patel","Grade 10-C",Mathematics,Statistics,"Unit Test 3",2026-10-27,13.5,20,93,86
+STU1027,"Siddharth Patel","Grade 10-C",Science,Electricity,"Unit Test 3",2026-10-27,8,20,93,86
+STU1027,"Siddharth Patel","Grade 10-C",Science,"Chemical Reactions","Unit Test 3",2026-10-27,8,20,93,86
+STU1027,"Siddharth Patel","Grade 10-C",Science,"Life Processes","Unit Test 3",2026-10-27,7.5,20,93,86
+STU1027,"Siddharth Patel","Grade 10-C",English,Grammar,"Unit Test 3",2026-10-27,16,20,93,86
+STU1027,"Siddharth Patel","Grade 10-C",English,"Reading Comprehension","Unit Test 3",2026-10-27,15.5,20,93,86
+STU1027,"Siddharth Patel","Grade 10-C","Social Studies",History,"Unit Test 3",2026-10-27,16.5,20,93,86
+STU1027,"Siddharth Patel","Grade 10-C","Social Studies",Geography,"Unit Test 3",2026-10-27,16.5,20,93,86
+STU1027,"Siddharth Patel","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,14.5,20,93,86
+STU1027,"Siddharth Patel","Grade 10-C","Computer Science","Data Handling","Unit Test 3",2026-10-27,17,20,93,86
+STU1028,"Lakshmi Kapoor","Grade 10-A",Mathematics,Algebra,"Unit Test 1",2026-07-14,11,20,64,65
+STU1028,"Lakshmi Kapoor","Grade 10-A",Mathematics,Geometry,"Unit Test 1",2026-07-14,11.5,20,64,65
+STU1028,"Lakshmi Kapoor","Grade 10-A",Mathematics,Statistics,"Unit Test 1",2026-07-14,10,20,64,65
+STU1028,"Lakshmi Kapoor","Grade 10-A",Science,Electricity,"Unit Test 1",2026-07-14,12,20,64,65
+STU1028,"Lakshmi Kapoor","Grade 10-A",Science,"Chemical Reactions","Unit Test 1",2026-07-14,11.5,20,64,65
+STU1028,"Lakshmi Kapoor","Grade 10-A",Science,"Life Processes","Unit Test 1",2026-07-14,12.5,20,64,65
+STU1028,"Lakshmi Kapoor","Grade 10-A",English,Grammar,"Unit Test 1",2026-07-14,13.5,20,64,65
+STU1028,"Lakshmi Kapoor","Grade 10-A",English,"Reading Comprehension","Unit Test 1",2026-07-14,11.5,20,64,65
+STU1028,"Lakshmi Kapoor","Grade 10-A","Social Studies",History,"Unit Test 1",2026-07-14,11,20,64,65
+STU1028,"Lakshmi Kapoor","Grade 10-A","Social Studies",Geography,"Unit Test 1",2026-07-14,14,20,64,65
+STU1028,"Lakshmi Kapoor","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,11.5,20,64,65
+STU1028,"Lakshmi Kapoor","Grade 10-A","Computer Science","Data Handling","Unit Test 1",2026-07-14,13,20,64,65
+STU1028,"Lakshmi Kapoor","Grade 10-A",Mathematics,Algebra,"Unit Test 2",2026-08-18,12.5,20,63,71
+STU1028,"Lakshmi Kapoor","Grade 10-A",Mathematics,Geometry,"Unit Test 2",2026-08-18,10.5,20,63,71
+STU1028,"Lakshmi Kapoor","Grade 10-A",Mathematics,Statistics,"Unit Test 2",2026-08-18,10.5,20,63,71
+STU1028,"Lakshmi Kapoor","Grade 10-A",Science,Electricity,"Unit Test 2",2026-08-18,10.5,20,63,71
+STU1028,"Lakshmi Kapoor","Grade 10-A",Science,"Chemical Reactions","Unit Test 2",2026-08-18,11.5,20,63,71
+STU1028,"Lakshmi Kapoor","Grade 10-A",Science,"Life Processes","Unit Test 2",2026-08-18,12,20,63,71
+STU1028,"Lakshmi Kapoor","Grade 10-A",English,Grammar,"Unit Test 2",2026-08-18,13,20,63,71
+STU1028,"Lakshmi Kapoor","Grade 10-A",English,"Reading Comprehension","Unit Test 2",2026-08-18,14.5,20,63,71
+STU1028,"Lakshmi Kapoor","Grade 10-A","Social Studies",History,"Unit Test 2",2026-08-18,13,20,63,71
+STU1028,"Lakshmi Kapoor","Grade 10-A","Social Studies",Geography,"Unit Test 2",2026-08-18,13,20,63,71
+STU1028,"Lakshmi Kapoor","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,12.5,20,63,71
+STU1028,"Lakshmi Kapoor","Grade 10-A","Computer Science","Data Handling","Unit Test 2",2026-08-18,11.5,20,63,71
+STU1028,"Lakshmi Kapoor","Grade 10-A",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,23.5,40,65,70
+STU1028,"Lakshmi Kapoor","Grade 10-A",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,24,40,65,70
+STU1028,"Lakshmi Kapoor","Grade 10-A",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,19,40,65,70
+STU1028,"Lakshmi Kapoor","Grade 10-A",Science,Electricity,"Mid-Term Examination",2026-09-22,22,40,65,70
+STU1028,"Lakshmi Kapoor","Grade 10-A",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,23,40,65,70
+STU1028,"Lakshmi Kapoor","Grade 10-A",Science,"Life Processes","Mid-Term Examination",2026-09-22,22.5,40,65,70
+STU1028,"Lakshmi Kapoor","Grade 10-A",English,Grammar,"Mid-Term Examination",2026-09-22,25.5,40,65,70
+STU1028,"Lakshmi Kapoor","Grade 10-A",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,22,40,65,70
+STU1028,"Lakshmi Kapoor","Grade 10-A","Social Studies",History,"Mid-Term Examination",2026-09-22,27,40,65,70
+STU1028,"Lakshmi Kapoor","Grade 10-A","Social Studies",Geography,"Mid-Term Examination",2026-09-22,25,40,65,70
+STU1028,"Lakshmi Kapoor","Grade 10-A","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,25.5,40,65,70
+STU1028,"Lakshmi Kapoor","Grade 10-A","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,24,40,65,70
+STU1028,"Lakshmi Kapoor","Grade 10-A",Mathematics,Algebra,"Unit Test 3",2026-10-27,12,20,57,63
+STU1028,"Lakshmi Kapoor","Grade 10-A",Mathematics,Geometry,"Unit Test 3",2026-10-27,11.5,20,57,63
+STU1028,"Lakshmi Kapoor","Grade 10-A",Mathematics,Statistics,"Unit Test 3",2026-10-27,9.5,20,57,63
+STU1028,"Lakshmi Kapoor","Grade 10-A",Science,Electricity,"Unit Test 3",2026-10-27,11.5,20,57,63
+STU1028,"Lakshmi Kapoor","Grade 10-A",Science,"Chemical Reactions","Unit Test 3",2026-10-27,12,20,57,63
+STU1028,"Lakshmi Kapoor","Grade 10-A",Science,"Life Processes","Unit Test 3",2026-10-27,12,20,57,63
+STU1028,"Lakshmi Kapoor","Grade 10-A",English,Grammar,"Unit Test 3",2026-10-27,12,20,57,63
+STU1028,"Lakshmi Kapoor","Grade 10-A",English,"Reading Comprehension","Unit Test 3",2026-10-27,12.5,20,57,63
+STU1028,"Lakshmi Kapoor","Grade 10-A","Social Studies",History,"Unit Test 3",2026-10-27,12,20,57,63
+STU1028,"Lakshmi Kapoor","Grade 10-A","Social Studies",Geography,"Unit Test 3",2026-10-27,12.5,20,57,63
+STU1028,"Lakshmi Kapoor","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,11.5,20,57,63
+STU1028,"Lakshmi Kapoor","Grade 10-A","Computer Science","Data Handling","Unit Test 3",2026-10-27,13,20,57,63
+STU1029,"Vivaan Mehta","Grade 10-B",Mathematics,Algebra,"Unit Test 1",2026-07-14,11.5,20,58,66
+STU1029,"Vivaan Mehta","Grade 10-B",Mathematics,Geometry,"Unit Test 1",2026-07-14,13,20,58,66
+STU1029,"Vivaan Mehta","Grade 10-B",Mathematics,Statistics,"Unit Test 1",2026-07-14,9.5,20,58,66
+STU1029,"Vivaan Mehta","Grade 10-B",Science,Electricity,"Unit Test 1",2026-07-14,12,20,58,66
+STU1029,"Vivaan Mehta","Grade 10-B",Science,"Chemical Reactions","Unit Test 1",2026-07-14,11,20,58,66
+STU1029,"Vivaan Mehta","Grade 10-B",Science,"Life Processes","Unit Test 1",2026-07-14,14,20,58,66
+STU1029,"Vivaan Mehta","Grade 10-B",English,Grammar,"Unit Test 1",2026-07-14,13,20,58,66
+STU1029,"Vivaan Mehta","Grade 10-B",English,"Reading Comprehension","Unit Test 1",2026-07-14,14,20,58,66
+STU1029,"Vivaan Mehta","Grade 10-B","Social Studies",History,"Unit Test 1",2026-07-14,12.5,20,58,66
+STU1029,"Vivaan Mehta","Grade 10-B","Social Studies",Geography,"Unit Test 1",2026-07-14,12,20,58,66
+STU1029,"Vivaan Mehta","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,13,20,58,66
+STU1029,"Vivaan Mehta","Grade 10-B","Computer Science","Data Handling","Unit Test 1",2026-07-14,14,20,58,66
+STU1029,"Vivaan Mehta","Grade 10-B",Mathematics,Algebra,"Unit Test 2",2026-08-18,14.5,20,65,64
+STU1029,"Vivaan Mehta","Grade 10-B",Mathematics,Geometry,"Unit Test 2",2026-08-18,10.5,20,65,64
+STU1029,"Vivaan Mehta","Grade 10-B",Mathematics,Statistics,"Unit Test 2",2026-08-18,13,20,65,64
+STU1029,"Vivaan Mehta","Grade 10-B",Science,Electricity,"Unit Test 2",2026-08-18,10.5,20,65,64
+STU1029,"Vivaan Mehta","Grade 10-B",Science,"Chemical Reactions","Unit Test 2",2026-08-18,10.5,20,65,64
+STU1029,"Vivaan Mehta","Grade 10-B",Science,"Life Processes","Unit Test 2",2026-08-18,13.5,20,65,64
+STU1029,"Vivaan Mehta","Grade 10-B",English,Grammar,"Unit Test 2",2026-08-18,12,20,65,64
+STU1029,"Vivaan Mehta","Grade 10-B",English,"Reading Comprehension","Unit Test 2",2026-08-18,12,20,65,64
+STU1029,"Vivaan Mehta","Grade 10-B","Social Studies",History,"Unit Test 2",2026-08-18,13.5,20,65,64
+STU1029,"Vivaan Mehta","Grade 10-B","Social Studies",Geography,"Unit Test 2",2026-08-18,14,20,65,64
+STU1029,"Vivaan Mehta","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,12.5,20,65,64
+STU1029,"Vivaan Mehta","Grade 10-B","Computer Science","Data Handling","Unit Test 2",2026-08-18,10.5,20,65,64
+STU1029,"Vivaan Mehta","Grade 10-B",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,21.5,40,56,66
+STU1029,"Vivaan Mehta","Grade 10-B",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,23,40,56,66
+STU1029,"Vivaan Mehta","Grade 10-B",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,22.5,40,56,66
+STU1029,"Vivaan Mehta","Grade 10-B",Science,Electricity,"Mid-Term Examination",2026-09-22,23.5,40,56,66
+STU1029,"Vivaan Mehta","Grade 10-B",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,26.5,40,56,66
+STU1029,"Vivaan Mehta","Grade 10-B",Science,"Life Processes","Mid-Term Examination",2026-09-22,23.5,40,56,66
+STU1029,"Vivaan Mehta","Grade 10-B",English,Grammar,"Mid-Term Examination",2026-09-22,28,40,56,66
+STU1029,"Vivaan Mehta","Grade 10-B",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,28.5,40,56,66
+STU1029,"Vivaan Mehta","Grade 10-B","Social Studies",History,"Mid-Term Examination",2026-09-22,27,40,56,66
+STU1029,"Vivaan Mehta","Grade 10-B","Social Studies",Geography,"Mid-Term Examination",2026-09-22,24.5,40,56,66
+STU1029,"Vivaan Mehta","Grade 10-B","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,26.5,40,56,66
+STU1029,"Vivaan Mehta","Grade 10-B","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,28.5,40,56,66
+STU1029,"Vivaan Mehta","Grade 10-B",Mathematics,Algebra,"Unit Test 3",2026-10-27,11.5,20,56,70
+STU1029,"Vivaan Mehta","Grade 10-B",Mathematics,Geometry,"Unit Test 3",2026-10-27,11.5,20,56,70
+STU1029,"Vivaan Mehta","Grade 10-B",Mathematics,Statistics,"Unit Test 3",2026-10-27,12.5,20,56,70
+STU1029,"Vivaan Mehta","Grade 10-B",Science,Electricity,"Unit Test 3",2026-10-27,11,20,56,70
+STU1029,"Vivaan Mehta","Grade 10-B",Science,"Chemical Reactions","Unit Test 3",2026-10-27,13,20,56,70
+STU1029,"Vivaan Mehta","Grade 10-B",Science,"Life Processes","Unit Test 3",2026-10-27,11,20,56,70
+STU1029,"Vivaan Mehta","Grade 10-B",English,Grammar,"Unit Test 3",2026-10-27,13.5,20,56,70
+STU1029,"Vivaan Mehta","Grade 10-B",English,"Reading Comprehension","Unit Test 3",2026-10-27,15,20,56,70
+STU1029,"Vivaan Mehta","Grade 10-B","Social Studies",History,"Unit Test 3",2026-10-27,12,20,56,70
+STU1029,"Vivaan Mehta","Grade 10-B","Social Studies",Geography,"Unit Test 3",2026-10-27,13,20,56,70
+STU1029,"Vivaan Mehta","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,11,20,56,70
+STU1029,"Vivaan Mehta","Grade 10-B","Computer Science","Data Handling","Unit Test 3",2026-10-27,11.5,20,56,70
+STU1030,"Anika Malhotra","Grade 10-C",Mathematics,Algebra,"Unit Test 1",2026-07-14,10,20,65,66
+STU1030,"Anika Malhotra","Grade 10-C",Mathematics,Geometry,"Unit Test 1",2026-07-14,11,20,65,66
+STU1030,"Anika Malhotra","Grade 10-C",Mathematics,Statistics,"Unit Test 1",2026-07-14,11,20,65,66
+STU1030,"Anika Malhotra","Grade 10-C",Science,Electricity,"Unit Test 1",2026-07-14,9.5,20,65,66
+STU1030,"Anika Malhotra","Grade 10-C",Science,"Chemical Reactions","Unit Test 1",2026-07-14,10.5,20,65,66
+STU1030,"Anika Malhotra","Grade 10-C",Science,"Life Processes","Unit Test 1",2026-07-14,10.5,20,65,66
+STU1030,"Anika Malhotra","Grade 10-C",English,Grammar,"Unit Test 1",2026-07-14,12.5,20,65,66
+STU1030,"Anika Malhotra","Grade 10-C",English,"Reading Comprehension","Unit Test 1",2026-07-14,11,20,65,66
+STU1030,"Anika Malhotra","Grade 10-C","Social Studies",History,"Unit Test 1",2026-07-14,12,20,65,66
+STU1030,"Anika Malhotra","Grade 10-C","Social Studies",Geography,"Unit Test 1",2026-07-14,12,20,65,66
+STU1030,"Anika Malhotra","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,10.5,20,65,66
+STU1030,"Anika Malhotra","Grade 10-C","Computer Science","Data Handling","Unit Test 1",2026-07-14,12.5,20,65,66
+STU1030,"Anika Malhotra","Grade 10-C",Mathematics,Algebra,"Unit Test 2",2026-08-18,9,20,62,64
+STU1030,"Anika Malhotra","Grade 10-C",Mathematics,Geometry,"Unit Test 2",2026-08-18,9.5,20,62,64
+STU1030,"Anika Malhotra","Grade 10-C",Mathematics,Statistics,"Unit Test 2",2026-08-18,11,20,62,64
+STU1030,"Anika Malhotra","Grade 10-C",Science,Electricity,"Unit Test 2",2026-08-18,11,20,62,64
+STU1030,"Anika Malhotra","Grade 10-C",Science,"Chemical Reactions","Unit Test 2",2026-08-18,10.5,20,62,64
+STU1030,"Anika Malhotra","Grade 10-C",Science,"Life Processes","Unit Test 2",2026-08-18,10.5,20,62,64
+STU1030,"Anika Malhotra","Grade 10-C",English,Grammar,"Unit Test 2",2026-08-18,13.5,20,62,64
+STU1030,"Anika Malhotra","Grade 10-C",English,"Reading Comprehension","Unit Test 2",2026-08-18,12,20,62,64
+STU1030,"Anika Malhotra","Grade 10-C","Social Studies",History,"Unit Test 2",2026-08-18,12.5,20,62,64
+STU1030,"Anika Malhotra","Grade 10-C","Social Studies",Geography,"Unit Test 2",2026-08-18,13,20,62,64
+STU1030,"Anika Malhotra","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,13,20,62,64
+STU1030,"Anika Malhotra","Grade 10-C","Computer Science","Data Handling","Unit Test 2",2026-08-18,11.5,20,62,64
+STU1030,"Anika Malhotra","Grade 10-C",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,21.5,40,56,61
+STU1030,"Anika Malhotra","Grade 10-C",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,22,40,56,61
+STU1030,"Anika Malhotra","Grade 10-C",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,20.5,40,56,61
+STU1030,"Anika Malhotra","Grade 10-C",Science,Electricity,"Mid-Term Examination",2026-09-22,22,40,56,61
+STU1030,"Anika Malhotra","Grade 10-C",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,22,40,56,61
+STU1030,"Anika Malhotra","Grade 10-C",Science,"Life Processes","Mid-Term Examination",2026-09-22,22.5,40,56,61
+STU1030,"Anika Malhotra","Grade 10-C",English,Grammar,"Mid-Term Examination",2026-09-22,26,40,56,61
+STU1030,"Anika Malhotra","Grade 10-C",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,24.5,40,56,61
+STU1030,"Anika Malhotra","Grade 10-C","Social Studies",History,"Mid-Term Examination",2026-09-22,21.5,40,56,61
+STU1030,"Anika Malhotra","Grade 10-C","Social Studies",Geography,"Mid-Term Examination",2026-09-22,24.5,40,56,61
+STU1030,"Anika Malhotra","Grade 10-C","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,23.5,40,56,61
+STU1030,"Anika Malhotra","Grade 10-C","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,23,40,56,61
+STU1030,"Anika Malhotra","Grade 10-C",Mathematics,Algebra,"Unit Test 3",2026-10-27,11.5,20,61,69
+STU1030,"Anika Malhotra","Grade 10-C",Mathematics,Geometry,"Unit Test 3",2026-10-27,11,20,61,69
+STU1030,"Anika Malhotra","Grade 10-C",Mathematics,Statistics,"Unit Test 3",2026-10-27,10.5,20,61,69
+STU1030,"Anika Malhotra","Grade 10-C",Science,Electricity,"Unit Test 3",2026-10-27,9,20,61,69
+STU1030,"Anika Malhotra","Grade 10-C",Science,"Chemical Reactions","Unit Test 3",2026-10-27,11,20,61,69
+STU1030,"Anika Malhotra","Grade 10-C",Science,"Life Processes","Unit Test 3",2026-10-27,11.5,20,61,69
+STU1030,"Anika Malhotra","Grade 10-C",English,Grammar,"Unit Test 3",2026-10-27,12.5,20,61,69
+STU1030,"Anika Malhotra","Grade 10-C",English,"Reading Comprehension","Unit Test 3",2026-10-27,13,20,61,69
+STU1030,"Anika Malhotra","Grade 10-C","Social Studies",History,"Unit Test 3",2026-10-27,11.5,20,61,69
+STU1030,"Anika Malhotra","Grade 10-C","Social Studies",Geography,"Unit Test 3",2026-10-27,12,20,61,69
+STU1030,"Anika Malhotra","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,11.5,20,61,69
+STU1030,"Anika Malhotra","Grade 10-C","Computer Science","Data Handling","Unit Test 3",2026-10-27,12,20,61,69
+STU1031,"Yash Jain","Grade 10-A",Mathematics,Algebra,"Unit Test 1",2026-07-14,13,20,,92
+STU1031,"Yash Jain","Grade 10-A",Mathematics,Geometry,"Unit Test 1",2026-07-14,15.5,20,,92
+STU1031,"Yash Jain","Grade 10-A",Mathematics,Statistics,"Unit Test 1",2026-07-14,13,20,,92
+STU1031,"Yash Jain","Grade 10-A",Science,Electricity,"Unit Test 1",2026-07-14,11.5,20,,92
+STU1031,"Yash Jain","Grade 10-A",Science,"Chemical Reactions","Unit Test 1",2026-07-14,13,20,,92
+STU1031,"Yash Jain","Grade 10-A",Science,"Life Processes","Unit Test 1",2026-07-14,13.5,20,,92
+STU1031,"Yash Jain","Grade 10-A",English,Grammar,"Unit Test 1",2026-07-14,16,20,,92
+STU1031,"Yash Jain","Grade 10-A",English,"Reading Comprehension","Unit Test 1",2026-07-14,16.5,20,,92
+STU1031,"Yash Jain","Grade 10-A","Social Studies",History,"Unit Test 1",2026-07-14,13.5,20,,92
+STU1031,"Yash Jain","Grade 10-A","Social Studies",Geography,"Unit Test 1",2026-07-14,13.5,20,,92
+STU1031,"Yash Jain","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,12,20,,92
+STU1031,"Yash Jain","Grade 10-A","Computer Science","Data Handling","Unit Test 1",2026-07-14,14,20,,92
+STU1031,"Yash Jain","Grade 10-A",Mathematics,Algebra,"Unit Test 2",2026-08-18,12.5,20,,75
+STU1031,"Yash Jain","Grade 10-A",Mathematics,Geometry,"Unit Test 2",2026-08-18,14,20,,75
+STU1031,"Yash Jain","Grade 10-A",Mathematics,Statistics,"Unit Test 2",2026-08-18,13.5,20,,75
+STU1031,"Yash Jain","Grade 10-A",Science,Electricity,"Unit Test 2",2026-08-18,13,20,,75
+STU1031,"Yash Jain","Grade 10-A",Science,"Chemical Reactions","Unit Test 2",2026-08-18,15.5,20,,75
+STU1031,"Yash Jain","Grade 10-A",Science,"Life Processes","Unit Test 2",2026-08-18,12,20,,75
+STU1031,"Yash Jain","Grade 10-A",English,Grammar,"Unit Test 2",2026-08-18,13.5,20,,75
+STU1031,"Yash Jain","Grade 10-A",English,"Reading Comprehension","Unit Test 2",2026-08-18,15,20,,75
+STU1031,"Yash Jain","Grade 10-A","Social Studies",History,"Unit Test 2",2026-08-18,15,20,,75
+STU1031,"Yash Jain","Grade 10-A","Social Studies",Geography,"Unit Test 2",2026-08-18,15,20,,75
+STU1031,"Yash Jain","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,13.5,20,,75
+STU1031,"Yash Jain","Grade 10-A","Computer Science","Data Handling","Unit Test 2",2026-08-18,14,20,,75
+STU1031,"Yash Jain","Grade 10-A",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,28,40,,87
+STU1031,"Yash Jain","Grade 10-A",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,24,40,,87
+STU1031,"Yash Jain","Grade 10-A",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,22.5,40,,87
+STU1031,"Yash Jain","Grade 10-A",Science,Electricity,"Mid-Term Examination",2026-09-22,24,40,,87
+STU1031,"Yash Jain","Grade 10-A",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,28,40,,87
+STU1031,"Yash Jain","Grade 10-A",Science,"Life Processes","Mid-Term Examination",2026-09-22,26.5,40,,87
+STU1031,"Yash Jain","Grade 10-A",English,Grammar,"Mid-Term Examination",2026-09-22,33,40,,87
+STU1031,"Yash Jain","Grade 10-A",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,32.5,40,,87
+STU1031,"Yash Jain","Grade 10-A","Social Studies",History,"Mid-Term Examination",2026-09-22,25.5,40,,87
+STU1031,"Yash Jain","Grade 10-A","Social Studies",Geography,"Mid-Term Examination",2026-09-22,28,40,,87
+STU1031,"Yash Jain","Grade 10-A","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,28.5,40,,87
+STU1031,"Yash Jain","Grade 10-A","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,30.5,40,,87
+STU1031,"Yash Jain","Grade 10-A",Mathematics,Algebra,"Unit Test 3",2026-10-27,15.5,20,,84
+STU1031,"Yash Jain","Grade 10-A",Mathematics,Geometry,"Unit Test 3",2026-10-27,13.5,20,,84
+STU1031,"Yash Jain","Grade 10-A",Mathematics,Statistics,"Unit Test 3",2026-10-27,11.5,20,,84
+STU1031,"Yash Jain","Grade 10-A",Science,Electricity,"Unit Test 3",2026-10-27,13.5,20,,84
+STU1031,"Yash Jain","Grade 10-A",Science,"Chemical Reactions","Unit Test 3",2026-10-27,14.5,20,,84
+STU1031,"Yash Jain","Grade 10-A",Science,"Life Processes","Unit Test 3",2026-10-27,13.5,20,,84
+STU1031,"Yash Jain","Grade 10-A",English,Grammar,"Unit Test 3",2026-10-27,14,20,,84
+STU1031,"Yash Jain","Grade 10-A",English,"Reading Comprehension","Unit Test 3",2026-10-27,15,20,,84
+STU1031,"Yash Jain","Grade 10-A","Social Studies",History,"Unit Test 3",2026-10-27,14.5,20,,84
+STU1031,"Yash Jain","Grade 10-A","Social Studies",Geography,"Unit Test 3",2026-10-27,16.5,20,,84
+STU1031,"Yash Jain","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,15,20,,84
+STU1031,"Yash Jain","Grade 10-A","Computer Science","Data Handling","Unit Test 3",2026-10-27,14,20,,84
+STU1032,"Priya Iyer","Grade 10-B",Mathematics,Algebra,"Unit Test 1",2026-07-14,13.5,20,82,84
+STU1032,"Priya Iyer","Grade 10-B",Mathematics,Geometry,"Unit Test 1",2026-07-14,13,20,82,84
+STU1032,"Priya Iyer","Grade 10-B",Mathematics,Statistics,"Unit Test 1",2026-07-14,10.5,20,82,84
+STU1032,"Priya Iyer","Grade 10-B",Science,Electricity,"Unit Test 1",2026-07-14,12,20,82,84
+STU1032,"Priya Iyer","Grade 10-B",Science,"Chemical Reactions","Unit Test 1",2026-07-14,13.5,20,82,84
+STU1032,"Priya Iyer","Grade 10-B",Science,"Life Processes","Unit Test 1",2026-07-14,12.5,20,82,84
+STU1032,"Priya Iyer","Grade 10-B",English,Grammar,"Unit Test 1",2026-07-14,15,20,82,84
+STU1032,"Priya Iyer","Grade 10-B",English,"Reading Comprehension","Unit Test 1",2026-07-14,14.5,20,82,84
+STU1032,"Priya Iyer","Grade 10-B","Social Studies",History,"Unit Test 1",2026-07-14,16,20,82,84
+STU1032,"Priya Iyer","Grade 10-B","Social Studies",Geography,"Unit Test 1",2026-07-14,14,20,82,84
+STU1032,"Priya Iyer","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,14,20,82,84
+STU1032,"Priya Iyer","Grade 10-B","Computer Science","Data Handling","Unit Test 1",2026-07-14,14,20,82,84
+STU1032,"Priya Iyer","Grade 10-B",Mathematics,Algebra,"Unit Test 2",2026-08-18,13.5,20,83,79
+STU1032,"Priya Iyer","Grade 10-B",Mathematics,Geometry,"Unit Test 2",2026-08-18,13.5,20,83,79
+STU1032,"Priya Iyer","Grade 10-B",Mathematics,Statistics,"Unit Test 2",2026-08-18,13.5,20,83,79
+STU1032,"Priya Iyer","Grade 10-B",Science,Electricity,"Unit Test 2",2026-08-18,14,20,83,79
+STU1032,"Priya Iyer","Grade 10-B",Science,"Chemical Reactions","Unit Test 2",2026-08-18,12.5,20,83,79
+STU1032,"Priya Iyer","Grade 10-B",Science,"Life Processes","Unit Test 2",2026-08-18,13,20,83,79
+STU1032,"Priya Iyer","Grade 10-B",English,Grammar,"Unit Test 2",2026-08-18,15.5,20,83,79
+STU1032,"Priya Iyer","Grade 10-B",English,"Reading Comprehension","Unit Test 2",2026-08-18,14.5,20,83,79
+STU1032,"Priya Iyer","Grade 10-B","Social Studies",History,"Unit Test 2",2026-08-18,15.5,20,83,79
+STU1032,"Priya Iyer","Grade 10-B","Social Studies",Geography,"Unit Test 2",2026-08-18,14,20,83,79
+STU1032,"Priya Iyer","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,14,20,83,79
+STU1032,"Priya Iyer","Grade 10-B","Computer Science","Data Handling","Unit Test 2",2026-08-18,12.5,20,83,79
+STU1032,"Priya Iyer","Grade 10-B",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,26,40,84,
+STU1032,"Priya Iyer","Grade 10-B",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,28,40,84,
+STU1032,"Priya Iyer","Grade 10-B",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,26.5,40,84,
+STU1032,"Priya Iyer","Grade 10-B",Science,Electricity,"Mid-Term Examination",2026-09-22,23,40,84,
+STU1032,"Priya Iyer","Grade 10-B",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,25.5,40,84,
+STU1032,"Priya Iyer","Grade 10-B",Science,"Life Processes","Mid-Term Examination",2026-09-22,29,40,84,
+STU1032,"Priya Iyer","Grade 10-B",English,Grammar,"Mid-Term Examination",2026-09-22,29,40,84,
+STU1032,"Priya Iyer","Grade 10-B",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,27,40,84,
+STU1032,"Priya Iyer","Grade 10-B","Social Studies",History,"Mid-Term Examination",2026-09-22,33,40,84,
+STU1032,"Priya Iyer","Grade 10-B","Social Studies",Geography,"Mid-Term Examination",2026-09-22,32.5,40,84,
+STU1032,"Priya Iyer","Grade 10-B","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,30,40,84,
+STU1032,"Priya Iyer","Grade 10-B","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,28.5,40,84,
+STU1032,"Priya Iyer","Grade 10-B",Mathematics,Algebra,"Unit Test 3",2026-10-27,11.5,20,88,
+STU1032,"Priya Iyer","Grade 10-B",Mathematics,Geometry,"Unit Test 3",2026-10-27,13.5,20,88,
+STU1032,"Priya Iyer","Grade 10-B",Mathematics,Statistics,"Unit Test 3",2026-10-27,13.5,20,88,
+STU1032,"Priya Iyer","Grade 10-B",Science,Electricity,"Unit Test 3",2026-10-27,12.5,20,88,
+STU1032,"Priya Iyer","Grade 10-B",Science,"Chemical Reactions","Unit Test 3",2026-10-27,14.5,20,88,
+STU1032,"Priya Iyer","Grade 10-B",Science,"Life Processes","Unit Test 3",2026-10-27,13.5,20,88,
+STU1032,"Priya Iyer","Grade 10-B",English,Grammar,"Unit Test 3",2026-10-27,13.5,20,88,
+STU1032,"Priya Iyer","Grade 10-B",English,"Reading Comprehension","Unit Test 3",2026-10-27,14,20,88,
+STU1032,"Priya Iyer","Grade 10-B","Social Studies",History,"Unit Test 3",2026-10-27,15,20,88,
+STU1032,"Priya Iyer","Grade 10-B","Social Studies",Geography,"Unit Test 3",2026-10-27,14.5,20,88,
+STU1032,"Priya Iyer","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,14.5,20,88,
+STU1032,"Priya Iyer","Grade 10-B","Computer Science","Data Handling","Unit Test 3",2026-10-27,14.5,20,88,
+STU1033,"Rahul Das","Grade 10-C",Mathematics,Algebra,"Unit Test 1",2026-07-14,15,20,77,80
+STU1033,"Rahul Das","Grade 10-C",Mathematics,Geometry,"Unit Test 1",2026-07-14,16,20,77,80
+STU1033,"Rahul Das","Grade 10-C",Mathematics,Statistics,"Unit Test 1",2026-07-14,15,20,77,80
+STU1033,"Rahul Das","Grade 10-C",Science,Electricity,"Unit Test 1",2026-07-14,14.5,20,77,80
+STU1033,"Rahul Das","Grade 10-C",Science,"Chemical Reactions","Unit Test 1",2026-07-14,16,20,77,80
+STU1033,"Rahul Das","Grade 10-C",Science,"Life Processes","Unit Test 1",2026-07-14,16,20,77,80
+STU1033,"Rahul Das","Grade 10-C",English,Grammar,"Unit Test 1",2026-07-14,17.5,20,77,80
+STU1033,"Rahul Das","Grade 10-C",English,"Reading Comprehension","Unit Test 1",2026-07-14,16.5,20,77,80
+STU1033,"Rahul Das","Grade 10-C","Social Studies",History,"Unit Test 1",2026-07-14,16.5,20,77,80
+STU1033,"Rahul Das","Grade 10-C","Social Studies",Geography,"Unit Test 1",2026-07-14,17.5,20,77,80
+STU1033,"Rahul Das","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,16.5,20,77,80
+STU1033,"Rahul Das","Grade 10-C","Computer Science","Data Handling","Unit Test 1",2026-07-14,15.5,20,77,80
+STU1033,"Rahul Das","Grade 10-C",Mathematics,Algebra,"Unit Test 2",2026-08-18,10,20,77,84
+STU1033,"Rahul Das","Grade 10-C",Mathematics,Geometry,"Unit Test 2",2026-08-18,9.5,20,77,84
+STU1033,"Rahul Das","Grade 10-C",Mathematics,Statistics,"Unit Test 2",2026-08-18,9,20,77,84
+STU1033,"Rahul Das","Grade 10-C",Science,Electricity,"Unit Test 2",2026-08-18,9.5,20,77,84
+STU1033,"Rahul Das","Grade 10-C",Science,"Chemical Reactions","Unit Test 2",2026-08-18,9.5,20,77,84
+STU1033,"Rahul Das","Grade 10-C",Science,"Life Processes","Unit Test 2",2026-08-18,9,20,77,84
+STU1033,"Rahul Das","Grade 10-C",English,Grammar,"Unit Test 2",2026-08-18,11.5,20,77,84
+STU1033,"Rahul Das","Grade 10-C",English,"Reading Comprehension","Unit Test 2",2026-08-18,11.5,20,77,84
+STU1033,"Rahul Das","Grade 10-C","Social Studies",History,"Unit Test 2",2026-08-18,10,20,77,84
+STU1033,"Rahul Das","Grade 10-C","Social Studies",Geography,"Unit Test 2",2026-08-18,10.5,20,77,84
+STU1033,"Rahul Das","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,9.5,20,77,84
+STU1033,"Rahul Das","Grade 10-C","Computer Science","Data Handling","Unit Test 2",2026-08-18,10.5,20,77,84
+STU1033,"Rahul Das","Grade 10-C",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,29,40,77,83
+STU1033,"Rahul Das","Grade 10-C",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,31,40,77,83
+STU1033,"Rahul Das","Grade 10-C",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,29,40,77,83
+STU1033,"Rahul Das","Grade 10-C",Science,Electricity,"Mid-Term Examination",2026-09-22,28,40,77,83
+STU1033,"Rahul Das","Grade 10-C",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,31.5,40,77,83
+STU1033,"Rahul Das","Grade 10-C",Science,"Life Processes","Mid-Term Examination",2026-09-22,31.5,40,77,83
+STU1033,"Rahul Das","Grade 10-C",English,Grammar,"Mid-Term Examination",2026-09-22,31.5,40,77,83
+STU1033,"Rahul Das","Grade 10-C",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,33,40,77,83
+STU1033,"Rahul Das","Grade 10-C","Social Studies",History,"Mid-Term Examination",2026-09-22,34,40,77,83
+STU1033,"Rahul Das","Grade 10-C","Social Studies",Geography,"Mid-Term Examination",2026-09-22,32.5,40,77,83
+STU1033,"Rahul Das","Grade 10-C","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,30,40,77,83
+STU1033,"Rahul Das","Grade 10-C","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,33,40,77,83
+STU1033,"Rahul Das","Grade 10-C",Mathematics,Algebra,"Unit Test 3",2026-10-27,8.5,20,79,84
+STU1033,"Rahul Das","Grade 10-C",Mathematics,Geometry,"Unit Test 3",2026-10-27,8.5,20,79,84
+STU1033,"Rahul Das","Grade 10-C",Mathematics,Statistics,"Unit Test 3",2026-10-27,8,20,79,84
+STU1033,"Rahul Das","Grade 10-C",Science,Electricity,"Unit Test 3",2026-10-27,8,20,79,84
+STU1033,"Rahul Das","Grade 10-C",Science,"Chemical Reactions","Unit Test 3",2026-10-27,9.5,20,79,84
+STU1033,"Rahul Das","Grade 10-C",Science,"Life Processes","Unit Test 3",2026-10-27,9.5,20,79,84
+STU1033,"Rahul Das","Grade 10-C",English,Grammar,"Unit Test 3",2026-10-27,10.5,20,79,84
+STU1033,"Rahul Das","Grade 10-C",English,"Reading Comprehension","Unit Test 3",2026-10-27,10,20,79,84
+STU1033,"Rahul Das","Grade 10-C","Social Studies",History,"Unit Test 3",2026-10-27,9.5,20,79,84
+STU1033,"Rahul Das","Grade 10-C","Social Studies",Geography,"Unit Test 3",2026-10-27,9,20,79,84
+STU1033,"Rahul Das","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,9,20,79,84
+STU1033,"Rahul Das","Grade 10-C","Computer Science","Data Handling","Unit Test 3",2026-10-27,9.5,20,79,84
+STU1034,"Mira Chopra","Grade 10-A",Mathematics,Algebra,"Unit Test 1",2026-07-14,18,20,84,86
+STU1034,"Mira Chopra","Grade 10-A",Mathematics,Geometry,"Unit Test 1",2026-07-14,16.5,20,84,86
+STU1034,"Mira Chopra","Grade 10-A",Mathematics,Statistics,"Unit Test 1",2026-07-14,16.5,20,84,86
+STU1034,"Mira Chopra","Grade 10-A",Science,Electricity,"Unit Test 1",2026-07-14,16,20,84,86
+STU1034,"Mira Chopra","Grade 10-A",Science,"Chemical Reactions","Unit Test 1",2026-07-14,17.5,20,84,86
+STU1034,"Mira Chopra","Grade 10-A",Science,"Life Processes","Unit Test 1",2026-07-14,17.5,20,84,86
+STU1034,"Mira Chopra","Grade 10-A",English,Grammar,"Unit Test 1",2026-07-14,19.5,20,84,86
+STU1034,"Mira Chopra","Grade 10-A",English,"Reading Comprehension","Unit Test 1",2026-07-14,18.5,20,84,86
+STU1034,"Mira Chopra","Grade 10-A","Social Studies",History,"Unit Test 1",2026-07-14,18,20,84,86
+STU1034,"Mira Chopra","Grade 10-A","Social Studies",Geography,"Unit Test 1",2026-07-14,18.5,20,84,86
+STU1034,"Mira Chopra","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,17,20,84,86
+STU1034,"Mira Chopra","Grade 10-A","Computer Science","Data Handling","Unit Test 1",2026-07-14,18,20,84,86
+STU1034,"Mira Chopra","Grade 10-A",Mathematics,Algebra,"Unit Test 2",2026-08-18,10.5,20,77,85
+STU1034,"Mira Chopra","Grade 10-A",Mathematics,Geometry,"Unit Test 2",2026-08-18,11.5,20,77,85
+STU1034,"Mira Chopra","Grade 10-A",Mathematics,Statistics,"Unit Test 2",2026-08-18,10,20,77,85
+STU1034,"Mira Chopra","Grade 10-A",Science,Electricity,"Unit Test 2",2026-08-18,9,20,77,85
+STU1034,"Mira Chopra","Grade 10-A",Science,"Chemical Reactions","Unit Test 2",2026-08-18,11.5,20,77,85
+STU1034,"Mira Chopra","Grade 10-A",Science,"Life Processes","Unit Test 2",2026-08-18,11.5,20,77,85
+STU1034,"Mira Chopra","Grade 10-A",English,Grammar,"Unit Test 2",2026-08-18,13,20,77,85
+STU1034,"Mira Chopra","Grade 10-A",English,"Reading Comprehension","Unit Test 2",2026-08-18,12,20,77,85
+STU1034,"Mira Chopra","Grade 10-A","Social Studies",History,"Unit Test 2",2026-08-18,11.5,20,77,85
+STU1034,"Mira Chopra","Grade 10-A","Social Studies",Geography,"Unit Test 2",2026-08-18,12.5,20,77,85
+STU1034,"Mira Chopra","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,10.5,20,77,85
+STU1034,"Mira Chopra","Grade 10-A","Computer Science","Data Handling","Unit Test 2",2026-08-18,12,20,77,85
+STU1034,"Mira Chopra","Grade 10-A",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,33,40,79,85
+STU1034,"Mira Chopra","Grade 10-A",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,32,40,79,85
+STU1034,"Mira Chopra","Grade 10-A",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,31.5,40,79,85
+STU1034,"Mira Chopra","Grade 10-A",Science,Electricity,"Mid-Term Examination",2026-09-22,33,40,79,85
+STU1034,"Mira Chopra","Grade 10-A",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,33,40,79,85
+STU1034,"Mira Chopra","Grade 10-A",Science,"Life Processes","Mid-Term Examination",2026-09-22,33.5,40,79,85
+STU1034,"Mira Chopra","Grade 10-A",English,Grammar,"Mid-Term Examination",2026-09-22,37.5,40,79,85
+STU1034,"Mira Chopra","Grade 10-A",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,36.5,40,79,85
+STU1034,"Mira Chopra","Grade 10-A","Social Studies",History,"Mid-Term Examination",2026-09-22,35.5,40,79,85
+STU1034,"Mira Chopra","Grade 10-A","Social Studies",Geography,"Mid-Term Examination",2026-09-22,36.5,40,79,85
+STU1034,"Mira Chopra","Grade 10-A","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,33,40,79,85
+STU1034,"Mira Chopra","Grade 10-A","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,35,40,79,85
+STU1034,"Mira Chopra","Grade 10-A",Mathematics,Algebra,"Unit Test 3",2026-10-27,9,20,77,77
+STU1034,"Mira Chopra","Grade 10-A",Mathematics,Geometry,"Unit Test 3",2026-10-27,10,20,77,77
+STU1034,"Mira Chopra","Grade 10-A",Mathematics,Statistics,"Unit Test 3",2026-10-27,9,20,77,77
+STU1034,"Mira Chopra","Grade 10-A",Science,Electricity,"Unit Test 3",2026-10-27,8,20,77,77
+STU1034,"Mira Chopra","Grade 10-A",Science,"Chemical Reactions","Unit Test 3",2026-10-27,10.5,20,77,77
+STU1034,"Mira Chopra","Grade 10-A",Science,"Life Processes","Unit Test 3",2026-10-27,10.5,20,77,77
+STU1034,"Mira Chopra","Grade 10-A",English,Grammar,"Unit Test 3",2026-10-27,11,20,77,77
+STU1034,"Mira Chopra","Grade 10-A",English,"Reading Comprehension","Unit Test 3",2026-10-27,11,20,77,77
+STU1034,"Mira Chopra","Grade 10-A","Social Studies",History,"Unit Test 3",2026-10-27,10,20,77,77
+STU1034,"Mira Chopra","Grade 10-A","Social Studies",Geography,"Unit Test 3",2026-10-27,12,20,77,77
+STU1034,"Mira Chopra","Grade 10-A","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,10.5,20,77,77
+STU1034,"Mira Chopra","Grade 10-A","Computer Science","Data Handling","Unit Test 3",2026-10-27,10,20,77,77
+STU1035,"Omkar Shetty","Grade 10-B",Mathematics,Algebra,"Unit Test 1",2026-07-14,14.5,20,89,90
+STU1035,"Omkar Shetty","Grade 10-B",Mathematics,Geometry,"Unit Test 1",2026-07-14,15,20,89,90
+STU1035,"Omkar Shetty","Grade 10-B",Mathematics,Statistics,"Unit Test 1",2026-07-14,14,20,89,90
+STU1035,"Omkar Shetty","Grade 10-B",Science,Electricity,"Unit Test 1",2026-07-14,14.5,20,89,90
+STU1035,"Omkar Shetty","Grade 10-B",Science,"Chemical Reactions","Unit Test 1",2026-07-14,15,20,89,90
+STU1035,"Omkar Shetty","Grade 10-B",Science,"Life Processes","Unit Test 1",2026-07-14,16,20,89,90
+STU1035,"Omkar Shetty","Grade 10-B",English,Grammar,"Unit Test 1",2026-07-14,17,20,89,90
+STU1035,"Omkar Shetty","Grade 10-B",English,"Reading Comprehension","Unit Test 1",2026-07-14,15,20,89,90
+STU1035,"Omkar Shetty","Grade 10-B","Social Studies",History,"Unit Test 1",2026-07-14,16.5,20,89,90
+STU1035,"Omkar Shetty","Grade 10-B","Social Studies",Geography,"Unit Test 1",2026-07-14,17,20,89,90
+STU1035,"Omkar Shetty","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,15.5,20,89,90
+STU1035,"Omkar Shetty","Grade 10-B","Computer Science","Data Handling","Unit Test 1",2026-07-14,16,20,89,90
+STU1035,"Omkar Shetty","Grade 10-B",Mathematics,Algebra,"Unit Test 2",2026-08-18,13.5,20,91,79
+STU1035,"Omkar Shetty","Grade 10-B",Mathematics,Geometry,"Unit Test 2",2026-08-18,16,20,91,79
+STU1035,"Omkar Shetty","Grade 10-B",Mathematics,Statistics,"Unit Test 2",2026-08-18,16,20,91,79
+STU1035,"Omkar Shetty","Grade 10-B",Science,Electricity,"Unit Test 2",2026-08-18,13.5,20,91,79
+STU1035,"Omkar Shetty","Grade 10-B",Science,"Chemical Reactions","Unit Test 2",2026-08-18,15.5,20,91,79
+STU1035,"Omkar Shetty","Grade 10-B",Science,"Life Processes","Unit Test 2",2026-08-18,16,20,91,79
+STU1035,"Omkar Shetty","Grade 10-B",English,Grammar,"Unit Test 2",2026-08-18,15,20,91,79
+STU1035,"Omkar Shetty","Grade 10-B",English,"Reading Comprehension","Unit Test 2",2026-08-18,16.5,20,91,79
+STU1035,"Omkar Shetty","Grade 10-B","Social Studies",History,"Unit Test 2",2026-08-18,17,20,91,79
+STU1035,"Omkar Shetty","Grade 10-B","Social Studies",Geography,"Unit Test 2",2026-08-18,15.5,20,91,79
+STU1035,"Omkar Shetty","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,14,20,91,79
+STU1035,"Omkar Shetty","Grade 10-B","Computer Science","Data Handling","Unit Test 2",2026-08-18,15.5,20,91,79
+STU1035,"Omkar Shetty","Grade 10-B",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,28.5,40,83,84
+STU1035,"Omkar Shetty","Grade 10-B",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,27,40,83,84
+STU1035,"Omkar Shetty","Grade 10-B",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,29.5,40,83,84
+STU1035,"Omkar Shetty","Grade 10-B",Science,Electricity,"Mid-Term Examination",2026-09-22,5,40,83,84
+STU1035,"Omkar Shetty","Grade 10-B",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,6,40,83,84
+STU1035,"Omkar Shetty","Grade 10-B",Science,"Life Processes","Mid-Term Examination",2026-09-22,4,40,83,84
+STU1035,"Omkar Shetty","Grade 10-B",English,Grammar,"Mid-Term Examination",2026-09-22,34,40,83,84
+STU1035,"Omkar Shetty","Grade 10-B",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,31.5,40,83,84
+STU1035,"Omkar Shetty","Grade 10-B","Social Studies",History,"Mid-Term Examination",2026-09-22,34,40,83,84
+STU1035,"Omkar Shetty","Grade 10-B","Social Studies",Geography,"Mid-Term Examination",2026-09-22,34.5,40,83,84
+STU1035,"Omkar Shetty","Grade 10-B","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,29.5,40,83,84
+STU1035,"Omkar Shetty","Grade 10-B","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,30.5,40,83,84
+STU1035,"Omkar Shetty","Grade 10-B",Mathematics,Algebra,"Unit Test 3",2026-10-27,14,20,91,91
+STU1035,"Omkar Shetty","Grade 10-B",Mathematics,Geometry,"Unit Test 3",2026-10-27,14,20,91,91
+STU1035,"Omkar Shetty","Grade 10-B",Mathematics,Statistics,"Unit Test 3",2026-10-27,14,20,91,91
+STU1035,"Omkar Shetty","Grade 10-B",Science,Electricity,"Unit Test 3",2026-10-27,14,20,91,91
+STU1035,"Omkar Shetty","Grade 10-B",Science,"Chemical Reactions","Unit Test 3",2026-10-27,14.5,20,91,91
+STU1035,"Omkar Shetty","Grade 10-B",Science,"Life Processes","Unit Test 3",2026-10-27,15.5,20,91,91
+STU1035,"Omkar Shetty","Grade 10-B",English,Grammar,"Unit Test 3",2026-10-27,17.5,20,91,91
+STU1035,"Omkar Shetty","Grade 10-B",English,"Reading Comprehension","Unit Test 3",2026-10-27,15,20,91,91
+STU1035,"Omkar Shetty","Grade 10-B","Social Studies",History,"Unit Test 3",2026-10-27,16,20,91,91
+STU1035,"Omkar Shetty","Grade 10-B","Social Studies",Geography,"Unit Test 3",2026-10-27,17,20,91,91
+STU1035,"Omkar Shetty","Grade 10-B","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,15,20,91,91
+STU1035,"Omkar Shetty","Grade 10-B","Computer Science","Data Handling","Unit Test 3",2026-10-27,15.5,20,91,91
+STU1036,"Fatima Bhat","Grade 10-C",Mathematics,Algebra,"Unit Test 1",2026-07-14,8.5,20,86,86
+STU1036,"Fatima Bhat","Grade 10-C",Mathematics,Geometry,"Unit Test 1",2026-07-14,8,20,86,86
+STU1036,"Fatima Bhat","Grade 10-C",Mathematics,Statistics,"Unit Test 1",2026-07-14,9.5,20,86,86
+STU1036,"Fatima Bhat","Grade 10-C",Science,Electricity,"Unit Test 1",2026-07-14,10,20,86,86
+STU1036,"Fatima Bhat","Grade 10-C",Science,"Chemical Reactions","Unit Test 1",2026-07-14,10.5,20,86,86
+STU1036,"Fatima Bhat","Grade 10-C",Science,"Life Processes","Unit Test 1",2026-07-14,11,20,86,86
+STU1036,"Fatima Bhat","Grade 10-C",English,Grammar,"Unit Test 1",2026-07-14,12.5,20,86,86
+STU1036,"Fatima Bhat","Grade 10-C",English,"Reading Comprehension","Unit Test 1",2026-07-14,10,20,86,86
+STU1036,"Fatima Bhat","Grade 10-C","Social Studies",History,"Unit Test 1",2026-07-14,12.5,20,86,86
+STU1036,"Fatima Bhat","Grade 10-C","Social Studies",Geography,"Unit Test 1",2026-07-14,12,20,86,86
+STU1036,"Fatima Bhat","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 1",2026-07-14,10.5,20,86,86
+STU1036,"Fatima Bhat","Grade 10-C","Computer Science","Data Handling","Unit Test 1",2026-07-14,11,20,86,86
+STU1036,"Fatima Bhat","Grade 10-C",Mathematics,Algebra,"Unit Test 2",2026-08-18,19,20,89,79
+STU1036,"Fatima Bhat","Grade 10-C",Mathematics,Geometry,"Unit Test 2",2026-08-18,19,20,89,79
+STU1036,"Fatima Bhat","Grade 10-C",Mathematics,Statistics,"Unit Test 2",2026-08-18,19,20,89,79
+STU1036,"Fatima Bhat","Grade 10-C",Science,Electricity,"Unit Test 2",2026-08-18,7.5,20,89,79
+STU1036,"Fatima Bhat","Grade 10-C",Science,"Chemical Reactions","Unit Test 2",2026-08-18,11,20,89,79
+STU1036,"Fatima Bhat","Grade 10-C",Science,"Life Processes","Unit Test 2",2026-08-18,12.5,20,89,79
+STU1036,"Fatima Bhat","Grade 10-C",English,Grammar,"Unit Test 2",2026-08-18,13,20,89,79
+STU1036,"Fatima Bhat","Grade 10-C",English,"Reading Comprehension","Unit Test 2",2026-08-18,11,20,89,79
+STU1036,"Fatima Bhat","Grade 10-C","Social Studies",History,"Unit Test 2",2026-08-18,12.5,20,89,79
+STU1036,"Fatima Bhat","Grade 10-C","Social Studies",Geography,"Unit Test 2",2026-08-18,12.5,20,89,79
+STU1036,"Fatima Bhat","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 2",2026-08-18,12,20,89,79
+STU1036,"Fatima Bhat","Grade 10-C","Computer Science","Data Handling","Unit Test 2",2026-08-18,12.5,20,89,79
+STU1036,"Fatima Bhat","Grade 10-C",Mathematics,Algebra,"Mid-Term Examination",2026-09-22,20,40,94,74
+STU1036,"Fatima Bhat","Grade 10-C",Mathematics,Geometry,"Mid-Term Examination",2026-09-22,21,40,94,74
+STU1036,"Fatima Bhat","Grade 10-C",Mathematics,Statistics,"Mid-Term Examination",2026-09-22,21.5,40,94,74
+STU1036,"Fatima Bhat","Grade 10-C",Science,Electricity,"Mid-Term Examination",2026-09-22,20,40,94,74
+STU1036,"Fatima Bhat","Grade 10-C",Science,"Chemical Reactions","Mid-Term Examination",2026-09-22,24,40,94,74
+STU1036,"Fatima Bhat","Grade 10-C",Science,"Life Processes","Mid-Term Examination",2026-09-22,19.5,40,94,74
+STU1036,"Fatima Bhat","Grade 10-C",English,Grammar,"Mid-Term Examination",2026-09-22,21,40,94,74
+STU1036,"Fatima Bhat","Grade 10-C",English,"Reading Comprehension","Mid-Term Examination",2026-09-22,24,40,94,74
+STU1036,"Fatima Bhat","Grade 10-C","Social Studies",History,"Mid-Term Examination",2026-09-22,21,40,94,74
+STU1036,"Fatima Bhat","Grade 10-C","Social Studies",Geography,"Mid-Term Examination",2026-09-22,22,40,94,74
+STU1036,"Fatima Bhat","Grade 10-C","Computer Science","Programming Fundamentals","Mid-Term Examination",2026-09-22,20.5,40,94,74
+STU1036,"Fatima Bhat","Grade 10-C","Computer Science","Data Handling","Mid-Term Examination",2026-09-22,24,40,94,74
+STU1036,"Fatima Bhat","Grade 10-C",Mathematics,Algebra,"Unit Test 3",2026-10-27,9,20,92,89
+STU1036,"Fatima Bhat","Grade 10-C",Mathematics,Geometry,"Unit Test 3",2026-10-27,10.5,20,92,89
+STU1036,"Fatima Bhat","Grade 10-C",Mathematics,Statistics,"Unit Test 3",2026-10-27,11,20,92,89
+STU1036,"Fatima Bhat","Grade 10-C",Science,Electricity,"Unit Test 3",2026-10-27,10,20,92,89
+STU1036,"Fatima Bhat","Grade 10-C",Science,"Chemical Reactions","Unit Test 3",2026-10-27,11,20,92,89
+STU1036,"Fatima Bhat","Grade 10-C",Science,"Life Processes","Unit Test 3",2026-10-27,8.5,20,92,89
+STU1036,"Fatima Bhat","Grade 10-C",English,Grammar,"Unit Test 3",2026-10-27,12,20,92,89
+STU1036,"Fatima Bhat","Grade 10-C",English,"Reading Comprehension","Unit Test 3",2026-10-27,10,20,92,89
+STU1036,"Fatima Bhat","Grade 10-C","Social Studies",History,"Unit Test 3",2026-10-27,12.5,20,92,89
+STU1036,"Fatima Bhat","Grade 10-C","Social Studies",Geography,"Unit Test 3",2026-10-27,13.5,20,92,89
+STU1036,"Fatima Bhat","Grade 10-C","Computer Science","Programming Fundamentals","Unit Test 3",2026-10-27,11,20,92,89
+STU1036,"Fatima Bhat","Grade 10-C","Computer Science","Data Handling","Unit Test 3",2026-10-27,13.5,20,92,89

@@ -1,0 +1,4 @@
+student_id,student_name,class_name,subject,topic,assessment_name,assessment_date,score,max_score,attendance_percentage,assignment_completion_percentage
+EXAMPLE-001,Example Student One,Grade 10-A,Mathematics,Algebra,Unit Test 1,2026-07-14,15,20,92,88
+EXAMPLE-001,Example Student One,Grade 10-A,Mathematics,Geometry,Unit Test 1,2026-07-14,12.5,20,92,88
+EXAMPLE-002,Example Student Two,Grade 10-B,Science,Electricity,Unit Test 1,2026-07-14,9,20,,

@@ -1,0 +1,27 @@
+student_id,student_name,class_name,subject,topic,assessment_name,assessment_date,score,max_score,attendance_percentage,assignment_completion_percentage,notes
+TST-001,Test Learner One,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,14,20,90,85,VALID: imported
+TST-001,Test Learner One,Grade 9-X,Mathematics,Geometry,Diagnostic Test,2026-06-10,11,20,90,85,VALID: imported
+TST-002,,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,14,20,90,85,REJECT missing_value: student_name is blank
+TST-003,Test Learner Three,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,25,20,90,85,REJECT score_exceeds_max: 25 > 20 (score is not modified)
+TST-004,Test Learner Four,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,-3,20,90,85,REJECT invalid_score: negative score
+TST-005,Test Learner Five,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,10,0,90,85,REJECT zero_max_score: max_score is 0
+TST-006,Test Learner Six,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,abc,20,90,85,REJECT invalid_type: score is not a number
+TST-007,Test Learner Seven,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-13-45,14,20,90,85,REJECT invalid_date: not a calendar date
+TST-008,Test Learner Eight,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2030-01-15,14,20,90,85,REJECT invalid_date: date is in the future
+TST-009,Test Learner Nine,Grade 9-X,Mathematics,Algebra,Diagnostic Test,15/06/2026,14,20,90,85,REJECT invalid_date: must be YYYY-MM-DD
+TST-010,Test Learner Ten,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,14,20,105,85,REJECT percentage_out_of_range: attendance 105
+TST-011,Test Learner Eleven,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,14,20,90,-5,REJECT percentage_out_of_range: assignment -5
+TST-001,Test Learner One,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,14,20,90,85,REJECT duplicate_in_file: same identity as row 2
+TST-012,Test Learner Twelve,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,14,20,90,85,REJECT student_conflict: same ID with a different name and class (row 16)
+TST-012,Test Learner 12,Grade 9-Y,Mathematics,Geometry,Diagnostic Test,2026-06-10,14,20,90,85,REJECT student_conflict: same ID with a different name and class (row 15)
+TST-013,Test Learner Thirteen,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,14,20,80,75,"VALID + WARNING metric_conflict: attendance 80 here, 70 on row 18"
+TST-013,Test Learner Thirteen,Grade 9-X,Mathematics,Geometry,Diagnostic Test,2026-06-10,14,20,70,75,"VALID + WARNING metric_conflict: attendance 70 here, 80 on row 17"
+TST-014,Test Learner Fourteen,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,14,20,,,VALID + WARNING missing_metric: optional metrics blank
+TST-015,"=HYPERLINK(""http://example.com"",""Click me"")",Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,14,20,90,85,VALID: formula-like text is stored as text and neutralised in CSV exports
+TST-016,Test Learner Sixteen,Grade 9-X,Mathematics,<script>alert('x')</script>,Diagnostic Test,2026-06-10,14,20,90,85,VALID: HTML is stored as text and escaped when displayed
+TST 017!,Test Learner Seventeen,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,14,20,90,85,REJECT invalid_value: student_id has invalid characters
+TST-018,Test Learner Eighteen,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,12.345,20,90,85,REJECT invalid_value: more than 2 decimal places
+TST-019,Test Learner Nineteen,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,"12,5",20,90,85,REJECT invalid_type: comma decimal separator
+
+TST-020,Test Learner Twenty,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,14,,90,85,REJECT missing_value: max_score is blank
+TST-021,Test Learner Twenty-One,Grade 9-X,Mathematics,Algebra,Diagnostic Test,2026-06-10,14,20,abc,85,REJECT invalid_type: attendance is not a number

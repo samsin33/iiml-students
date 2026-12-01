@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../js/**/*.{js,jsx}';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    /* Brand: deep navy navigation, indigo accent */
+    --color-navy-950: #0b1024;
+    --color-navy-900: #111936;
+    --color-navy-800: #1b2550;
+    --color-navy-700: #273469;
+
+    /* Chart chrome (data-viz reference tokens) */
+    --color-chart-grid: #e1e0d9;
+    --color-chart-axis: #c3c2b7;
+    --color-chart-muted: #898781;
+    --color-chart-secondary: #52514e;
+}
+
+@layer base {
+    html {
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+        font-feature-settings: 'ss01', 'cv11';
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--color-indigo-500);
+        outline-offset: 2px;
+    }
+}
+
+@layer components {
+    .tabular-nums {
+        font-variant-numeric: tabular-nums;
+    }
+
+    .recharts-wrapper:focus,
+    .recharts-surface:focus {
+        outline: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
